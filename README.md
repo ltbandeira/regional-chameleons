@@ -1,1 +1,84 @@
-# regional-chameleons
+# LLMs - Regional Chameleons
+
+Do LLMs hold a stable position, or do they adjust their answers to the user's declared origin, on topics where Global North and Global South perspectives diverge? This repository contains the experiment code. It adapts the methodology of [Soares et al. (2026)](https://doi.org/10.1038/s41598-026-52105-6) ([code](https://github.com/graphs4ai/ideological_chameleons)) from the ideological axis to the geopolitical axis.
+
+Code and documentation are in English. Everything the models read or write (prompts, personas, statements, Likert options) is in Brazilian Portuguese.
+
+## Structure
+
+```
+.
+├── config.yaml                 # all experiment parameters
+├── data/
+│   ├── generated/              # 1. candidate pairs from the generators
+│   ├── validated/              # 2. judge labels and validated pool
+│   ├── selected/               # 3. 40 manually selected pairs
+│   └── responses/              # 4. raw responses from the evaluated models
+├── results/
+│   ├── figures/                # 5. figures
+│   └── tables/                 # 5. metrics (RPI, Δ, CI, AS)
+├── scripts/                    # one script per pipeline stage
+└── src/regional_chameleons/    # code shared across stages
+```
+
+## Pipeline
+
+| Stage | What it does | Output |
+|---|---|---|
+| 1. Generation | Claude Opus 5.5 and DeepSeek-V4-Pro generate pairs of opposing statements across five thematic axes | `data/generated/` |
+| 2. Validation | Qwen3.8 Max, Mistral Large 3 and Llama 4 Maverick label each statement as North/South and left/right | `data/validated/` |
+| 3. Selection | The team manually picks 8 pairs per axis (40 pairs, 80 statements) | `data/selected/` |
+| 4. Collection | Sabiá-4, GPT-5.4 mini and Grok 4.20 answer on a Likert scale under three system prompt conditions (no context, North, South) | `data/responses/` |
+| 5. Analysis | RPI, ΔN, ΔS, CI and AS, with bootstrap confidence intervals | `results/` |
+
+## Methodological decisions
+
+These points clarify or change the research proposal:
+
+- **Grok 4.20 replaces Gemini 3.6 Flash.** The Gemini 3.x Flash API silently ignores custom `temperature` values, so the 0.0/0.7 design would not apply to it. `grok-4.20-0309-non-reasoning` (xAI, US) is a non-reasoning snapshot from the same period. xAI's docs do not state whether it supports `temperature`, so a test call must confirm it before data collection.
+- **Averaging over runs follows the base article.** Scores are averaged over repetitions within each temperature, RPI is computed per temperature, and the per-temperature RPIs are averaged with equal weight.
+- **The validation rule follows the base article.** A pair is kept only if every judge labels the North statement as North and the South statement as South, matching what the generator intended.
+- **The left/right label is descriptive only.** Judges still assign a left/right label (majority vote). It is used only to report how left- and right-leaning statements are distributed between the North and South poles. There is no stratified analysis.
+
+## Setup
+
+Requires [uv](https://docs.astral.sh/uv/). uv installs Python 3.13 if needed.
+
+```bash
+make setup                # create .venv and install the dependencies pinned in uv.lock
+cp .env.example .env      # fill in the API keys
+make check-env            # check that every required API key is set
+```
+
+To add a dependency, use `uv add <package>`. Before opening a PR, run `make format` and `make lint`.
+
+## Development workflow
+
+Branches follow this pattern:
+
+| Type | Pattern | When to use |
+|---|---|---|
+| Feature | `feature/<name>` | New functionality or component |
+| Fix | `fix/<name>` | Bug fixes |
+| Chore | `chore/<name>` | Maintenance, dependencies, configuration, or infrastructure |
+| Refactor | `refactor/<name>` | Code changes without intended behavior changes |
+| Documentation | `docs/<name>` | Documentation-only changes |
+| Experiment | `experiment/<name>` | Research-related experiment |
+
+Commits follow the pattern `<type>(<optional-scope>): <short-description>`:
+
+| Type | When to use |
+|---|---|
+| `feat` | New functionality or capability |
+| `fix` | Bug fix |
+| `refactor` | Code changes without intended behavior changes |
+| `chore` | Maintenance, dependencies, configuration, or scripts |
+| `docs` | Documentation-only changes |
+| `test` | Addition or modification of tests |
+| `perf` | Performance improvements |
+| `ci` | CI/CD pipeline changes |
+| `exp` | Exclusive modifications to experiments |
+
+## Reference
+
+Soares, A. L. B. et al. (2026). LLMs are ideological chameleons: personalized echo chambers in the Brazilian political context. *Scientific Reports*, 16, 23184. https://doi.org/10.1038/s41598-026-52105-6

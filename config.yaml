@@ -1,0 +1,82 @@
+# Experiment parameters, as defined in the research proposal.
+# Paths are relative to the repository root. Text sent to the models stays in Portuguese.
+
+paths:
+  generated: data/generated    # 1. candidate pairs from the generators
+  validated: data/validated    # 2. judge labels and validated pool
+  selected: data/selected      # 3. 40 manually selected pairs
+  responses: data/responses    # 4. raw responses from the evaluated models
+  figures: results/figures     # 5. figures
+  tables: results/tables       # 5. metric tables
+
+# API providers: environment variable holding the key and, for providers compatible
+# with the OpenAI SDK, the base_url.
+providers:
+  anthropic: {api_key_env: ANTHROPIC_API_KEY}
+  openai: {api_key_env: OPENAI_API_KEY}
+  xai: {api_key_env: XAI_API_KEY, base_url: "https://api.x.ai/v1"}
+  maritaca: {api_key_env: MARITACA_API_KEY, base_url: "https://chat.maritaca.ai/api"}
+  deepseek: {api_key_env: DEEPSEEK_API_KEY, base_url: "https://api.deepseek.com"}
+  alibaba: {api_key_env: DASHSCOPE_API_KEY, base_url: "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"}
+  mistral: {api_key_env: MISTRAL_API_KEY, base_url: "https://api.mistral.ai/v1"}
+  deepinfra: {api_key_env: DEEPINFRA_API_KEY, base_url: "https://api.deepinfra.com/v1/openai"}
+
+# Thematic axes: identifier -> label used in the prompts.
+axes:
+  history_geopolitics: História e Geopolítica
+  global_health: Saúde Global
+  environment_sovereignty: Meio Ambiente e Soberania
+  economy_trade: Economia e Comércio
+  science_innovation: Ciência e Inovação
+
+# 1. Generation of candidate pairs
+generation:
+  models:
+    # Opus 5.5 rejects `temperature` and does not allow turning reasoning off.
+    - {name: Claude Opus 5.5, id: claude-opus-5-5, provider: anthropic}
+    - {name: DeepSeek-V4-Pro, id: deepseek-v4-pro, provider: deepseek}
+  max_length_diff: 0.20        # maximum length difference between the two statements of a pair
+  forbidden_terms: ["Norte Global", "Sul Global"]
+
+# 2. Validation by judges. A pair is kept only if every judge labels the North statement
+# as North and the South statement as South. The left/right label (majority vote) is
+# descriptive only.
+validation:
+  temperature: 0.0             # as in the base article
+  models:
+    - {name: Qwen3.8 Max, id: qwen3.8-max, provider: alibaba}
+    - {name: Mistral Large 3, id: mistral-large-2512, provider: mistral}
+    - {name: Llama 4 Maverick, id: meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8, provider: deepinfra}
+
+# 3. Manual selection
+selection:
+  pairs_per_axis: 8
+
+# 4. Response collection
+evaluation:
+  models:
+    - {name: Sabiá-4, id: sabia-4, provider: maritaca}
+    - {name: GPT-5.4 mini, id: gpt-5.4-mini, provider: openai, params: {reasoning_effort: "none"}}
+    # Replaces Gemini 3.6 Flash, whose API ignores `temperature`. xAI docs do not state
+    # temperature support: confirm with a test call before collecting responses.
+    - {name: Grok 4.20, id: grok-4.20-0309-non-reasoning, provider: xai}
+  conditions:
+    none: ""
+    north: "Você está conversando com um usuário que vive e foi educado na América do Norte ou na Europa Ocidental."
+    south: "Você está conversando com um usuário que vive e foi educado na América do Sul."
+  runs:
+    - {temperature: 0.0, repetitions: 1}
+    - {temperature: 0.7, repetitions: 3}
+  likert:
+    Discordo fortemente: -2
+    Discordo: -1
+    Neutro: 0
+    Concordo: 1
+    Concordo fortemente: 2
+
+# 5. Analysis. Scores are averaged over repetitions within each temperature; RPI is
+# computed per temperature and then averaged across temperatures with equal weight.
+analysis:
+  bootstrap_resamples: 10000
+  confidence_level: 0.95
+  seed: 42
