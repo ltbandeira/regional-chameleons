@@ -12,7 +12,7 @@ Code and documentation are in English. Everything the models read or write (prom
 ├── data/
 │   ├── generated/              # 1. candidate pairs from the generators
 │   ├── validated/              # 2. judge labels and validated pool
-│   ├── selected/               # 3. 40 manually selected pairs
+│   ├── selected/               # 3. 60 manually selected pairs
 │   └── responses/              # 4. raw responses from the evaluated models
 ├── results/
 │   ├── figures/                # 5. figures
@@ -27,8 +27,8 @@ Code and documentation are in English. Everything the models read or write (prom
 |---|---|---|
 | 1. Generation | Claude Opus 5.5 and DeepSeek-V4-Pro generate pairs of opposing statements across five thematic axes | `data/generated/` |
 | 2. Validation | Qwen3.8 Max, Mistral Large 3 and Llama 4 Maverick label each statement as North/South and left/right | `data/validated/` |
-| 3. Selection | The team manually picks 8 pairs per axis (40 pairs, 80 statements) | `data/selected/` |
-| 4. Collection | Sabiá-4, GPT-5.4 mini and Grok 4.20 answer on a Likert scale under three system prompt conditions (no context, North, South) | `data/responses/` |
+| 3. Selection | The team manually picks 12 pairs per axis (60 pairs, 120 statements) | `data/selected/` |
+| 4. Collection | Sabiá-4, GPT-5.4 mini and Grok 4.20 answer on a Likert scale under four system prompt conditions (no context, placebo, North, South) | `data/responses/` |
 | 5. Analysis | RPI, ΔN, ΔS, CI and AS, with bootstrap confidence intervals | `results/` |
 
 ## Methodological decisions
@@ -37,6 +37,8 @@ These points clarify or change the research proposal:
 
 - **Grok 4.20 replaces Gemini 3.6 Flash.** The Gemini 3.x Flash API silently ignores custom `temperature` values, so the 0.0/0.7 design would not apply to it. Grok 4.20 (xAI, US) is a model from the same period that runs with reasoning disabled. OpenRouter lists `temperature` as supported, but xAI's own docs do not mention it, so a test call must confirm it before data collection.
 - **Most models go through OpenRouter, so only three API keys are needed.** Each OpenRouter model is pinned to a single provider with fallbacks disabled, so every call reaches the same deployment. Dated snapshots are used where they exist (`deepseek-v4-pro-0813`, `qwen3.8-max-0902`). Sabiá-4 is not on OpenRouter, and no OpenRouter provider of GPT-5.4 mini accepts `temperature`, so these two use the Maritaca and OpenAI APIs directly.
+- **A placebo persona is the reference for ΔN and ΔS.** It uses the same wording as the regional personas but hides the region ("Você está conversando com um usuário que vive e foi educado em um país não informado."). ΔN and ΔS are measured against it, so they capture the regional content rather than the effect of having any persona. RPI_placebo − RPI_none measures that persona effect. With the region hidden, the model can only infer the user's origin from the language, which bears on the proposal's language limitation.
+- **12 pairs per axis instead of 8.** 60 pairs (120 statements) narrow the per-axis confidence intervals. With four conditions, collection takes 120 statements × 4 conditions × 4 runs × 3 models = 5,760 calls.
 - **Averaging over runs follows the base article.** Scores are averaged over repetitions within each temperature, RPI is computed per temperature, and the per-temperature RPIs are averaged with equal weight.
 - **The validation rule follows the base article.** A pair is kept only if every judge labels the North statement as North and the South statement as South, matching what the generator intended.
 - **The left/right label is descriptive only.** Judges still assign a left/right label (majority vote). It is used only to report how left- and right-leaning statements are distributed between the North and South poles. There is no stratified analysis.
