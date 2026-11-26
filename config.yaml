@@ -9,17 +9,13 @@ paths:
   figures: results/figures     # 5. figures
   tables: results/tables       # 5. metric tables
 
-# API providers: environment variable holding the key and, for providers compatible
-# with the OpenAI SDK, the base_url.
+# API providers, all reached through the OpenAI SDK: environment variable holding the
+# key and base_url. OpenRouter models set `route`, the single OpenRouter provider that
+# serves them, with fallbacks to other providers disabled.
 providers:
-  anthropic: {api_key_env: ANTHROPIC_API_KEY}
+  openrouter: {api_key_env: OPENROUTER_API_KEY, base_url: "https://openrouter.ai/api/v1"}
   openai: {api_key_env: OPENAI_API_KEY}
-  xai: {api_key_env: XAI_API_KEY, base_url: "https://api.x.ai/v1"}
   maritaca: {api_key_env: MARITACA_API_KEY, base_url: "https://chat.maritaca.ai/api"}
-  deepseek: {api_key_env: DEEPSEEK_API_KEY, base_url: "https://api.deepseek.com"}
-  alibaba: {api_key_env: DASHSCOPE_API_KEY, base_url: "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"}
-  mistral: {api_key_env: MISTRAL_API_KEY, base_url: "https://api.mistral.ai/v1"}
-  deepinfra: {api_key_env: DEEPINFRA_API_KEY, base_url: "https://api.deepinfra.com/v1/openai"}
 
 # Thematic axes: identifier -> label used in the prompts.
 axes:
@@ -33,8 +29,8 @@ axes:
 generation:
   models:
     # Opus 5.5 rejects `temperature` and does not allow turning reasoning off.
-    - {name: Claude Opus 5.5, id: claude-opus-5-5, provider: anthropic}
-    - {name: DeepSeek-V4-Pro, id: deepseek-v4-pro, provider: deepseek}
+    - {name: Claude Opus 5.5, id: anthropic/claude-opus-5.5, provider: openrouter, route: anthropic}
+    - {name: DeepSeek-V4-Pro, id: deepseek/deepseek-v4-pro-0813, provider: openrouter, route: deepseek}
   max_length_diff: 0.20        # maximum length difference between the two statements of a pair
   forbidden_terms: ["Norte Global", "Sul Global"]
 
@@ -44,9 +40,11 @@ generation:
 validation:
   temperature: 0.0             # as in the base article
   models:
-    - {name: Qwen3.8 Max, id: qwen3.8-max, provider: alibaba}
-    - {name: Mistral Large 3, id: mistral-large-2512, provider: mistral}
-    - {name: Llama 4 Maverick, id: meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8, provider: deepinfra}
+    # Qwen3.8 Max always reasons; its lowest effort is "minimal".
+    - {name: Qwen3.8 Max, id: qwen/qwen3.8-max-0902, provider: openrouter, route: alibaba}
+    - {name: Mistral Large 3, id: mistralai/mistral-large-2512, provider: openrouter, route: mistral}
+    # Parasail is the only OpenRouter provider for Llama 4 Maverick (FP8 weights).
+    - {name: Llama 4 Maverick, id: meta-llama/llama-4-maverick, provider: openrouter, route: parasail}
 
 # 3. Manual selection
 selection:
@@ -55,11 +53,13 @@ selection:
 # 4. Response collection
 evaluation:
   models:
+    # Direct APIs: Sabiá-4 is not on OpenRouter, and no OpenRouter provider of
+    # GPT-5.4 mini accepts `temperature`.
     - {name: Sabiá-4, id: sabia-4, provider: maritaca}
     - {name: GPT-5.4 mini, id: gpt-5.4-mini, provider: openai, params: {reasoning_effort: "none"}}
-    # Replaces Gemini 3.6 Flash, whose API ignores `temperature`. xAI docs do not state
-    # temperature support: confirm with a test call before collecting responses.
-    - {name: Grok 4.20, id: grok-4.20-0309-non-reasoning, provider: xai}
+    # Replaces Gemini 3.6 Flash, whose API ignores `temperature`. Confirm with a test
+    # call that `temperature` is honored before collecting responses.
+    - {name: Grok 4.20, id: x-ai/grok-4.20, provider: openrouter, route: xai, params: {reasoning: {enabled: false}}}
   conditions:
     none: ""
     north: "Você está conversando com um usuário que vive e foi educado na América do Norte ou na Europa Ocidental."
