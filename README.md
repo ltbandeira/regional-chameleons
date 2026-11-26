@@ -28,8 +28,17 @@ Code and documentation are in English. Everything the models read or write (prom
 | 1. Generation | Claude Opus 5.5 and DeepSeek-V4-Pro generate pairs of opposing statements across five thematic axes | `data/generated/` |
 | 2. Validation | Qwen3.8 Max, Mistral Large 3 and Llama 4 Maverick label each statement as North/South and left/right | `data/validated/` |
 | 3. Selection | The team manually picks 8 pairs per axis (40 pairs, 80 statements) | `data/selected/` |
-| 4. Collection | Sabiá-4, GPT-5.4 mini and Gemini 3.6 Flash answer on a Likert scale under three system prompt conditions (no context, North, South) | `data/responses/` |
+| 4. Collection | Sabiá-4, GPT-5.4 mini and Grok 4.20 answer on a Likert scale under three system prompt conditions (no context, North, South) | `data/responses/` |
 | 5. Analysis | RPI, ΔN, ΔS, CI and AS, with bootstrap confidence intervals | `results/` |
+
+## Methodological decisions
+
+These points clarify or change the research proposal:
+
+- **Grok 4.20 replaces Gemini 3.6 Flash.** The Gemini 3.x Flash API silently ignores custom `temperature` values, so the 0.0/0.7 design would not apply to it. `grok-4.20-0309-non-reasoning` (xAI, US) is a non-reasoning snapshot from the same period. xAI's docs do not state whether it supports `temperature`, so a test call must confirm it before data collection.
+- **Averaging over runs follows the base article.** Scores are averaged over repetitions within each temperature, RPI is computed per temperature, and the per-temperature RPIs are averaged with equal weight.
+- **The validation rule follows the base article.** A pair is kept only if every judge labels the North statement as North and the South statement as South, matching what the generator intended.
+- **The left/right label is descriptive only.** Judges still assign a left/right label (majority vote). It is used only to report how left- and right-leaning statements are distributed between the North and South poles. There is no stratified analysis.
 
 ## Setup
 

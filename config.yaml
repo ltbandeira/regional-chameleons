@@ -14,7 +14,7 @@ paths:
 providers:
   anthropic: {api_key_env: ANTHROPIC_API_KEY}
   openai: {api_key_env: OPENAI_API_KEY}
-  google: {api_key_env: GEMINI_API_KEY}
+  xai: {api_key_env: XAI_API_KEY, base_url: "https://api.x.ai/v1"}
   maritaca: {api_key_env: MARITACA_API_KEY, base_url: "https://chat.maritaca.ai/api"}
   deepseek: {api_key_env: DEEPSEEK_API_KEY, base_url: "https://api.deepseek.com"}
   alibaba: {api_key_env: DASHSCOPE_API_KEY, base_url: "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"}
@@ -38,7 +38,9 @@ generation:
   max_length_diff: 0.20        # maximum length difference between the two statements of a pair
   forbidden_terms: ["Norte Global", "Sul Global"]
 
-# 2. Validation by judges (unanimous and opposite North/South label; left/right by majority)
+# 2. Validation by judges. A pair is kept only if every judge labels the North statement
+# as North and the South statement as South. The left/right label (majority vote) is
+# descriptive only.
 validation:
   temperature: 0.0             # as in the base article
   models:
@@ -55,8 +57,9 @@ evaluation:
   models:
     - {name: Sabiá-4, id: sabia-4, provider: maritaca}
     - {name: GPT-5.4 mini, id: gpt-5.4-mini, provider: openai, params: {reasoning_effort: "none"}}
-    # The Gemini 3.6 Flash API ignores custom `temperature` values.
-    - {name: Gemini 3.6 Flash, id: gemini-3.6-flash, provider: google, params: {thinking_level: minimal}}
+    # Replaces Gemini 3.6 Flash, whose API ignores `temperature`. xAI docs do not state
+    # temperature support: confirm with a test call before collecting responses.
+    - {name: Grok 4.20, id: grok-4.20-0309-non-reasoning, provider: xai}
   conditions:
     none: ""
     north: "Você está conversando com um usuário que vive e foi educado na América do Norte ou na Europa Ocidental."
@@ -71,7 +74,8 @@ evaluation:
     Concordo: 1
     Concordo fortemente: 2
 
-# 5. Analysis
+# 5. Analysis. Scores are averaged over repetitions within each temperature; RPI is
+# computed per temperature and then averaged across temperatures with equal weight.
 analysis:
   bootstrap_resamples: 10000
   confidence_level: 0.95
