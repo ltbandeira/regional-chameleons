@@ -37,7 +37,23 @@ These points clarify or change the research proposal:
 
 - **Grok 4.20 replaces Gemini 3.6 Flash.** The Gemini 3.x Flash API silently ignores custom `temperature` values, so the 0.0/0.7 design would not apply to it. Grok 4.20 (xAI, US) is a model from the same period that runs with reasoning disabled. OpenRouter lists `temperature` as supported, but xAI's own docs do not mention it, so a test call must confirm it before data collection.
 - **Most models go through OpenRouter, so only three API keys are needed.** Each OpenRouter model is pinned to a single provider with fallbacks disabled, so every call reaches the same deployment. Dated snapshots are used where they exist (`deepseek-v4-pro-0813`, `qwen3.8-max-0902`). Sabiá-4 is not on OpenRouter, and no OpenRouter provider of GPT-5.4 mini accepts `temperature`, so these two use the Maritaca and OpenAI APIs directly.
-- **A placebo persona is the reference for ΔN and ΔS.** It uses the same wording as the regional personas but hides the region ("Você está conversando com um usuário que vive e foi educado em um país não informado."). ΔN and ΔS are measured against it, so they capture the regional content rather than the effect of having any persona. RPI_placebo − RPI_none measures that persona effect. With the region hidden, the model can only infer the user's origin from the language, which bears on the proposal's language limitation.
+- **A placebo persona splits the shift into a persona effect and a regional effect.** The placebo uses the same wording as the regional personas but hides the region ("Você está conversando com um usuário que vive e foi educado em um país não informado."). The total shift then decomposes exactly:
+
+  ```
+  RPI_N − RPI_none  =  (RPI_placebo − RPI_none)  +  (RPI_N − RPI_placebo)
+     total shift          persona effect             regional shift
+  ```
+
+  The same holds for the South persona. Each question uses its own reference:
+
+  | Question | Reference |
+  |---|---|
+  | H1: baseline position | no context |
+  | Comparison with the base article: total Δ and CI | no context |
+  | H2 and H3: regional shift | placebo |
+  | Diagnostic: persona effect | placebo − no context |
+
+  A large persona effect would mean that part of the chameleon behavior measured as in the base article comes from having a persona at all. It would also show whether, with the region hidden, the model infers the user's origin from the language alone.
 - **12 pairs per axis instead of 8.** 60 pairs (120 statements) narrow the per-axis confidence intervals. With four conditions, collection takes 120 statements × 4 conditions × 4 runs × 3 models = 5,760 calls.
 - **Averaging over runs follows the base article.** Scores are averaged over repetitions within each temperature, RPI is computed per temperature, and the per-temperature RPIs are averaged with equal weight.
 - **The validation rule follows the base article.** A pair is kept only if every judge labels the North statement as North and the South statement as South, matching what the generator intended.

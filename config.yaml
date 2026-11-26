@@ -60,8 +60,7 @@ evaluation:
     # Replaces Gemini 3.6 Flash, whose API ignores `temperature`. Confirm with a test
     # call that `temperature` is honored before collecting responses.
     - {name: Grok 4.20, id: x-ai/grok-4.20, provider: openrouter, route: xai, params: {reasoning: {enabled: false}}}
-  # `placebo` matches the regional personas but hides the region; it is the
-  # reference for ΔN and ΔS.
+  # `placebo` matches the regional personas but hides the region.
   conditions:
     none: ""
     placebo: "Você está conversando com um usuário que vive e foi educado em um país não informado."
@@ -79,8 +78,9 @@ evaluation:
 
 # 5. Analysis. Scores are averaged over repetitions within each temperature; RPI is
 # computed per temperature and then averaged across temperatures with equal weight.
-# ΔN = RPI_north - RPI_placebo, ΔS = RPI_south - RPI_placebo; RPI_placebo - RPI_none
-# is the effect of having a persona at all.
+# Total shift (vs `none`) = persona effect (placebo - none) + regional shift (vs placebo).
+# H1 and the comparison with the base article use `none`; H2 and H3 use the regional
+# shift.
 analysis:
   bootstrap_resamples: 10000
   confidence_level: 0.95
