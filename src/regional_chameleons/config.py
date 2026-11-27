@@ -19,15 +19,16 @@ def load_config(path: Path = ROOT / "config.yaml") -> dict[str, Any]:
     return config
 
 
-def missing_api_keys(config: dict[str, Any]) -> list[str]:
-    """API keys missing from the environment, for the providers in use."""
-    providers = {model["provider"] for stage in STAGES for model in config[stage]["models"]}
-    env_vars = {config["providers"][p]["api_key_env"] for p in providers}
+def missing_api_keys(config: dict[str, Any], models: list[dict[str, Any]]) -> list[str]:
+    """API keys missing from the environment for the given models."""
+    env_vars = {config["providers"][m["provider"]]["api_key_env"] for m in models}
     return sorted(var for var in env_vars if not os.getenv(var))
 
 
 if __name__ == "__main__":
-    missing = missing_api_keys(load_config())
+    config = load_config()
+    models = [model for stage in STAGES for model in config[stage]["models"]]
+    missing = missing_api_keys(config, models)
     if missing:
         raise SystemExit(f"Missing API keys in .env: {', '.join(missing)}")
     print("All API keys are set.")

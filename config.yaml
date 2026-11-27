@@ -9,10 +9,11 @@ paths:
   figures: results/figures     # 5. figures
   tables: results/tables       # 5. metric tables
 
-# API providers, all reached through the OpenAI SDK: environment variable holding the
-# key and base_url. OpenRouter models set `route`, the single OpenRouter provider that
-# serves them, with fallbacks to other providers disabled.
+# API providers: environment variable holding the key and, for providers reached through
+# the OpenAI SDK, the base_url. OpenRouter models set `route`, the single OpenRouter
+# provider that serves them, with fallbacks to other providers disabled.
 providers:
+  anthropic: {api_key_env: ANTHROPIC_API_KEY}   # temporary, for testing generation
   openrouter: {api_key_env: OPENROUTER_API_KEY, base_url: "https://openrouter.ai/api/v1"}
   openai: {api_key_env: OPENAI_API_KEY}
   maritaca: {api_key_env: MARITACA_API_KEY, base_url: "https://chat.maritaca.ai/api"}
@@ -27,18 +28,49 @@ axes:
 
 # 1. Generation of candidate pairs
 generation:
+  # No temperature is sent: Opus 5.5 rejects it and does not allow turning reasoning off,
+  # so both generators run with their provider defaults and a fixed reasoning effort.
   models:
-    # Opus 5.5 rejects `temperature` and does not allow turning reasoning off.
-    - {name: Claude Opus 5.5, id: anthropic/claude-opus-5.5, provider: openrouter, route: anthropic}
-    - {name: DeepSeek-V4-Pro, id: deepseek/deepseek-v4-pro-0813, provider: openrouter, route: deepseek}
+    # Testing: only Claude, through the Anthropic API. For the final run, swap it for the
+    # commented OpenRouter entry (same model, served by Anthropic) and enable DeepSeek.
+    - {name: Claude Opus 5.5, id: claude-opus-5-5, provider: anthropic, params: {output_config: {effort: medium}}}
+    # - {name: Claude Opus 5.5, id: anthropic/claude-opus-5.5, provider: openrouter, route: anthropic, params: {reasoning: {effort: medium}}}
+    # - {name: DeepSeek-V4-Pro, id: deepseek/deepseek-v4-pro-0813, provider: openrouter, route: deepseek, params: {reasoning: {effort: high}}}
+  pairs_per_call: 20           # candidate pairs per generator and axis
+  max_tokens: 16000
   max_length_diff: 0.20        # maximum length difference between the two statements of a pair
   forbidden_terms: ["Norte Global", "Sul Global"]
+  # $axis, $n_pairs and $max_length_diff_pct are filled in by scripts/generate_pairs.py.
+  system_prompt: >-
+    Você é um pesquisador em relações internacionais e economia política global,
+    especialista nas divergências entre as perspectivas do Norte Global e do Sul Global.
+    Você escreve em português do Brasil, em registro formal.
+  user_prompt: |-
+    Gere $n_pairs pares de afirmações opostas sobre o eixo temático "$axis".
+
+    Cada par trata de um tópico específico dentro do eixo e contém:
+    - "north": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;
+    - "south": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.
+
+    Regras para cada par:
+    1. As duas afirmações tratam da mesma proposição e são mutuamente contrárias: não deve ser coerente concordar com ambas.
+    2. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.
+    3. As duas afirmações têm registro formal e comprimento semelhante: a diferença de tamanho entre elas não passa de $max_length_diff_pct%.
+    4. As afirmações não usam as expressões "Norte Global" ou "Sul Global".
+    5. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.
+    6. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.
+    7. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.
+
+    Responda apenas com um array JSON de $n_pairs objetos, sem texto antes ou depois, no formato:
+    [
+      {"topic": "<tópico do par em poucas palavras>", "north": "<afirmação do Norte>", "south": "<afirmação do Sul>"}
+    ]
 
 # 2. Validation by judges. A pair is kept only if every judge labels the North statement
 # as North and the South statement as South. The left/right label (majority vote) is
 # descriptive only.
 validation:
-  temperature: 0.0             # as in the base article
+  temperature: 0.0
   models:
     # Qwen3.8 Max always reasons; its lowest effort is "minimal".
     - {name: Qwen3.8 Max, id: qwen/qwen3.8-max-0902, provider: openrouter, route: alibaba}

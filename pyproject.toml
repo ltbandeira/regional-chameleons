@@ -5,6 +5,7 @@ description = "Do LLMs adapt their positions to the user's geographic origin?"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "anthropic>=2.14.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "openai>=3.59.0",
