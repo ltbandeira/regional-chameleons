@@ -100,7 +100,7 @@ def generate(model: dict[str, Any], axis_label: str, config: dict[str, Any]) -> 
 
 def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
-    logging.getLogger("httpx").setLevel(logging.WARNING)
+    logging.getLogger("httpx2").setLevel(logging.WARNING)
 
     config = load_config()
     gen = config["generation"]

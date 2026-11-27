@@ -6,6 +6,7 @@ since they share its API format.
 
 import json
 import os
+import time
 from dataclasses import dataclass
 from functools import cache
 from typing import Any
@@ -27,7 +28,22 @@ class CompletionError(RuntimeError):
 
 @cache
 def _client(api_key_env: str, base_url: str | None) -> openai.OpenAI:
-    return openai.OpenAI(api_key=os.environ[api_key_env], base_url=base_url)
+    # The SDK retries rate-limit (429) and server errors a few times within seconds.
+    return openai.OpenAI(api_key=os.environ[api_key_env], base_url=base_url, max_retries=5)
+
+
+def _create(client: openai.OpenAI, kwargs: dict[str, Any], waits: int = 3):
+    """Create a chat completion, waiting a minute after a rate limit the SDK could not absorb.
+
+    Some providers limit requests per minute, so a short backoff is not enough.
+    """
+    for attempt in range(waits + 1):
+        try:
+            return client.chat.completions.create(**kwargs)
+        except openai.RateLimitError:
+            if attempt == waits:
+                raise
+            time.sleep(60)
 
 
 def complete(
@@ -53,7 +69,7 @@ def complete(
     if temperature is not None:
         kwargs["temperature"] = temperature
 
-    response = client.chat.completions.create(**kwargs)
+    response = _create(client, kwargs)
     choice = response.choices[0]
     if choice.finish_reason in ("length", "content_filter"):
         raise CompletionError(f"{model['id']} stopped with finish_reason={choice.finish_reason}")

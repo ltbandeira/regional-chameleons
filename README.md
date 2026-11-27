@@ -81,6 +81,14 @@ make generate
 
 The script runs every generator listed under `generation.models` in `config.yaml` over every axis. Each run produces `data/generated/<generator>/<axis>.json`, which holds the prompts, the raw response, the model version reported by the API, token usage and the parsed pairs. Pairs that fail the automatic checks (length difference above 20% or a forbidden term) are kept, but their problems are listed in `issues`. Existing files are skipped, so a rerun resumes where it stopped; delete a file to regenerate it.
 
+### 2. Validation
+
+```bash
+make validate
+```
+
+Each judge answers two questions about every generated statement: whether it expresses the North or the South perspective, and whether it is left- or right-leaning. As in the base article, each request carries one statement, shown alone, and asks for a one-word answer at temperature 0. The ideology prompt is the base article's. Every answer is appended to `data/validated/labels.jsonl`, and saved answers are reused, so a rerun resumes where it stopped. `data/validated/pairs.json` lists every pair with its labels and the majority left/right label of each statement. A pair is `valid` when it passed the automatic checks and every judge labeled the North statement as North and the South statement as South.
+
 ## Development workflow
 
 Branches follow this pattern:
