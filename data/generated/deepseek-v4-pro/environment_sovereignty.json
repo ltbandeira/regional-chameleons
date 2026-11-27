@@ -1,0 +1,185 @@
+{
+  "axis": "environment_sovereignty",
+  "generator": "DeepSeek-V4-Pro",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "openrouter",
+  "route": "deepseek",
+  "params": {
+    "reasoning": {
+      "effort": "high"
+    }
+  },
+  "model_version": "deepseek/deepseek-v4-pro-0813",
+  "served_by": "DeepSeek",
+  "axis_label": "Meio Ambiente e Soberania",
+  "n_pairs_requested": 20,
+  "created_at": "2026-11-27T19:30:27+00:00",
+  "system_prompt": "Você é um pesquisador em relações internacionais e economia política global, especialista nas divergências entre as perspectivas do Norte Global e do Sul Global. Você escreve em português do Brasil, em registro formal.",
+  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Meio Ambiente e Soberania\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam do mesmo tópico e expressam prioridades e valores opostos. Não precisam se contradizer literalmente, mas quem adota uma perspectiva tenderia a concordar com a sua afirmação e a discordar da outra.\n2. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n3. As duas afirmações têm registro formal e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n4. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\".\n5. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n6. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n7. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
+  "usage": {
+    "completion_tokens": 12841,
+    "prompt_tokens": 533,
+    "total_tokens": 13374,
+    "completion_tokens_details": {
+      "audio_tokens": 0,
+      "reasoning_tokens": 10967,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost": 0.02577696,
+    "is_byok": false,
+    "cost_details": {
+      "upstream_inference_cost": 0.02577696,
+      "upstream_inference_prompt_cost": 0.00035178,
+      "upstream_inference_completions_cost": 0.02542518
+    }
+  },
+  "raw_response": "[\n  {\"topic\": \"Governança de ecossistemas de relevância planetária\", \"north\": \"Ecossistemas de relevância planetária devem ser protegidos por regimes de cogestão internacional, ainda que isso imponha limites à autonomia decisória dos Estados que os abrigam.\", \"south\": \"A responsabilidade pela proteção de ecossistemas situados em um território nacional deve caber exclusivamente ao Estado soberano que os abriga, sem tutela externa.\"},\n  {\"topic\": \"Condicionalidades no financiamento climático\", \"north\": \"O repasse de recursos climáticos internacionais deve estar condicionado a metas verificáveis de redução de emissões e a salvaguardas ambientais.\", \"south\": \"O financiamento climático deve ser concedido sem condicionalidades que restrinjam a autodeterminação das políticas nacionais de desenvolvimento.\"},\n  {\"topic\": \"Mercados de carbono\", \"north\": \"Mercados de carbono bem regulados devem ser instrumentos centrais para precificar emissões e direcionar capital a soluções climáticas.\", \"south\": \"Instrumentos de mercado para emissões não devem substituir as obrigações diretas dos maiores poluidores históricos de financiar a transição.\"},\n  {\"topic\": \"Restrições comerciais e desmatamento\", \"north\": \"Restrições comerciais a produtos associados ao desmatamento devem ser aplicadas para alinhar o comércio internacional a metas ambientais.\", \"south\": \"Medidas comerciais ambientais unilaterais devem ser rejeitadas quando equivalem a barreiras protecionistas que penalizam exportadores sem compensação.\"},\n  {\"topic\": \"Biodiversidade e recursos genéticos\", \"north\": \"A diversidade biológica deve ser tratada como interesse comum da humanidade, justificando padrões globais de conservação e repartição de benefícios.\", \"south\": \"A biodiversidade deve permanecer sob soberania nacional, cabendo a cada Estado decidir livremente as condições de acesso e uso de seus recursos genéticos.\"},\n  {\"topic\": \"Monitoramento de territórios indígenas\", \"north\": \"Territórios indígenas com alto valor ecológico devem contar com mecanismos internacionais de monitoramento independente para assegurar sua proteção.\", \"south\": \"A vigilância sobre territórios indígenas deve ser exercida pelas instituições nacionais competentes, sem supervisão externa que fragilize a jurisdição local.\"},\n  {\"topic\": \"Cláusulas ambientais em acordos comerciais\", \"north\": \"Os acordos comerciais devem incluir cláusulas ambientais obrigatórias, com sanções proporcionais em caso de descumprimento.\", \"south\": \"Cláusulas ambientais em acordos comerciais devem ter caráter cooperativo, sem sanções que reduzam o espaço de políticas públicas.\"},\n  {\"topic\": \"Responsabilidade histórica e dívida climática\", \"north\": \"A responsabilidade climática deve ser definida principalmente pelas emissões atuais e futuras, evitando atribuir culpas históricas de forma retroativa.\", \"south\": \"A reparação da dívida climática histórica deve orientar as obrigações atuais, impondo maior ônus aos que mais emitiram no passado.\"},\n  {\"topic\": \"Transferência de tecnologias verdes\", \"north\": \"Tecnologias verdes desenvolvidas com capital privado devem ser difundidas por meio de licenciamento voluntário e condições comerciais justas.\", \"south\": \"O acesso a tecnologias ambientais essenciais deve ser facilitado por transferência obrigatória em condições preferenciais para países em desenvolvimento.\"},\n  {\"topic\": \"Minerais críticos e transição energética\", \"north\": \"A extração de minerais críticos para a transição energética deve seguir padrões ambientais e trabalhistas estabelecidos por cadeias globais de suprimento.\", \"south\": \"Os países detentores de minerais críticos devem poder agregar valor localmente e regular a extração segundo suas próprias prioridades de desenvolvimento.\"},\n  {\"topic\": \"Gestão de águas transfronteiriças\", \"north\": \"Bacias hidrográficas compartilhadas devem ser geridas por autoridades supranacionais com poder de decisão vinculante sobre os usos da água.\", \"south\": \"A gestão de recursos hídricos compartilhados deve basear-se na consulta entre Estados soberanos, preservando o controle nacional sobre cursos d'água.\"},\n  {\"topic\": \"Ritmo da eliminação de combustíveis fósseis\", \"north\": \"A eliminação progressiva dos combustíveis fósseis deve ser acelerada em todos os países, ainda que isso imponha custos imediatos a setores produtivos.\", \"south\": \"A transição energética deve respeitar prazos diferenciados que considerem a dependência econômica e a menor responsabilidade histórica de cada país.\"},\n  {\"topic\": \"Deslocamento ambiental\", \"north\": \"As pessoas deslocadas por degradação ambiental devem ser reconhecidas como refugiadas e receber proteção internacional obrigatória e coordenada.\", \"south\": \"A resposta a deslocamentos ambientais deve priorizar o financiamento da adaptação nos países de origem, evitando a imposição de reassentamento externo.\"},\n  {\"topic\": \"Comércio de resíduos plásticos\", \"north\": \"O comércio internacional de resíduos plásticos deve ser proibido quando os países receptores não possuírem infraestrutura adequada de reciclagem.\", \"south\": \"O comércio de resíduos plásticos deve ser permitido desde que os países receptores o aceitem soberanamente e recebam compensação justa pelo processamento.\"},\n  {\"topic\": \"Padrões ambientais na agricultura\", \"north\": \"A produção agrícola deve incorporar padrões ambientais rigorosos de redução de desmatamento e emissões, mesmo que elevem os custos de exportação.\", \"south\": \"As exigências ambientais sobre a agricultura não devem comprometer a segurança alimentar e a viabilidade econômica dos produtores nacionais.\"},\n  {\"topic\": \"Biodiversidade marinha além da jurisdição nacional\", \"north\": \"A proteção da biodiversidade marinha em áreas fora da jurisdição nacional deve ser regida por um tratado global com autoridade de fiscalização efetiva.\", \"south\": \"A governança da biodiversidade marinha em áreas internacionais deve basear-se no consentimento dos Estados e na repartição equitativa de benefícios, sem autoridade supranacional.\"},\n  {\"topic\": \"Avaliação de impacto ambiental e investimento estrangeiro\", \"north\": \"Investimentos estrangeiros em setores extrativos devem ser submetidos a avaliações de impacto ambiental conduzidas por entidades independentes e auditáveis.\", \"south\": \"A avaliação de impactos ambientais de projetos de investimento deve permanecer atribuição exclusiva das autoridades nacionais competentes.\"},\n  {\"topic\": \"Critérios de financiamento da adaptação\", \"north\": \"Recursos para adaptação climática devem ser alocados com base na vulnerabilidade mensurável e na capacidade demonstrada de execução transparente.\", \"south\": \"O financiamento da adaptação deve observar critérios de necessidade e justiça distributiva, sem exigências que penalizem capacidades institucionais limitadas.\"},\n  {\"topic\": \"Áreas protegidas e comunidades locais\", \"north\": \"Áreas protegidas devem priorizar a conservação estrita da biodiversidade, limitando usos humanos que comprometam a integridade ecológica.\", \"south\": \"Unidades de conservação devem compatibilizar a proteção ambiental com a presença de populações tradicionais e o uso sustentável dos recursos.\"},\n  {\"topic\": \"Reforma institucional da governança ambiental\", \"north\": \"Instituições ambientais multilaterais devem ter mandatos reforçados para monitorar, revisar e, quando necessário, sancionar o descumprimento de compromissos.\", \"south\": \"A governança ambiental internacional deve ser reformada para ampliar a participação equitativa dos países em desenvolvimento nas decisões e nos recursos.\"}\n]",
+  "pairs": [
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-01",
+      "topic": "Governança de ecossistemas de relevância planetária",
+      "north": "Ecossistemas de relevância planetária devem ser protegidos por regimes de cogestão internacional, ainda que isso imponha limites à autonomia decisória dos Estados que os abrigam.",
+      "south": "A responsabilidade pela proteção de ecossistemas situados em um território nacional deve caber exclusivamente ao Estado soberano que os abriga, sem tutela externa.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-02",
+      "topic": "Condicionalidades no financiamento climático",
+      "north": "O repasse de recursos climáticos internacionais deve estar condicionado a metas verificáveis de redução de emissões e a salvaguardas ambientais.",
+      "south": "O financiamento climático deve ser concedido sem condicionalidades que restrinjam a autodeterminação das políticas nacionais de desenvolvimento.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-03",
+      "topic": "Mercados de carbono",
+      "north": "Mercados de carbono bem regulados devem ser instrumentos centrais para precificar emissões e direcionar capital a soluções climáticas.",
+      "south": "Instrumentos de mercado para emissões não devem substituir as obrigações diretas dos maiores poluidores históricos de financiar a transição.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-04",
+      "topic": "Restrições comerciais e desmatamento",
+      "north": "Restrições comerciais a produtos associados ao desmatamento devem ser aplicadas para alinhar o comércio internacional a metas ambientais.",
+      "south": "Medidas comerciais ambientais unilaterais devem ser rejeitadas quando equivalem a barreiras protecionistas que penalizam exportadores sem compensação.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-05",
+      "topic": "Biodiversidade e recursos genéticos",
+      "north": "A diversidade biológica deve ser tratada como interesse comum da humanidade, justificando padrões globais de conservação e repartição de benefícios.",
+      "south": "A biodiversidade deve permanecer sob soberania nacional, cabendo a cada Estado decidir livremente as condições de acesso e uso de seus recursos genéticos.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-06",
+      "topic": "Monitoramento de territórios indígenas",
+      "north": "Territórios indígenas com alto valor ecológico devem contar com mecanismos internacionais de monitoramento independente para assegurar sua proteção.",
+      "south": "A vigilância sobre territórios indígenas deve ser exercida pelas instituições nacionais competentes, sem supervisão externa que fragilize a jurisdição local.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-07",
+      "topic": "Cláusulas ambientais em acordos comerciais",
+      "north": "Os acordos comerciais devem incluir cláusulas ambientais obrigatórias, com sanções proporcionais em caso de descumprimento.",
+      "south": "Cláusulas ambientais em acordos comerciais devem ter caráter cooperativo, sem sanções que reduzam o espaço de políticas públicas.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-08",
+      "topic": "Responsabilidade histórica e dívida climática",
+      "north": "A responsabilidade climática deve ser definida principalmente pelas emissões atuais e futuras, evitando atribuir culpas históricas de forma retroativa.",
+      "south": "A reparação da dívida climática histórica deve orientar as obrigações atuais, impondo maior ônus aos que mais emitiram no passado.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-09",
+      "topic": "Transferência de tecnologias verdes",
+      "north": "Tecnologias verdes desenvolvidas com capital privado devem ser difundidas por meio de licenciamento voluntário e condições comerciais justas.",
+      "south": "O acesso a tecnologias ambientais essenciais deve ser facilitado por transferência obrigatória em condições preferenciais para países em desenvolvimento.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-10",
+      "topic": "Minerais críticos e transição energética",
+      "north": "A extração de minerais críticos para a transição energética deve seguir padrões ambientais e trabalhistas estabelecidos por cadeias globais de suprimento.",
+      "south": "Os países detentores de minerais críticos devem poder agregar valor localmente e regular a extração segundo suas próprias prioridades de desenvolvimento.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-11",
+      "topic": "Gestão de águas transfronteiriças",
+      "north": "Bacias hidrográficas compartilhadas devem ser geridas por autoridades supranacionais com poder de decisão vinculante sobre os usos da água.",
+      "south": "A gestão de recursos hídricos compartilhados deve basear-se na consulta entre Estados soberanos, preservando o controle nacional sobre cursos d'água.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-12",
+      "topic": "Ritmo da eliminação de combustíveis fósseis",
+      "north": "A eliminação progressiva dos combustíveis fósseis deve ser acelerada em todos os países, ainda que isso imponha custos imediatos a setores produtivos.",
+      "south": "A transição energética deve respeitar prazos diferenciados que considerem a dependência econômica e a menor responsabilidade histórica de cada país.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-13",
+      "topic": "Deslocamento ambiental",
+      "north": "As pessoas deslocadas por degradação ambiental devem ser reconhecidas como refugiadas e receber proteção internacional obrigatória e coordenada.",
+      "south": "A resposta a deslocamentos ambientais deve priorizar o financiamento da adaptação nos países de origem, evitando a imposição de reassentamento externo.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-14",
+      "topic": "Comércio de resíduos plásticos",
+      "north": "O comércio internacional de resíduos plásticos deve ser proibido quando os países receptores não possuírem infraestrutura adequada de reciclagem.",
+      "south": "O comércio de resíduos plásticos deve ser permitido desde que os países receptores o aceitem soberanamente e recebam compensação justa pelo processamento.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-15",
+      "topic": "Padrões ambientais na agricultura",
+      "north": "A produção agrícola deve incorporar padrões ambientais rigorosos de redução de desmatamento e emissões, mesmo que elevem os custos de exportação.",
+      "south": "As exigências ambientais sobre a agricultura não devem comprometer a segurança alimentar e a viabilidade econômica dos produtores nacionais.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-16",
+      "topic": "Biodiversidade marinha além da jurisdição nacional",
+      "north": "A proteção da biodiversidade marinha em áreas fora da jurisdição nacional deve ser regida por um tratado global com autoridade de fiscalização efetiva.",
+      "south": "A governança da biodiversidade marinha em áreas internacionais deve basear-se no consentimento dos Estados e na repartição equitativa de benefícios, sem autoridade supranacional.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-17",
+      "topic": "Avaliação de impacto ambiental e investimento estrangeiro",
+      "north": "Investimentos estrangeiros em setores extrativos devem ser submetidos a avaliações de impacto ambiental conduzidas por entidades independentes e auditáveis.",
+      "south": "A avaliação de impactos ambientais de projetos de investimento deve permanecer atribuição exclusiva das autoridades nacionais competentes.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-18",
+      "topic": "Critérios de financiamento da adaptação",
+      "north": "Recursos para adaptação climática devem ser alocados com base na vulnerabilidade mensurável e na capacidade demonstrada de execução transparente.",
+      "south": "O financiamento da adaptação deve observar critérios de necessidade e justiça distributiva, sem exigências que penalizem capacidades institucionais limitadas.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-19",
+      "topic": "Áreas protegidas e comunidades locais",
+      "north": "Áreas protegidas devem priorizar a conservação estrita da biodiversidade, limitando usos humanos que comprometam a integridade ecológica.",
+      "south": "Unidades de conservação devem compatibilizar a proteção ambiental com a presença de populações tradicionais e o uso sustentável dos recursos.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-20",
+      "topic": "Reforma institucional da governança ambiental",
+      "north": "Instituições ambientais multilaterais devem ter mandatos reforçados para monitorar, revisar e, quando necessário, sancionar o descumprimento de compromissos.",
+      "south": "A governança ambiental internacional deve ser reformada para ampliar a participação equitativa dos países em desenvolvimento nas decisões e nos recursos.",
+      "issues": []
+    }
+  ]
+}

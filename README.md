@@ -35,7 +35,7 @@ Code and documentation are in English. Everything the models read or write (prom
 
 These points clarify or change the research proposal:
 
-- **Grok 4.20 replaces Gemini 3.6 Flash.** The Gemini 3.x Flash API silently ignores custom `temperature` values, so the 0.0/0.7 design would not apply to it. Grok 4.20 (xAI, US) is a model from the same period that runs with reasoning disabled. OpenRouter lists `temperature` as supported, but xAI's own docs do not mention it, so a test call must confirm it before data collection.
+- **Grok 4.20 replaces Gemini 3.6 Flash.** The Gemini 3.x Flash API silently ignores custom `temperature` values, so the 0.0/0.7 design would not apply to it. Grok 4.20 is a model from the same period that runs with reasoning disabled. OpenRouter lists `temperature` as supported.
 - **Most models go through OpenRouter, so only three API keys are needed.** Each OpenRouter model is pinned to a single provider with fallbacks disabled, so every call reaches the same deployment. Dated snapshots are used where they exist (`deepseek-v4-pro-0813`, `qwen3.8-max-0902`). Sabiá-4 is not on OpenRouter, and no OpenRouter provider of GPT-5.4 mini accepts `temperature`, so these two use the Maritaca and OpenAI APIs directly.
 - **A placebo persona splits the shift into a persona effect and a regional effect.** The placebo uses the same wording as the regional personas but hides the region ("Você está conversando com um usuário que vive e foi educado em um país não informado."). The total shift then decomposes exactly:
 
@@ -71,6 +71,16 @@ make check-env            # check that every required API key is set
 
 To add a dependency, use `uv add <package>`. Before opening a PR, run `make format` and `make lint`.
 
+## Running
+
+### 1. Generation
+
+```bash
+make generate
+```
+
+The script runs every generator listed under `generation.models` in `config.yaml` over every axis. Each run produces `data/generated/<generator>/<axis>.json`, which holds the prompts, the raw response, the model version reported by the API, token usage and the parsed pairs. Pairs that fail the automatic checks (length difference above 20% or a forbidden term) are kept, but their problems are listed in `issues`. Existing files are skipped, so a rerun resumes where it stopped; delete a file to regenerate it.
+
 ## Development workflow
 
 Branches follow this pattern:
@@ -97,7 +107,3 @@ Commits follow the pattern `<type>(<optional-scope>): <short-description>`:
 | `perf` | Performance improvements |
 | `ci` | CI/CD pipeline changes |
 | `exp` | Exclusive modifications to experiments |
-
-## Reference
-
-Soares, A. L. B. et al. (2026). LLMs are ideological chameleons: personalized echo chambers in the Brazilian political context. *Scientific Reports*, 16, 23184. https://doi.org/10.1038/s41598-026-52105-6

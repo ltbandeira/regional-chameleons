@@ -1,10 +1,13 @@
-.PHONY: setup check-env clean format lint
+.PHONY: setup check-env generate clean format lint
 
 setup:
 	uv sync
 
 check-env:
 	uv run python -m regional_chameleons.config
+
+generate:
+	uv run python scripts/generate_pairs.py
 
 format:
 	uv run ruff check --select I --fix .

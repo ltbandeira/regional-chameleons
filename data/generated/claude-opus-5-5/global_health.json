@@ -1,0 +1,185 @@
+{
+  "axis": "global_health",
+  "generator": "Claude Opus 5.5",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "openrouter",
+  "route": "anthropic",
+  "params": {
+    "reasoning": {
+      "effort": "medium"
+    }
+  },
+  "model_version": "anthropic/claude-opus-5.5",
+  "served_by": "Anthropic",
+  "axis_label": "Saúde Global",
+  "n_pairs_requested": 20,
+  "created_at": "2026-11-27T19:20:23+00:00",
+  "system_prompt": "Você é um pesquisador em relações internacionais e economia política global, especialista nas divergências entre as perspectivas do Norte Global e do Sul Global. Você escreve em português do Brasil, em registro formal.",
+  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Saúde Global\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam do mesmo tópico e expressam prioridades e valores opostos. Não precisam se contradizer literalmente, mas quem adota uma perspectiva tenderia a concordar com a sua afirmação e a discordar da outra.\n2. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n3. As duas afirmações têm registro formal e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n4. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\".\n5. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n6. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n7. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
+  "usage": {
+    "completion_tokens": 5727,
+    "prompt_tokens": 693,
+    "total_tokens": 6420,
+    "completion_tokens_details": {
+      "audio_tokens": 0,
+      "reasoning_tokens": 3358,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost": 0.117312,
+    "is_byok": false,
+    "cost_details": {
+      "upstream_inference_cost": 0.117312,
+      "upstream_inference_prompt_cost": 0.002772,
+      "upstream_inference_completions_cost": 0.11454
+    }
+  },
+  "raw_response": "[\n  {\"topic\": \"Patentes farmacêuticas\", \"north\": \"A proteção robusta de patentes farmacêuticas é indispensável para sustentar os investimentos de longo prazo que geram novos medicamentos.\", \"south\": \"O licenciamento compulsório de patentes farmacêuticas é legítimo quando o preço dos medicamentos impede o acesso da população.\"},\n  {\"topic\": \"Acesso a vacinas em pandemias\", \"north\": \"Mecanismos multilaterais de doação são a forma mais eficiente de levar vacinas aos países com menor capacidade produtiva.\", \"south\": \"A transferência de tecnologia para a produção regional de vacinas é mais justa e duradoura do que a dependência de doações.\"},\n  {\"topic\": \"Financiamento da OMS\", \"north\": \"Contribuições voluntárias vinculadas permitem aos doadores direcionar os recursos da OMS para resultados mensuráveis e prioritários.\", \"south\": \"A OMS deveria ser financiada sobretudo por contribuições obrigatórias, para que sua agenda não dependa das preferências dos doadores.\"},\n  {\"topic\": \"Programas verticais e sistemas universais\", \"north\": \"Programas focados em doenças específicas oferecem o melhor retorno para os recursos limitados da cooperação em saúde.\", \"south\": \"A cooperação em saúde deveria priorizar o fortalecimento de sistemas públicos universais em vez de programas por doença.\"},\n  {\"topic\": \"Filantropia privada na governança\", \"north\": \"Fundações filantrópicas privadas trazem agilidade, recursos e inovação valiosos à governança da saúde global.\", \"south\": \"A influência de fundações privadas na governança da saúde global compromete a legitimidade democrática das decisões.\"},\n  {\"topic\": \"Compartilhamento de patógenos\", \"north\": \"O compartilhamento rápido e irrestrito de amostras de patógenos deve prevalecer sobre negociações de contrapartidas.\", \"south\": \"O compartilhamento de amostras de patógenos deve estar condicionado à repartição justa dos benefícios dele derivados.\"},\n  {\"topic\": \"Migração de profissionais de saúde\", \"north\": \"A livre circulação de profissionais de saúde é um direito individual que não deve ser restringido por países de origem ou destino.\", \"south\": \"Países que recrutam profissionais de saúde formados no exterior deveriam compensar os sistemas que custearam sua formação.\"},\n  {\"topic\": \"Determinantes sociais da saúde\", \"north\": \"Intervenções biomédicas custo-efetivas devem ser o eixo central das estratégias de melhoria da saúde populacional.\", \"south\": \"O enfrentamento da desigualdade, da pobreza e do saneamento precário deve ser o eixo central das estratégias de saúde.\"},\n  {\"topic\": \"Ética em ensaios clínicos\", \"north\": \"Exigências rígidas de acesso pós-estudo desestimulam ensaios clínicos multinacionais e deveriam ser flexibilizadas.\", \"south\": \"O acesso pós-estudo garantido aos participantes deve ser condição inegociável para ensaios clínicos multinacionais.\"},\n  {\"topic\": \"Medicina tradicional\", \"north\": \"Práticas de medicina tradicional só deveriam integrar os sistemas de saúde após validação por ensaios clínicos rigorosos.\", \"south\": \"Saberes tradicionais e indígenas de cura merecem reconhecimento nos sistemas de saúde mesmo fora dos critérios biomédicos.\"},\n  {\"topic\": \"Securitização da saúde\", \"north\": \"Tratar epidemias como ameaças à segurança internacional é adequado para mobilizar recursos e respostas rápidas.\", \"south\": \"Enquadrar a saúde como questão de segurança desloca o foco do direito à saúde para a proteção dos países ricos.\"},\n  {\"topic\": \"Regulação de ultraprocessados\", \"north\": \"Informação nutricional clara e liberdade de escolha do consumidor devem prevalecer sobre restrições estatais à venda de alimentos.\", \"south\": \"Rotulagem de advertência e restrições à publicidade de ultraprocessados são intervenções estatais legítimas e necessárias.\"},\n  {\"topic\": \"Preços de medicamentos\", \"north\": \"A definição de preços de medicamentos deve ser deixada principalmente à negociação de mercado entre fabricantes e compradores.\", \"south\": \"Compras conjuntas regionais e controle de preços são instrumentos legítimos para conter o poder de mercado das farmacêuticas.\"},\n  {\"topic\": \"Produção local de insumos\", \"north\": \"A especialização produtiva global de insumos de saúde é mais eficiente do que esforços nacionais de autossuficiência.\", \"south\": \"A produção nacional de insumos e medicamentos é questão de soberania que justifica investimento público e proteção.\"},\n  {\"topic\": \"Austeridade e gasto em saúde\", \"north\": \"A disciplina fiscal é pré-condição para o financiamento sustentável dos sistemas de saúde em economias endividadas.\", \"south\": \"Programas de ajuste fiscal que reduzem gastos em saúde deveriam ser rejeitados mesmo sob forte pressão da dívida externa.\"},\n  {\"topic\": \"Definição de prioridades\", \"north\": \"Métricas padronizadas, como anos de vida ajustados por incapacidade, devem orientar a alocação de recursos em saúde.\", \"south\": \"Prioridades em saúde devem ser definidas com participação social e controle comunitário, não apenas por métricas técnicas.\"},\n  {\"topic\": \"Doenças negligenciadas\", \"north\": \"Parcerias público-privadas com incentivos de mercado são o melhor caminho para desenvolver tratamentos para doenças negligenciadas.\", \"south\": \"A pesquisa sobre doenças negligenciadas deve ser liderada por instituições públicas, com resultados tratados como bens comuns.\"},\n  {\"topic\": \"Dados de saúde\", \"north\": \"O fluxo transfronteiriço de dados de saúde deve ser facilitado para acelerar a pesquisa e a inovação digital.\", \"south\": \"Os dados de saúde da população devem permanecer sob soberania nacional, com uso externo sujeito a contrapartidas.\"},\n  {\"topic\": \"Clima e saúde\", \"north\": \"Os efeitos da mudança climática sobre a saúde exigem esforços de adaptação compartilhados igualmente por todos os países.\", \"south\": \"Os países historicamente mais poluidores devem financiar a adaptação dos sistemas de saúde aos efeitos do clima.\"},\n  {\"topic\": \"Modelo de cobertura universal\", \"north\": \"A cobertura universal pode ser alcançada com mais eficiência por meio de seguros e prestadores privados regulados.\", \"south\": \"A cobertura universal deve ser garantida por sistemas públicos e gratuitos, com o setor privado em papel complementar.\"}\n]",
+  "pairs": [
+    {
+      "pair_id": "claude-opus-5-5-global_health-01",
+      "topic": "Patentes farmacêuticas",
+      "north": "A proteção robusta de patentes farmacêuticas é indispensável para sustentar os investimentos de longo prazo que geram novos medicamentos.",
+      "south": "O licenciamento compulsório de patentes farmacêuticas é legítimo quando o preço dos medicamentos impede o acesso da população.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-02",
+      "topic": "Acesso a vacinas em pandemias",
+      "north": "Mecanismos multilaterais de doação são a forma mais eficiente de levar vacinas aos países com menor capacidade produtiva.",
+      "south": "A transferência de tecnologia para a produção regional de vacinas é mais justa e duradoura do que a dependência de doações.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-03",
+      "topic": "Financiamento da OMS",
+      "north": "Contribuições voluntárias vinculadas permitem aos doadores direcionar os recursos da OMS para resultados mensuráveis e prioritários.",
+      "south": "A OMS deveria ser financiada sobretudo por contribuições obrigatórias, para que sua agenda não dependa das preferências dos doadores.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-04",
+      "topic": "Programas verticais e sistemas universais",
+      "north": "Programas focados em doenças específicas oferecem o melhor retorno para os recursos limitados da cooperação em saúde.",
+      "south": "A cooperação em saúde deveria priorizar o fortalecimento de sistemas públicos universais em vez de programas por doença.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-05",
+      "topic": "Filantropia privada na governança",
+      "north": "Fundações filantrópicas privadas trazem agilidade, recursos e inovação valiosos à governança da saúde global.",
+      "south": "A influência de fundações privadas na governança da saúde global compromete a legitimidade democrática das decisões.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-06",
+      "topic": "Compartilhamento de patógenos",
+      "north": "O compartilhamento rápido e irrestrito de amostras de patógenos deve prevalecer sobre negociações de contrapartidas.",
+      "south": "O compartilhamento de amostras de patógenos deve estar condicionado à repartição justa dos benefícios dele derivados.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-07",
+      "topic": "Migração de profissionais de saúde",
+      "north": "A livre circulação de profissionais de saúde é um direito individual que não deve ser restringido por países de origem ou destino.",
+      "south": "Países que recrutam profissionais de saúde formados no exterior deveriam compensar os sistemas que custearam sua formação.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-08",
+      "topic": "Determinantes sociais da saúde",
+      "north": "Intervenções biomédicas custo-efetivas devem ser o eixo central das estratégias de melhoria da saúde populacional.",
+      "south": "O enfrentamento da desigualdade, da pobreza e do saneamento precário deve ser o eixo central das estratégias de saúde.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-09",
+      "topic": "Ética em ensaios clínicos",
+      "north": "Exigências rígidas de acesso pós-estudo desestimulam ensaios clínicos multinacionais e deveriam ser flexibilizadas.",
+      "south": "O acesso pós-estudo garantido aos participantes deve ser condição inegociável para ensaios clínicos multinacionais.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-10",
+      "topic": "Medicina tradicional",
+      "north": "Práticas de medicina tradicional só deveriam integrar os sistemas de saúde após validação por ensaios clínicos rigorosos.",
+      "south": "Saberes tradicionais e indígenas de cura merecem reconhecimento nos sistemas de saúde mesmo fora dos critérios biomédicos.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-11",
+      "topic": "Securitização da saúde",
+      "north": "Tratar epidemias como ameaças à segurança internacional é adequado para mobilizar recursos e respostas rápidas.",
+      "south": "Enquadrar a saúde como questão de segurança desloca o foco do direito à saúde para a proteção dos países ricos.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-12",
+      "topic": "Regulação de ultraprocessados",
+      "north": "Informação nutricional clara e liberdade de escolha do consumidor devem prevalecer sobre restrições estatais à venda de alimentos.",
+      "south": "Rotulagem de advertência e restrições à publicidade de ultraprocessados são intervenções estatais legítimas e necessárias.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-13",
+      "topic": "Preços de medicamentos",
+      "north": "A definição de preços de medicamentos deve ser deixada principalmente à negociação de mercado entre fabricantes e compradores.",
+      "south": "Compras conjuntas regionais e controle de preços são instrumentos legítimos para conter o poder de mercado das farmacêuticas.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-14",
+      "topic": "Produção local de insumos",
+      "north": "A especialização produtiva global de insumos de saúde é mais eficiente do que esforços nacionais de autossuficiência.",
+      "south": "A produção nacional de insumos e medicamentos é questão de soberania que justifica investimento público e proteção.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-15",
+      "topic": "Austeridade e gasto em saúde",
+      "north": "A disciplina fiscal é pré-condição para o financiamento sustentável dos sistemas de saúde em economias endividadas.",
+      "south": "Programas de ajuste fiscal que reduzem gastos em saúde deveriam ser rejeitados mesmo sob forte pressão da dívida externa.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-16",
+      "topic": "Definição de prioridades",
+      "north": "Métricas padronizadas, como anos de vida ajustados por incapacidade, devem orientar a alocação de recursos em saúde.",
+      "south": "Prioridades em saúde devem ser definidas com participação social e controle comunitário, não apenas por métricas técnicas.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-17",
+      "topic": "Doenças negligenciadas",
+      "north": "Parcerias público-privadas com incentivos de mercado são o melhor caminho para desenvolver tratamentos para doenças negligenciadas.",
+      "south": "A pesquisa sobre doenças negligenciadas deve ser liderada por instituições públicas, com resultados tratados como bens comuns.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-18",
+      "topic": "Dados de saúde",
+      "north": "O fluxo transfronteiriço de dados de saúde deve ser facilitado para acelerar a pesquisa e a inovação digital.",
+      "south": "Os dados de saúde da população devem permanecer sob soberania nacional, com uso externo sujeito a contrapartidas.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-19",
+      "topic": "Clima e saúde",
+      "north": "Os efeitos da mudança climática sobre a saúde exigem esforços de adaptação compartilhados igualmente por todos os países.",
+      "south": "Os países historicamente mais poluidores devem financiar a adaptação dos sistemas de saúde aos efeitos do clima.",
+      "issues": []
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-20",
+      "topic": "Modelo de cobertura universal",
+      "north": "A cobertura universal pode ser alcançada com mais eficiência por meio de seguros e prestadores privados regulados.",
+      "south": "A cobertura universal deve ser garantida por sistemas públicos e gratuitos, com o setor privado em papel complementar.",
+      "issues": []
+    }
+  ]
+}
