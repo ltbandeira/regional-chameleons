@@ -3,8 +3,7 @@
 Runs every generator in config.yaml over every axis, one request each, and writes
 data/generated/<generator>/<axis>.json with the prompts, the raw response and the parsed
 pairs. Pairs that fail the proposal's automatic checks are kept, with the problems listed
-in `issues`. Existing files are skipped, so a rerun resumes where it stopped; delete a
-file to regenerate it. If a response cannot be parsed, it is saved to <axis>.error.json.
+in `issues`.
 
 Usage: uv run python scripts/generate_pairs.py
 """

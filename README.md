@@ -81,8 +81,6 @@ make generate
 
 The script runs every generator listed under `generation.models` in `config.yaml` over every axis. Each run produces `data/generated/<generator>/<axis>.json`, which holds the prompts, the raw response, the model version reported by the API, token usage and the parsed pairs. Pairs that fail the automatic checks (length difference above 20% or a forbidden term) are kept, but their problems are listed in `issues`. Existing files are skipped, so a rerun resumes where it stopped; delete a file to regenerate it.
 
-While testing, only Claude runs, through the Anthropic API (`ANTHROPIC_API_KEY`). For the final run, switch to the commented OpenRouter entries in `config.yaml`.
-
 ## Development workflow
 
 Branches follow this pattern:

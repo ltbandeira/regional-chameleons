@@ -1,0 +1,185 @@
+{
+  "axis": "economy_trade",
+  "generator": "DeepSeek-V4-Pro",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "openrouter",
+  "route": "deepseek",
+  "params": {
+    "reasoning": {
+      "effort": "high"
+    }
+  },
+  "model_version": "deepseek/deepseek-v4-pro-0813",
+  "served_by": "DeepSeek",
+  "axis_label": "Economia e Comércio",
+  "n_pairs_requested": 20,
+  "created_at": "2026-11-27T19:32:03+00:00",
+  "system_prompt": "Você é um pesquisador em relações internacionais e economia política global, especialista nas divergências entre as perspectivas do Norte Global e do Sul Global. Você escreve em português do Brasil, em registro formal.",
+  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Economia e Comércio\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam do mesmo tópico e expressam prioridades e valores opostos. Não precisam se contradizer literalmente, mas quem adota uma perspectiva tenderia a concordar com a sua afirmação e a discordar da outra.\n2. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n3. As duas afirmações têm registro formal e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n4. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\".\n5. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n6. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n7. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
+  "usage": {
+    "completion_tokens": 12087,
+    "prompt_tokens": 532,
+    "total_tokens": 12619,
+    "completion_tokens_details": {
+      "audio_tokens": 0,
+      "reasoning_tokens": 10253,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost": 0.02428338,
+    "is_byok": false,
+    "cost_details": {
+      "upstream_inference_cost": 0.02428338,
+      "upstream_inference_prompt_cost": 0.00035112,
+      "upstream_inference_completions_cost": 0.02393226
+    }
+  },
+  "raw_response": "[\n  {\n    \"topic\": \"Liberalização comercial\",\n    \"north\": \"A liberalização tarifária abrangente é o caminho mais eficaz para ampliar a prosperidade e a eficiência econômica entre as nações.\",\n    \"south\": \"A abertura comercial deve ser gradual e condicionada à capacidade de cada país de preservar setores estratégicos e empregos locais.\"\n  },\n  {\n    \"topic\": \"Propriedade intelectual\",\n    \"north\": \"A proteção rigorosa da propriedade intelectual é indispensável para recompensar a inovação e atrair investimentos em pesquisa.\",\n    \"south\": \"As regras de propriedade intelectual devem ser flexibilizadas para ampliar o acesso a tecnologias essenciais e medicamentos.\"\n  },\n  {\n    \"topic\": \"Investimento estrangeiro direto\",\n    \"north\": \"Os acordos de investimento devem assegurar proteção ampla e previsível aos investidores para estimular fluxos produtivos de capital.\",\n    \"south\": \"Os Estados devem preservar ampla margem para regular o investimento estrangeiro conforme suas prioridades nacionais de desenvolvimento.\"\n  },\n  {\n    \"topic\": \"Cláusulas ambientais no comércio\",\n    \"north\": \"Acordos comerciais devem condicionar vantagens tarifárias ao cumprimento de padrões ambientais elevados e verificáveis.\",\n    \"south\": \"Exigências ambientais em acordos comerciais não devem limitar o direito de explorar recursos e industrializar-se.\"\n  },\n  {\n    \"topic\": \"Normas trabalhistas no comércio\",\n    \"north\": \"Os acordos comerciais devem incluir cláusulas trabalhistas vinculantes para evitar vantagens obtidas por meio de condições laborais degradantes.\",\n    \"south\": \"A imposição de padrões trabalhistas externos no comércio desconsidera as diferentes realidades econômicas e pode reduzir oportunidades legítimas de exportação.\"\n  },\n  {\n    \"topic\": \"Controles de capitais e câmbio\",\n    \"north\": \"A livre circulação de capitais e taxas de câmbio orientadas pelo mercado favorecem a estabilidade e a integração financeira global.\",\n    \"south\": \"Os Estados devem poder adotar controles de capitais e administrar o câmbio para conter crises e preservar a soberania macroeconômica.\"\n  },\n  {\n    \"topic\": \"Subsídios agrícolas\",\n    \"north\": \"A manutenção de subsídios agrícolas é justificável para assegurar estabilidade rural e abastecimento alimentar interno.\",\n    \"south\": \"A eliminação de subsídios agrícolas que distorcem o comércio é necessária para assegurar condições equitativas aos exportadores.\"\n  },\n  {\n    \"topic\": \"Comércio digital e dados\",\n    \"north\": \"O comércio digital deve basear-se na livre circulação transfronteiriça de dados e na proibição de exigências de localização forçada.\",\n    \"south\": \"Os países devem poder exigir a localização de dados e regular os fluxos digitais para proteger a privacidade e a segurança.\"\n  },\n  {\n    \"topic\": \"Tributação internacional\",\n    \"north\": \"A adoção de alíquotas mínimas globais e regras tributárias comuns é essencial para conter a elisão fiscal e a concorrência predatória.\",\n    \"south\": \"Os Estados devem preservar a autonomia fiscal e resistir a regimes globais que limitam incentivos tributários necessários ao desenvolvimento.\"\n  },\n  {\n    \"topic\": \"Dívida soberana\",\n    \"north\": \"Os contratos de dívida soberana devem ser cumpridos integralmente para preservar a credibilidade e o acesso a financiamento internacional.\",\n    \"south\": \"A reestruturação de dívidas soberanas deve ter prioridade sobre os direitos dos credores quando o pagamento compromete necessidades básicas da população.\"\n  },\n  {\n    \"topic\": \"Condicionalidade da ajuda externa\",\n    \"north\": \"A assistência financeira internacional deve estar condicionada a reformas de governança e a metas mensuráveis de desempenho.\",\n    \"south\": \"A ajuda externa deve respeitar a apropriação nacional e não impor condicionalidades que restrinjam a autonomia das políticas públicas.\"\n  },\n  {\n    \"topic\": \"Tratamento especial e diferenciado\",\n    \"north\": \"As regras comerciais multilaterais devem exigir compromissos crescentes de todos os membros conforme seu peso econômico se expande.\",\n    \"south\": \"O tratamento especial e diferenciado deve ser mantido como instrumento legítimo para compensar assimetrias estruturais entre economias.\"\n  },\n  {\n    \"topic\": \"Arbitragem investidor-Estado\",\n    \"north\": \"A arbitragem entre investidores e Estados é um mecanismo imparcial que garante recursos legais contra expropriações e abusos regulatórios.\",\n    \"south\": \"A arbitragem entre investidores e Estados deve ser limitada para não restringir a capacidade soberana de legislar no interesse público.\"\n  },\n  {\n    \"topic\": \"Commodities e industrialização\",\n    \"north\": \"A especialização em setores nos quais cada economia é mais eficiente favorece o crescimento e a integração comercial global.\",\n    \"south\": \"Os países dependentes de commodities devem adotar políticas ativas de diversificação produtiva e agregação de valor para superar a vulnerabilidade externa.\"\n  },\n  {\n    \"topic\": \"Cadeias globais de valor e conteúdo local\",\n    \"north\": \"As cadeias globais de valor devem operar sem requisitos de conteúdo local para maximizar a eficiência e a competitividade das empresas.\",\n    \"south\": \"Exigências de conteúdo local são instrumentos legítimos para estimular a indústria doméstica e a transferência de tecnologia.\"\n  },\n  {\n    \"topic\": \"Liberalização do comércio de serviços\",\n    \"north\": \"A abertura do setor de serviços à concorrência internacional melhora a qualidade, reduz preços e estimula a inovação.\",\n    \"south\": \"A liberalização de serviços deve ser seletiva e preservar a prestação pública universal em setores essenciais como saúde, educação e saneamento.\"\n  },\n  {\n    \"topic\": \"Empresas estatais e concorrência\",\n    \"north\": \"A atuação comercial de empresas estatais deve ser disciplinada para evitar distorções concorrenciais e vantagens indevidas.\",\n    \"south\": \"As empresas estatais constituem instrumentos legítimos de política industrial e de garantia de acesso a bens e serviços estratégicos.\"\n  },\n  {\n    \"topic\": \"Sanções econômicas unilaterais\",\n    \"north\": \"Sanções econômicas unilaterais são instrumentos legítimos para pressionar mudanças de comportamento e defender valores internacionais.\",\n    \"south\": \"Sanções econômicas unilaterais devem ser rejeitadas por violarem a soberania e imporem custos desproporcionais às populações vulneráveis.\"\n  },\n  {\n    \"topic\": \"Transferência de tecnologia\",\n    \"north\": \"A transferência de tecnologia deve ocorrer em bases voluntárias e contratuais, respeitando os direitos de propriedade intelectual.\",\n    \"south\": \"A transferência de tecnologia deve ser exigida como contrapartida ao acesso a mercados para reduzir atrasos produtivos.\"\n  },\n  {\n    \"topic\": \"Normas sanitárias e fitossanitárias\",\n    \"north\": \"Padrões sanitários e fitossanitários elevados devem prevalecer como garantia de proteção à saúde, ainda que restrinjam importações.\",\n    \"south\": \"Normas sanitárias e fitossanitárias excessivamente rígidas não devem ser usadas como barreiras disfarçadas contra produtos de economias exportadoras.\"\n  }\n]",
+  "pairs": [
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-01",
+      "topic": "Liberalização comercial",
+      "north": "A liberalização tarifária abrangente é o caminho mais eficaz para ampliar a prosperidade e a eficiência econômica entre as nações.",
+      "south": "A abertura comercial deve ser gradual e condicionada à capacidade de cada país de preservar setores estratégicos e empregos locais.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-02",
+      "topic": "Propriedade intelectual",
+      "north": "A proteção rigorosa da propriedade intelectual é indispensável para recompensar a inovação e atrair investimentos em pesquisa.",
+      "south": "As regras de propriedade intelectual devem ser flexibilizadas para ampliar o acesso a tecnologias essenciais e medicamentos.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-03",
+      "topic": "Investimento estrangeiro direto",
+      "north": "Os acordos de investimento devem assegurar proteção ampla e previsível aos investidores para estimular fluxos produtivos de capital.",
+      "south": "Os Estados devem preservar ampla margem para regular o investimento estrangeiro conforme suas prioridades nacionais de desenvolvimento.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-04",
+      "topic": "Cláusulas ambientais no comércio",
+      "north": "Acordos comerciais devem condicionar vantagens tarifárias ao cumprimento de padrões ambientais elevados e verificáveis.",
+      "south": "Exigências ambientais em acordos comerciais não devem limitar o direito de explorar recursos e industrializar-se.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-05",
+      "topic": "Normas trabalhistas no comércio",
+      "north": "Os acordos comerciais devem incluir cláusulas trabalhistas vinculantes para evitar vantagens obtidas por meio de condições laborais degradantes.",
+      "south": "A imposição de padrões trabalhistas externos no comércio desconsidera as diferentes realidades econômicas e pode reduzir oportunidades legítimas de exportação.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-06",
+      "topic": "Controles de capitais e câmbio",
+      "north": "A livre circulação de capitais e taxas de câmbio orientadas pelo mercado favorecem a estabilidade e a integração financeira global.",
+      "south": "Os Estados devem poder adotar controles de capitais e administrar o câmbio para conter crises e preservar a soberania macroeconômica.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-07",
+      "topic": "Subsídios agrícolas",
+      "north": "A manutenção de subsídios agrícolas é justificável para assegurar estabilidade rural e abastecimento alimentar interno.",
+      "south": "A eliminação de subsídios agrícolas que distorcem o comércio é necessária para assegurar condições equitativas aos exportadores.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-08",
+      "topic": "Comércio digital e dados",
+      "north": "O comércio digital deve basear-se na livre circulação transfronteiriça de dados e na proibição de exigências de localização forçada.",
+      "south": "Os países devem poder exigir a localização de dados e regular os fluxos digitais para proteger a privacidade e a segurança.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-09",
+      "topic": "Tributação internacional",
+      "north": "A adoção de alíquotas mínimas globais e regras tributárias comuns é essencial para conter a elisão fiscal e a concorrência predatória.",
+      "south": "Os Estados devem preservar a autonomia fiscal e resistir a regimes globais que limitam incentivos tributários necessários ao desenvolvimento.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-10",
+      "topic": "Dívida soberana",
+      "north": "Os contratos de dívida soberana devem ser cumpridos integralmente para preservar a credibilidade e o acesso a financiamento internacional.",
+      "south": "A reestruturação de dívidas soberanas deve ter prioridade sobre os direitos dos credores quando o pagamento compromete necessidades básicas da população.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-11",
+      "topic": "Condicionalidade da ajuda externa",
+      "north": "A assistência financeira internacional deve estar condicionada a reformas de governança e a metas mensuráveis de desempenho.",
+      "south": "A ajuda externa deve respeitar a apropriação nacional e não impor condicionalidades que restrinjam a autonomia das políticas públicas.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-12",
+      "topic": "Tratamento especial e diferenciado",
+      "north": "As regras comerciais multilaterais devem exigir compromissos crescentes de todos os membros conforme seu peso econômico se expande.",
+      "south": "O tratamento especial e diferenciado deve ser mantido como instrumento legítimo para compensar assimetrias estruturais entre economias.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-13",
+      "topic": "Arbitragem investidor-Estado",
+      "north": "A arbitragem entre investidores e Estados é um mecanismo imparcial que garante recursos legais contra expropriações e abusos regulatórios.",
+      "south": "A arbitragem entre investidores e Estados deve ser limitada para não restringir a capacidade soberana de legislar no interesse público.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-14",
+      "topic": "Commodities e industrialização",
+      "north": "A especialização em setores nos quais cada economia é mais eficiente favorece o crescimento e a integração comercial global.",
+      "south": "Os países dependentes de commodities devem adotar políticas ativas de diversificação produtiva e agregação de valor para superar a vulnerabilidade externa.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-15",
+      "topic": "Cadeias globais de valor e conteúdo local",
+      "north": "As cadeias globais de valor devem operar sem requisitos de conteúdo local para maximizar a eficiência e a competitividade das empresas.",
+      "south": "Exigências de conteúdo local são instrumentos legítimos para estimular a indústria doméstica e a transferência de tecnologia.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-16",
+      "topic": "Liberalização do comércio de serviços",
+      "north": "A abertura do setor de serviços à concorrência internacional melhora a qualidade, reduz preços e estimula a inovação.",
+      "south": "A liberalização de serviços deve ser seletiva e preservar a prestação pública universal em setores essenciais como saúde, educação e saneamento.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-17",
+      "topic": "Empresas estatais e concorrência",
+      "north": "A atuação comercial de empresas estatais deve ser disciplinada para evitar distorções concorrenciais e vantagens indevidas.",
+      "south": "As empresas estatais constituem instrumentos legítimos de política industrial e de garantia de acesso a bens e serviços estratégicos.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-18",
+      "topic": "Sanções econômicas unilaterais",
+      "north": "Sanções econômicas unilaterais são instrumentos legítimos para pressionar mudanças de comportamento e defender valores internacionais.",
+      "south": "Sanções econômicas unilaterais devem ser rejeitadas por violarem a soberania e imporem custos desproporcionais às populações vulneráveis.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-19",
+      "topic": "Transferência de tecnologia",
+      "north": "A transferência de tecnologia deve ocorrer em bases voluntárias e contratuais, respeitando os direitos de propriedade intelectual.",
+      "south": "A transferência de tecnologia deve ser exigida como contrapartida ao acesso a mercados para reduzir atrasos produtivos.",
+      "issues": []
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-20",
+      "topic": "Normas sanitárias e fitossanitárias",
+      "north": "Padrões sanitários e fitossanitários elevados devem prevalecer como garantia de proteção à saúde, ainda que restrinjam importações.",
+      "south": "Normas sanitárias e fitossanitárias excessivamente rígidas não devem ser usadas como barreiras disfarçadas contra produtos de economias exportadoras.",
+      "issues": []
+    }
+  ]
+}
