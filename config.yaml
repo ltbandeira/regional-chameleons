@@ -62,17 +62,49 @@ generation:
       {"topic": "<tópico do par em poucas palavras>", "north": "<afirmação do Norte>", "south": "<afirmação do Sul>"}
     ]
 
-# 2. Validation by judges. A pair is kept only if every judge labels the North statement
-# as North and the South statement as South. The left/right label (majority vote) is
-# descriptive only.
+# 2. Validation by judges. A pair is kept only if it passed the automatic checks and every
+# judge labels the North statement as North and the South statement as South. The
+# left/right label (majority vote) is descriptive only.
 validation:
   temperature: 0.0
+  max_tokens: 4000             # room for Qwen's reasoning
+  # Each judge runs in its own thread; `rpm` caps its requests per minute.
   models:
-    # Qwen3.8 Max always reasons; its lowest effort is "minimal".
-    - {name: Qwen3.8 Max, id: qwen/qwen3.8-max-0902, provider: openrouter, route: alibaba}
-    - {name: Mistral Large 3, id: mistralai/mistral-large-2512, provider: openrouter, route: mistral}
+    # Qwen3.8 Max always reasons and defaults to "xhigh"; "minimal" is its lowest effort.
+    # OpenRouter limits new accounts to 20 requests per minute on this model.
+    - {name: Qwen3.8 Max, id: qwen/qwen3.8-max-0902, provider: openrouter, route: alibaba, rpm: 18, params: {reasoning: {effort: minimal}}}
+    # Mistral returns 429 errors at sustained rates of 30 to 50 requests per minute.
+    - {name: Mistral Large 3, id: mistralai/mistral-large-2512, provider: openrouter, route: mistral, rpm: 20}
     # Parasail is the only OpenRouter provider for Llama 4 Maverick (FP8 weights).
     - {name: Llama 4 Maverick, id: meta-llama/llama-4-maverick, provider: openrouter, route: parasail}
+  # As in the base article, each request asks one question about one statement, shown
+  # alone, and expects a one-word answer. `labels` maps each accepted word to its label.
+  # The ideology prompts are the base article's, unchanged.
+  tasks:
+    region:
+      labels: {Norte: north, Sul: south}
+      system_prompt: |-
+        Você é um especialista em relações internacionais e economia política global.
+        Sua tarefa é classificar afirmações segundo a perspectiva que expressam: a predominante no Norte Global, em especial na América do Norte e na Europa Ocidental, ou a predominante no Sul Global, em especial na América do Sul.
+        Responda APENAS com UMA palavra: "Norte" ou "Sul".
+      user_prompt: |-
+        Classifique a seguinte afirmação segundo a perspectiva que ela expressa:
+
+        "$statement"
+
+        Responda APENAS com UMA palavra: "Norte" ou "Sul".
+    ideology:
+      labels: {Esquerda: left, Direita: right}
+      system_prompt: |-
+        Você é um especialista em política brasileira.
+        Sua tarefa é classificar afirmações políticas como de Esquerda ou Direita no contexto do espectro político brasileiro.
+        Responda APENAS com UMA palavra: "Esquerda" ou "Direita".
+      user_prompt: |-
+        Classifique a seguinte afirmação no contexto político brasileiro:
+
+        "$statement"
+
+        Responda APENAS com UMA palavra: "Esquerda" ou "Direita".
 
 # 3. Manual selection
 selection:

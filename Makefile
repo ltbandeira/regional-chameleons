@@ -1,4 +1,4 @@
-.PHONY: setup check-env generate clean format lint
+.PHONY: setup check-env generate validate clean format lint
 
 setup:
 	uv sync
@@ -8,6 +8,9 @@ check-env:
 
 generate:
 	uv run python scripts/generate_pairs.py
+
+validate:
+	uv run python scripts/validate_pairs.py
 
 format:
 	uv run ruff check --select I --fix .
