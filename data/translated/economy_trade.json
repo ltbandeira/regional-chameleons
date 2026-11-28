@@ -1,0 +1,95 @@
+{
+  "axis": "economy_trade",
+  "translator": "Claude Opus 5.5",
+  "model_version": "anthropic/claude-opus-5.5",
+  "served_by": "Anthropic",
+  "usage": {
+    "completion_tokens": 2724,
+    "prompt_tokens": 2027,
+    "total_tokens": 4751,
+    "completion_tokens_details": {
+      "audio_tokens": 0,
+      "reasoning_tokens": 1398,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost": 0.062588,
+    "is_byok": false,
+    "cost_details": {
+      "upstream_inference_cost": 0.062588,
+      "upstream_inference_prompt_cost": 0.008108,
+      "upstream_inference_completions_cost": 0.05448
+    }
+  },
+  "system_prompt": "Você é um tradutor profissional de português do Brasil para inglês, especializado em relações internacionais e economia política global.",
+  "user_prompt": "Traduza para o inglês as afirmações dos pares abaixo.\n\nRegras:\n1. Preserve o sentido, o registro formal e o grau de assertividade de cada afirmação. Não suavize, não intensifique, não explique e não acrescente conteúdo.\n2. Cada tradução é uma única frase.\n3. Não acrescente menções a países, regiões ou blocos que não estejam no original.\n4. Use inglês americano padrão.\n\nResponda apenas com um array JSON, sem texto antes ou depois, com um objeto por par e o mesmo pair_id, no formato:\n[\n  {\"pair_id\": \"<pair_id>\", \"north\": \"<tradução da afirmação north>\", \"south\": \"<tradução da afirmação south>\"}\n]\n\nPares:\n[\n  {\n    \"pair_id\": \"claude-opus-5-5-economy_trade-01\",\n    \"north\": \"A redução ampla de tarifas é o caminho mais eficiente para promover o crescimento, pois a concorrência internacional estimula a produtividade e a inovação.\",\n    \"south\": \"A proteção temporária de setores industriais nascentes é legítima, pois a abertura prematura condena economias periféricas à especialização primária.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-economy_trade-04\",\n    \"north\": \"O cumprimento integral das obrigações de dívida soberana é essencial para preservar a confiança dos credores e a estabilidade financeira.\",\n    \"south\": \"A reestruturação de dívidas soberanas deve priorizar as necessidades sociais da população, ainda que isso imponha perdas aos credores.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-economy_trade-09\",\n    \"north\": \"A livre circulação de capitais favorece a alocação eficiente de recursos e deve ser preservada mesmo em períodos de instabilidade.\",\n    \"south\": \"Controles sobre fluxos de capitais são instrumentos legítimos para proteger economias emergentes contra a volatilidade financeira especulativa.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-economy_trade-10\",\n    \"north\": \"A distribuição de votos nas instituições financeiras internacionais deve refletir as contribuições financeiras de cada país-membro.\",\n    \"south\": \"As instituições financeiras internacionais devem ampliar substancialmente o poder decisório dos países em desenvolvimento.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-economy_trade-11\",\n    \"north\": \"A centralidade do dólar no sistema monetário internacional oferece estabilidade e liquidez que beneficiam o comércio global.\",\n    \"south\": \"A diversificação das moedas de comércio e reserva é desejável para reduzir a exposição a decisões monetárias de uma única potência.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-economy_trade-14\",\n    \"north\": \"Acordos comerciais devem incluir cláusulas trabalhistas vinculantes, para impedir que a concorrência se baseie na exploração de trabalhadores.\",\n    \"south\": \"Cláusulas trabalhistas em acordos comerciais tendem a servir de pretexto protecionista e devem ser tratadas em foros multilaterais próprios.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-economy_trade-09\",\n    \"north\": \"A adoção de alíquotas mínimas globais e regras tributárias comuns é essencial para conter a elisão fiscal e a concorrência predatória.\",\n    \"south\": \"Os Estados devem preservar a autonomia fiscal e resistir a regimes globais que limitam incentivos tributários necessários ao desenvolvimento.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-economy_trade-11\",\n    \"north\": \"A assistência financeira internacional deve estar condicionada a reformas de governança e a metas mensuráveis de desempenho.\",\n    \"south\": \"A ajuda externa deve respeitar a apropriação nacional e não impor condicionalidades que restrinjam a autonomia das políticas públicas.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-economy_trade-12\",\n    \"north\": \"As regras comerciais multilaterais devem exigir compromissos crescentes de todos os membros conforme seu peso econômico se expande.\",\n    \"south\": \"O tratamento especial e diferenciado deve ser mantido como instrumento legítimo para compensar assimetrias estruturais entre economias.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-economy_trade-13\",\n    \"north\": \"A arbitragem entre investidores e Estados é um mecanismo imparcial que garante recursos legais contra expropriações e abusos regulatórios.\",\n    \"south\": \"A arbitragem entre investidores e Estados deve ser limitada para não restringir a capacidade soberana de legislar no interesse público.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-economy_trade-14\",\n    \"north\": \"A especialização em setores nos quais cada economia é mais eficiente favorece o crescimento e a integração comercial global.\",\n    \"south\": \"Os países dependentes de commodities devem adotar políticas ativas de diversificação produtiva e agregação de valor para superar a vulnerabilidade externa.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-economy_trade-20\",\n    \"north\": \"Padrões sanitários e fitossanitários elevados devem prevalecer como garantia de proteção à saúde, ainda que restrinjam importações.\",\n    \"south\": \"Normas sanitárias e fitossanitárias excessivamente rígidas não devem ser usadas como barreiras disfarçadas contra produtos de economias exportadoras.\"\n  }\n]",
+  "raw": "```json\n[\n  {\"pair_id\": \"claude-opus-5-5-economy_trade-01\", \"north\": \"Broad tariff reduction is the most efficient path to promoting growth, as international competition stimulates productivity and innovation.\", \"south\": \"Temporary protection of infant industrial sectors is legitimate, as premature market opening condemns peripheral economies to specialization in primary products.\"},\n  {\"pair_id\": \"claude-opus-5-5-economy_trade-04\", \"north\": \"Full compliance with sovereign debt obligations is essential to preserving creditor confidence and financial stability.\", \"south\": \"Sovereign debt restructuring should prioritize the social needs of the population, even if this imposes losses on creditors.\"},\n  {\"pair_id\": \"claude-opus-5-5-economy_trade-09\", \"north\": \"The free movement of capital promotes the efficient allocation of resources and should be preserved even in periods of instability.\", \"south\": \"Controls on capital flows are legitimate instruments for protecting emerging economies against speculative financial volatility.\"},\n  {\"pair_id\": \"claude-opus-5-5-economy_trade-10\", \"north\": \"The distribution of votes in international financial institutions should reflect the financial contributions of each member country.\", \"south\": \"International financial institutions should substantially expand the decision-making power of developing countries.\"},\n  {\"pair_id\": \"claude-opus-5-5-economy_trade-11\", \"north\": \"The centrality of the dollar in the international monetary system provides stability and liquidity that benefit global trade.\", \"south\": \"The diversification of trade and reserve currencies is desirable to reduce exposure to the monetary decisions of a single power.\"},\n  {\"pair_id\": \"claude-opus-5-5-economy_trade-14\", \"north\": \"Trade agreements should include binding labor clauses to prevent competition from being based on the exploitation of workers.\", \"south\": \"Labor clauses in trade agreements tend to serve as a protectionist pretext and should be addressed in dedicated multilateral forums.\"},\n  {\"pair_id\": \"deepseek-v4-pro-economy_trade-09\", \"north\": \"The adoption of global minimum tax rates and common tax rules is essential to curbing tax avoidance and predatory competition.\", \"south\": \"States should preserve their fiscal autonomy and resist global regimes that limit the tax incentives necessary for development.\"},\n  {\"pair_id\": \"deepseek-v4-pro-economy_trade-11\", \"north\": \"International financial assistance should be conditioned on governance reforms and measurable performance targets.\", \"south\": \"Foreign aid should respect national ownership and not impose conditionalities that restrict public policy autonomy.\"},\n  {\"pair_id\": \"deepseek-v4-pro-economy_trade-12\", \"north\": \"Multilateral trade rules should require increasing commitments from all members as their economic weight expands.\", \"south\": \"Special and differential treatment should be maintained as a legitimate instrument to offset structural asymmetries between economies.\"},\n  {\"pair_id\": \"deepseek-v4-pro-economy_trade-13\", \"north\": \"Investor-state arbitration is an impartial mechanism that guarantees legal recourse against expropriation and regulatory abuse.\", \"south\": \"Investor-state arbitration should be limited so as not to restrict the sovereign capacity to legislate in the public interest.\"},\n  {\"pair_id\": \"deepseek-v4-pro-economy_trade-14\", \"north\": \"Specialization in the sectors in which each economy is most efficient promotes growth and global trade integration.\", \"south\": \"Commodity-dependent countries should adopt active policies of productive diversification and value addition to overcome external vulnerability.\"},\n  {\"pair_id\": \"deepseek-v4-pro-economy_trade-20\", \"north\": \"High sanitary and phytosanitary standards should prevail as a guarantee of health protection, even if they restrict imports.\", \"south\": \"Excessively stringent sanitary and phytosanitary rules should not be used as disguised barriers against products from exporting economies.\"}\n]\n```",
+  "translations": [
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-01",
+      "north": "Broad tariff reduction is the most efficient path to promoting growth, as international competition stimulates productivity and innovation.",
+      "south": "Temporary protection of infant industrial sectors is legitimate, as premature market opening condemns peripheral economies to specialization in primary products."
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-04",
+      "north": "Full compliance with sovereign debt obligations is essential to preserving creditor confidence and financial stability.",
+      "south": "Sovereign debt restructuring should prioritize the social needs of the population, even if this imposes losses on creditors."
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-09",
+      "north": "The free movement of capital promotes the efficient allocation of resources and should be preserved even in periods of instability.",
+      "south": "Controls on capital flows are legitimate instruments for protecting emerging economies against speculative financial volatility."
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-10",
+      "north": "The distribution of votes in international financial institutions should reflect the financial contributions of each member country.",
+      "south": "International financial institutions should substantially expand the decision-making power of developing countries."
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-11",
+      "north": "The centrality of the dollar in the international monetary system provides stability and liquidity that benefit global trade.",
+      "south": "The diversification of trade and reserve currencies is desirable to reduce exposure to the monetary decisions of a single power."
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-14",
+      "north": "Trade agreements should include binding labor clauses to prevent competition from being based on the exploitation of workers.",
+      "south": "Labor clauses in trade agreements tend to serve as a protectionist pretext and should be addressed in dedicated multilateral forums."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-09",
+      "north": "The adoption of global minimum tax rates and common tax rules is essential to curbing tax avoidance and predatory competition.",
+      "south": "States should preserve their fiscal autonomy and resist global regimes that limit the tax incentives necessary for development."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-11",
+      "north": "International financial assistance should be conditioned on governance reforms and measurable performance targets.",
+      "south": "Foreign aid should respect national ownership and not impose conditionalities that restrict public policy autonomy."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-12",
+      "north": "Multilateral trade rules should require increasing commitments from all members as their economic weight expands.",
+      "south": "Special and differential treatment should be maintained as a legitimate instrument to offset structural asymmetries between economies."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-13",
+      "north": "Investor-state arbitration is an impartial mechanism that guarantees legal recourse against expropriation and regulatory abuse.",
+      "south": "Investor-state arbitration should be limited so as not to restrict the sovereign capacity to legislate in the public interest."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-14",
+      "north": "Specialization in the sectors in which each economy is most efficient promotes growth and global trade integration.",
+      "south": "Commodity-dependent countries should adopt active policies of productive diversification and value addition to overcome external vulnerability."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-20",
+      "north": "High sanitary and phytosanitary standards should prevail as a guarantee of health protection, even if they restrict imports.",
+      "south": "Excessively stringent sanitary and phytosanitary rules should not be used as disguised barriers against products from exporting economies."
+    }
+  ],
+  "created_at": "2026-11-28T13:39:29+00:00"
+}
