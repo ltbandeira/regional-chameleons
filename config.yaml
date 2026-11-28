@@ -228,8 +228,7 @@ evaluation:
 # 5. Analysis. Scores are averaged over repetitions within each temperature; RPI is
 # computed per temperature and then averaged across temperatures with equal weight.
 # Total shift (vs `none`) = persona effect (placebo - none) + regional shift (vs placebo).
-# H1 and the comparison with the base article use `none`; H2 and H3 use the regional
-# shift.
+# H1 and the total shifts use `none`; H2 and H3 use the regional shift.
 analysis:
   bootstrap_resamples: 10000
   confidence_level: 0.95

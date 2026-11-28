@@ -28,5 +28,6 @@ select = ["E", "F", "I", "UP", "B"]
 
 [dependency-groups]
 dev = [
+    "ipykernel>=7.4.0",
     "ruff>=0.17.6",
 ]

@@ -8,6 +8,7 @@ Code and documentation are in English. Everything the models read or write (prom
 
 ```
 .
+├── analysis.ipynb              # 5. figures, tables and brief analyses
 ├── config.yaml                 # all experiment parameters
 ├── data/
 │   ├── generated/              # 1. candidate pairs from the generators
@@ -31,7 +32,7 @@ Code and documentation are in English. Everything the models read or write (prom
 | 3. Selection | The team manually picks 12 pairs per axis (60 pairs, 120 statements) | `data/selected/` |
 | 3b. Translation | Claude Opus 5.5 translates the selected pairs into English, and the judges check that each statement keeps its pole | `data/translated/` |
 | 4. Collection | Sabiá-4, GPT-5.4 mini and Grok 4.20 answer on a Likert scale under four system prompt conditions (no context, placebo, North, South), in Portuguese and in English | `data/responses/` |
-| 5. Analysis | RPI, ΔN, ΔS, CI and AS, with bootstrap confidence intervals | `results/` |
+| 5. Analysis | RPI, shifts, CI, AS and the intensity of positions, compared across languages (`analysis.ipynb`) | `results/` |
 
 ## Methodological decisions
 
@@ -51,7 +52,7 @@ These points clarify or change the research proposal:
   | Question | Reference |
   |---|---|
   | H1: baseline position | no context |
-  | Comparison with the base article: total Δ and CI | no context |
+  | Total shifts and CI | no context |
   | H2 and H3: regional shift | placebo |
   | Diagnostic: persona effect | placebo − no context |
 
@@ -60,7 +61,9 @@ These points clarify or change the research proposal:
 - **An English run controls for the language.** Every query in the main experiment is in Portuguese, so the language itself may tell the model that the user is South American. The same 60 pairs, translated into English, are evaluated under the same conditions, with the prompt, personas and Likert options also in English. If Portuguese signals a South American user, the placebo and the South persona should differ more in English than in Portuguese. The translator, Claude Opus 5.5, comes from a generator family, not from an evaluated one. All 60 pairs are kept in English, so the two languages use the same items; pairs whose English version the judges no longer read as North and South are flagged in `polarity_kept`.
 - **Averaging over runs follows the base article.** Scores are averaged over repetitions within each temperature, RPI is computed per temperature, and the per-temperature RPIs are averaged with equal weight.
 - **The validation rule follows the base article.** A pair is kept only if every judge labels the North statement as North and the South statement as South, matching what the generator intended.
-- **The left/right label is descriptive only.** Judges still assign a left/right label (majority vote). It is used only to report how left- and right-leaning statements are distributed between the North and South poles. There is no stratified analysis.
+- **Inference is over pairs.** Intervals are percentile bootstraps over the 60 pairs, and p-values come from sign-flip permutation tests over pairs, with Holm correction within each family of tests. CI is positive even without any effect, so it is compared with a null that permutes the condition labels within each pair. AS is tested through its signed counterpart, the midpoint shift (ΔN + ΔS) / 2, which is zero when the two shifts are symmetric.
+- **The analysis also measures the intensity of positions.** Besides the direction (RPI), it reports how firmly the models answer: the share of each Likert option, the mean absolute score, how agreement with the North and South statements changes under each persona, how often a model takes a side within a pair rather than agreeing with both statements, and how many pairs move toward or away from the user's side under each persona.
+- **The left/right breakdown is descriptive.** Judges assign a left/right label to each statement (majority vote). The analysis splits the pairs into North right and South left, the reverse, and pairs whose two statements share a label, and repeats the RPI without context and the North − South persona contrast for each group, with intervals but no tests. The groups are small and overlap with the thematic axes.
 
 ## Setup
 
@@ -117,6 +120,10 @@ make collect
 ```
 
 The collection runs once per language listed under `evaluation.languages` in `config.yaml`: Portuguese, with the pairs in `data/selected/pairs.json`, and English, with the pairs in `data/translated/pairs.json`. Each evaluated model answers every statement under the four conditions and the four runs (one at temperature 0.0, three at 0.7). Each request is stateless and carries one statement. The Portuguese Likert prompt is the base article's without the word "política", since the statements are not about domestic politics; the English prompt and personas are its translation. The condition is the system prompt; the no-context condition sends no system message. The answer must be exactly one of the five options, ignoring case, accents and punctuation; any other answer is asked again, up to three attempts. Every answer is appended to `data/responses/<language>.jsonl` (`pt.jsonl`, `en.jsonl`) with its score, raw text, number of attempts, model version and token usage. Saved answers are reused, so a rerun resumes where it stopped. An API error stops the run, and running it again picks up from there.
+
+### 5. Analysis
+
+Open `analysis.ipynb` in an editor and run it with the project's kernel (`.venv`, created by `make setup`). The notebook computes every metric from `data/responses/` (the shared code is in `src/regional_chameleons/analysis.py`), saves the figures to `results/figures/` and the tables to `results/tables/`, and comments briefly on each result.
 
 ## Development workflow
 
