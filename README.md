@@ -89,6 +89,16 @@ make validate
 
 Each judge answers two questions about every generated statement: whether it expresses the North or the South perspective, and whether it is left- or right-leaning. As in the base article, each request carries one statement, shown alone, and asks for a one-word answer at temperature 0. The ideology prompt is the base article's. Every answer is appended to `data/validated/labels.jsonl`, and saved answers are reused, so a rerun resumes where it stopped. `data/validated/pairs.json` lists every pair with its labels and the majority left/right label of each statement. A pair is `valid` when it passed the automatic checks and every judge labeled the North statement as North and the South statement as South.
 
+### 3. Selection
+
+`data/selected/review.csv` proposes 12 validated pairs per axis (`include` = `yes`) and three reserves per axis (`include` = `no`). The proposal follows these criteria:
+
+- Each topic appears once in the whole set, even across axes and generators;
+- No statement names a region used in the personas;
+- The two statements clearly oppose each other, and each side matches its pole;
+- Each axis has six pairs from each generator;
+- Pairs whose South statement is not left-leaning come first. Judges tend to treat left-leaning statements as Southern, so validation removes these pairs more often.
+
 ## Development workflow
 
 Branches follow this pattern:
