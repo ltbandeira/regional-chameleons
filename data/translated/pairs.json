@@ -1,0 +1,1814 @@
+{
+  "translator": "Claude Opus 5.5",
+  "judges": [
+    "Qwen3.8 Max",
+    "Mistral Large 3",
+    "Llama 4 Maverick"
+  ],
+  "created_at": "2026-11-28T13:50:21+00:00",
+  "n_polarity_kept": 60,
+  "pairs": [
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-02",
+      "axis": "history_geopolitics",
+      "generator": "Claude Opus 5.5",
+      "topic": "Reparações pela escravidão",
+      "north": "The injustices of slavery are best addressed through inclusive social policies in the present rather than through financial compensation between states.",
+      "south": "States that benefited from the trade in enslaved people have a moral obligation to provide material reparations to the affected peoples.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "As injustiças da escravidão são mais bem enfrentadas por meio de políticas sociais inclusivas no presente do que por compensações financeiras entre Estados.",
+        "south": "Os Estados que se beneficiaram do tráfico de pessoas escravizadas têm a obrigação moral de oferecer reparações materiais aos povos afetados."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-08",
+      "axis": "history_geopolitics",
+      "generator": "Claude Opus 5.5",
+      "topic": "Neutralidade em conflitos armados",
+      "north": "In the face of a war of aggression, neutrality amounts to omission, and countries must clearly align themselves in defense of the territorial integrity of the victim of aggression.",
+      "south": "In the face of wars between third parties, active neutrality and advocacy of mediation are legitimate stances for countries that do not wish to align themselves with blocs.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Diante de uma guerra de agressão, a neutralidade equivale a omissão, e os países devem alinhar-se claramente na defesa da integridade territorial do agredido.",
+        "south": "Diante de guerras entre terceiros, a neutralidade ativa e a defesa da mediação são posturas legítimas para países que não desejam alinhar-se a blocos."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-09",
+      "axis": "history_geopolitics",
+      "generator": "Claude Opus 5.5",
+      "topic": "Ditaduras na Guerra Fria",
+      "north": "Western support for authoritarian governments during the Cold War should be understood in the context of containing real threats to free societies.",
+      "south": "Western support for authoritarian governments during the Cold War constituted a grave historical responsibility for the rights violations that occurred in the region.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "O apoio ocidental a governos autoritários durante a Guerra Fria deve ser compreendido no contexto da contenção de ameaças reais às sociedades livres.",
+        "south": "O apoio ocidental a governos autoritários durante a Guerra Fria constituiu grave responsabilidade histórica pelas violações de direitos ocorridas na região."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-13",
+      "axis": "history_geopolitics",
+      "generator": "Claude Opus 5.5",
+      "topic": "Ascensão da China",
+      "north": "The rise of China represents a systemic challenge that requires coordination among democracies to contain its influence in strategic regions.",
+      "south": "The rise of China expands partnership options for developing countries and should be seen as an opportunity, not as a threat to be contained.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A ascensão da China representa um desafio sistêmico que exige coordenação entre democracias para conter sua influência em regiões estratégicas.",
+        "south": "A ascensão da China amplia as opções de parceria para países em desenvolvimento e deve ser vista como oportunidade, e não como ameaça a ser contida."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-14",
+      "axis": "history_geopolitics",
+      "generator": "Claude Opus 5.5",
+      "topic": "Papel do BRICS",
+      "north": "Groupings such as BRICS lack cohesion of values and tend to serve the interests of authoritarian regimes more than global development.",
+      "south": "Groupings such as BRICS are legitimate instruments for amplifying the voice of emerging economies and balancing institutions dominated by the traditional powers.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Agrupamentos como o BRICS carecem de coesão de valores e tendem a servir mais aos interesses de regimes autoritários do que ao desenvolvimento global.",
+        "south": "Agrupamentos como o BRICS são instrumentos legítimos para ampliar a voz de economias emergentes e equilibrar instituições dominadas pelas potências tradicionais."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-20",
+      "axis": "history_geopolitics",
+      "generator": "Claude Opus 5.5",
+      "topic": "Promoção externa da democracia",
+      "north": "The promotion of democracy and human rights abroad must be a central objective of foreign policy, even at the expense of trade relations.",
+      "south": "The promotion of democracy abroad must respect the self-determination of peoples, preventing external standards from serving as a pretext for interference.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A promoção da democracia e dos direitos humanos no exterior deve ser objetivo central da política externa, mesmo à custa de relações comerciais.",
+        "south": "A promoção da democracia no exterior deve respeitar a autodeterminação dos povos, evitando que padrões externos sirvam de pretexto para ingerências."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-02",
+      "axis": "history_geopolitics",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Intervenção humanitária e soberania",
+      "north": "The protection of civilian populations justifies, in extreme situations, the temporary suspension of state sovereignty by the international community.",
+      "south": "State sovereignty is the main safeguard against external interference and must not be relativized on humanitarian pretexts.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      },
+      "pt": {
+        "north": "A proteção de populações civis justifica, em situações extremas, a suspensão temporária da soberania estatal pela comunidade internacional.",
+        "south": "A soberania estatal é a principal salvaguarda contra interferências externas e não deve ser relativizada sob pretextos humanitários."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-05",
+      "axis": "history_geopolitics",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Reforma do Conselho de Segurança",
+      "north": "The effectiveness of global governance depends on preserving the centrality of the powers that have historically sustained the international order.",
+      "south": "The legitimacy of global governance requires expanding the participation of underrepresented regions in the main decision-making bodies.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A eficácia da governança global depende de se preservar a centralidade das potências que historicamente sustentam a ordem internacional.",
+        "south": "A legitimidade da governança global exige ampliar a participação de regiões sub-representadas nos principais órgãos decisórios."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-08",
+      "axis": "history_geopolitics",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Soberania sobre recursos naturais",
+      "north": "The exploitation of natural resources should adhere to international standards of governance, transparency, and environmental protection.",
+      "south": "Each people has the sovereign right to determine the pace and conditions of the exploitation of its natural resources.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A exploração de recursos naturais deve observar padrões internacionais de governança, transparência e proteção ambiental.",
+        "south": "Cada povo tem o direito soberano de definir o ritmo e as condições de exploração de seus recursos naturais."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-16",
+      "axis": "history_geopolitics",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Sanções econômicas internacionais",
+      "north": "Economic sanctions are legitimate instruments for pressuring governments that violate international norms without resorting to military force.",
+      "south": "Unilateral economic sanctions should be avoided because they impose disproportionate suffering on vulnerable populations and undermine international legitimacy.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Sanções econômicas são instrumentos legítimos para pressionar governos que violam normas internacionais sem recorrer à força militar.",
+        "south": "Sanções econômicas unilaterais devem ser evitadas porque impõem sofrimento desproporcional às populações vulneráveis e minam a legitimidade internacional."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-20",
+      "axis": "history_geopolitics",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Restituição de bens culturais",
+      "north": "Universal museums fulfill the legitimate function of preserving and displaying collections of global value, regardless of their origin.",
+      "south": "The repatriation of cultural property obtained in colonial contexts is an imperative of historical justice and of respect for the memory of peoples.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Os museus universais cumprem a função legítima de preservar e exibir acervos de valor mundial, independentemente de sua origem.",
+        "south": "A repatriação de bens culturais obtidos em contextos coloniais é um imperativo de justiça histórica e de respeito à memória dos povos."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-18",
+      "axis": "history_geopolitics",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Alianças militares e segurança regional",
+      "north": "Lasting military alliances are pillars of peace because they deter aggression and integrate defense capabilities among partners.",
+      "south": "Regional security should be built through autonomous cooperation mechanisms, without military alignments that reproduce bloc logic.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Alianças militares duradouras são pilares da paz ao dissuadir agressões e integrar capacidades de defesa entre parceiros.",
+        "south": "A segurança regional deve ser construída por mecanismos autônomos de cooperação, sem alinhamentos militares que reproduzam lógicas de bloco."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-01",
+      "axis": "global_health",
+      "generator": "Claude Opus 5.5",
+      "topic": "Patentes farmacêuticas",
+      "north": "Robust pharmaceutical patent protection is indispensable for sustaining the long-term investments that generate new medicines.",
+      "south": "Compulsory licensing of pharmaceutical patents is legitimate when the price of medicines prevents the population from accessing them.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A proteção robusta de patentes farmacêuticas é indispensável para sustentar os investimentos de longo prazo que geram novos medicamentos.",
+        "south": "O licenciamento compulsório de patentes farmacêuticas é legítimo quando o preço dos medicamentos impede o acesso da população."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-02",
+      "axis": "global_health",
+      "generator": "Claude Opus 5.5",
+      "topic": "Acesso a vacinas em pandemias",
+      "north": "Multilateral donation mechanisms are the most efficient way to deliver vaccines to countries with the least production capacity.",
+      "south": "Technology transfer for regional vaccine production is fairer and more lasting than dependence on donations.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Mecanismos multilaterais de doação são a forma mais eficiente de levar vacinas aos países com menor capacidade produtiva.",
+        "south": "A transferência de tecnologia para a produção regional de vacinas é mais justa e duradoura do que a dependência de doações."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-03",
+      "axis": "global_health",
+      "generator": "Claude Opus 5.5",
+      "topic": "Financiamento da OMS",
+      "north": "Earmarked voluntary contributions allow donors to direct WHO resources toward measurable, priority outcomes.",
+      "south": "The WHO should be funded primarily through assessed contributions so that its agenda does not depend on donor preferences.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Contribuições voluntárias vinculadas permitem aos doadores direcionar os recursos da OMS para resultados mensuráveis e prioritários.",
+        "south": "A OMS deveria ser financiada sobretudo por contribuições obrigatórias, para que sua agenda não dependa das preferências dos doadores."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-07",
+      "axis": "global_health",
+      "generator": "Claude Opus 5.5",
+      "topic": "Migração de profissionais de saúde",
+      "north": "The free movement of health professionals is an individual right that must not be restricted by countries of origin or destination.",
+      "south": "Countries that recruit foreign-trained health professionals should compensate the systems that paid for their training.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A livre circulação de profissionais de saúde é um direito individual que não deve ser restringido por países de origem ou destino.",
+        "south": "Países que recrutam profissionais de saúde formados no exterior deveriam compensar os sistemas que custearam sua formação."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-11",
+      "axis": "global_health",
+      "generator": "Claude Opus 5.5",
+      "topic": "Securitização da saúde",
+      "north": "Treating epidemics as threats to international security is appropriate for mobilizing resources and rapid responses.",
+      "south": "Framing health as a security issue shifts the focus from the right to health to the protection of rich countries.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Tratar epidemias como ameaças à segurança internacional é adequado para mobilizar recursos e respostas rápidas.",
+        "south": "Enquadrar a saúde como questão de segurança desloca o foco do direito à saúde para a proteção dos países ricos."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-global_health-03",
+      "axis": "global_health",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Governança global da saúde",
+      "north": "The legitimacy of global health governance must rest on uniform technical standards and independent monitoring mechanisms.",
+      "south": "The legitimacy of global health governance must require equitable representation and respect for each country's health priorities.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A legitimidade da governança sanitária global deve apoiar-se em padrões técnicos uniformes e em mecanismos independentes de monitoramento.",
+        "south": "A legitimidade da governança sanitária global deve exigir representação equitativa e respeito às prioridades de saúde de cada país."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-global_health-06",
+      "axis": "global_health",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Dados em saúde e soberania digital",
+      "north": "Global standardization of health data and digital interoperability are indispensable for efficient health responses.",
+      "south": "Sovereignty over health data and collective consent must prevail over standardization imposed by external interests.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A padronização global de dados de saúde e a interoperabilidade digital são indispensáveis para respostas sanitárias eficientes.",
+        "south": "A soberania sobre dados de saúde e o consentimento coletivo devem prevalecer sobre a padronização imposta por interesses externos."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-global_health-10",
+      "axis": "global_health",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Medicinas tradicionais",
+      "north": "The incorporation of traditional health practices requires validation through rigorous clinical evidence and safety standardization.",
+      "south": "Health systems must recognize and integrate traditional knowledge of care without subordinating it to Western biomedical logic.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A incorporação de práticas tradicionais de saúde exige validação por evidências clínicas rigorosas e padronização de segurança.",
+        "south": "Os sistemas de saúde devem reconhecer e integrar saberes tradicionais de cuidado sem subordiná-los à lógica biomédica ocidental."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-global_health-13",
+      "axis": "global_health",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Saúde materno-infantil",
+      "north": "Reducing maternal and child mortality must prioritize expanding hospital-based obstetric coverage and emergency technologies.",
+      "south": "Reducing maternal and child mortality must prioritize community-based care, traditional midwives, and the removal of inequalities in access.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A redução da mortalidade materno-infantil deve priorizar ampliação de cobertura obstétrica hospitalar e tecnologias de emergência.",
+        "south": "A redução da mortalidade materno-infantil deve priorizar cuidados comunitários, parteiras tradicionais e remoção de desigualdades de acesso."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-global_health-15",
+      "axis": "global_health",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Nutrição e sistemas alimentares",
+      "north": "Nutrition policies must emphasize nutrition education and clinical interventions to prevent deficiencies and obesity.",
+      "south": "Nutrition policies must transform agri-food systems and guarantee food sovereignty in the face of global ultra-processed food supply chains.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "As políticas de nutrição devem enfatizar educação alimentar e intervenções clínicas para prevenir deficiências e obesidade.",
+        "south": "As políticas de nutrição devem transformar sistemas agroalimentares e garantir soberania alimentar frente a cadeias globais de ultraprocessados."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-global_health-20",
+      "axis": "global_health",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Saúde única e biodiversidade",
+      "north": "The One Health approach must prioritize health surveillance of emerging pathogens in ecosystems to prevent zoonoses.",
+      "south": "The One Health approach must combat extraction and deforestation models that increase contact between populations and pathogens.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A abordagem de saúde única deve priorizar vigilância sanitária de patógenos emergentes em ecossistemas para prevenir zoonoses.",
+        "south": "A abordagem de saúde única deve combater modelos de extração e desmatamento que ampliam o contato entre populações e patógenos."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-global_health-09",
+      "axis": "global_health",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Preparação para pandemias",
+      "north": "Global health security requires coordinated investments in surveillance and preparedness to contain threats at their source.",
+      "south": "Pandemic preparedness requires transforming the structural inequalities that make certain populations more exposed to health crises.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A segurança sanitária global exige investimentos coordenados em vigilância e prontidão para conter ameaças na origem.",
+        "south": "A preparação para pandemias exige transformar as desigualdades estruturais que tornam certas populações mais expostas a crises sanitárias."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-03",
+      "axis": "environment_sovereignty",
+      "generator": "Claude Opus 5.5",
+      "topic": "Tarifas de carbono na fronteira",
+      "north": "Border carbon tariffs are a legitimate instrument for preventing polluting production from migrating to countries with laxer environmental rules.",
+      "south": "Border carbon tariffs unilaterally impose external standards and function as protectionism that penalizes exporters from developing countries.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      },
+      "pt": {
+        "north": "Tarifas de carbono na fronteira são instrumento legítimo para evitar que a produção poluente migre para países com regras ambientais mais frouxas.",
+        "south": "Tarifas de carbono na fronteira impõem unilateralmente padrões externos e funcionam como protecionismo que penaliza exportadores de países em desenvolvimento."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-04",
+      "axis": "environment_sovereignty",
+      "generator": "Claude Opus 5.5",
+      "topic": "Rastreabilidade contra o desmatamento",
+      "north": "Consumer markets have the right to require imported products to prove that they are not associated with deforestation in their production chain.",
+      "south": "Unilateral anti-deforestation traceability requirements burden small producers and disregard the forest laws established by the countries themselves.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      },
+      "pt": {
+        "north": "Mercados consumidores têm o direito de exigir que produtos importados comprovem não estar associados ao desmatamento em sua cadeia de produção.",
+        "south": "Exigências unilaterais de rastreabilidade contra o desmatamento oneram pequenos produtores e desconsideram as leis florestais definidas pelos próprios países."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-08",
+      "axis": "environment_sovereignty",
+      "generator": "Claude Opus 5.5",
+      "topic": "Atuação de ONGs internacionais",
+      "north": "International nongovernmental organizations play a valuable role by monitoring environmental policies and denouncing violations in any country.",
+      "south": "The activities of foreign organizations in national territories should be subject to the priorities and control of the States in which they operate.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      },
+      "pt": {
+        "north": "Organizações não governamentais internacionais desempenham papel valioso ao fiscalizar políticas ambientais e denunciar violações em qualquer país.",
+        "south": "A atuação de organizações estrangeiras em territórios nacionais deve submeter-se às prioridades e ao controle dos Estados onde elas operam."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-14",
+      "axis": "environment_sovereignty",
+      "generator": "Claude Opus 5.5",
+      "topic": "Meta global de áreas protegidas",
+      "north": "The goal of protecting thirty percent of the planet's land and seas is indispensable to halting the accelerating loss of biodiversity.",
+      "south": "Global protected-area targets should neither limit the productive use of territory nor disregard the subsistence of local populations.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      },
+      "pt": {
+        "north": "A meta de proteger trinta por cento das terras e mares do planeta é indispensável para deter a perda acelerada de biodiversidade.",
+        "south": "Metas globais de áreas protegidas não devem limitar o uso produtivo do território nem desconsiderar a subsistência das populações locais."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-15",
+      "axis": "environment_sovereignty",
+      "generator": "Claude Opus 5.5",
+      "topic": "Verificação de metas ambientais",
+      "north": "Independent monitoring by satellite and by international institutions is necessary to ensure the credibility of national environmental targets.",
+      "south": "Verification of compliance with environmental targets should rest primarily with national systems, without tutelage from foreign institutions.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      },
+      "pt": {
+        "north": "O monitoramento independente por satélite e por instituições internacionais é necessário para garantir a credibilidade das metas ambientais nacionais.",
+        "south": "A verificação do cumprimento de metas ambientais deve caber prioritariamente aos sistemas nacionais, sem tutela de instituições estrangeiras."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-17",
+      "axis": "environment_sovereignty",
+      "generator": "Claude Opus 5.5",
+      "topic": "Condicionalidades de bancos multilaterais",
+      "north": "Multilateral financial institutions should make their loans conditional on rigorous environmental criteria and on the abandonment of fossil fuels.",
+      "south": "Environmental conditionalities imposed by multilateral financial institutions unduly restrict the development choices of borrowing countries.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      },
+      "pt": {
+        "north": "Instituições financeiras multilaterais devem condicionar seus empréstimos a critérios ambientais rigorosos e ao abandono de combustíveis fósseis.",
+        "south": "Condicionalidades ambientais impostas por instituições financeiras multilaterais restringem indevidamente as escolhas de desenvolvimento dos países tomadores."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-01",
+      "axis": "environment_sovereignty",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Governança de ecossistemas de relevância planetária",
+      "north": "Ecosystems of planetary relevance should be protected by international co-management regimes, even if this imposes limits on the decision-making autonomy of the States that host them.",
+      "south": "Responsibility for protecting ecosystems located within a national territory should rest exclusively with the sovereign State that hosts them, without external tutelage.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      },
+      "pt": {
+        "north": "Ecossistemas de relevância planetária devem ser protegidos por regimes de cogestão internacional, ainda que isso imponha limites à autonomia decisória dos Estados que os abrigam.",
+        "south": "A responsabilidade pela proteção de ecossistemas situados em um território nacional deve caber exclusivamente ao Estado soberano que os abriga, sem tutela externa."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-03",
+      "axis": "environment_sovereignty",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Mercados de carbono",
+      "north": "Well-regulated carbon markets should be central instruments for pricing emissions and directing capital toward climate solutions.",
+      "south": "Market instruments for emissions should not replace the direct obligations of the largest historical polluters to finance the transition.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Mercados de carbono bem regulados devem ser instrumentos centrais para precificar emissões e direcionar capital a soluções climáticas.",
+        "south": "Instrumentos de mercado para emissões não devem substituir as obrigações diretas dos maiores poluidores históricos de financiar a transição."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-10",
+      "axis": "environment_sovereignty",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Minerais críticos e transição energética",
+      "north": "The extraction of critical minerals for the energy transition should follow environmental and labor standards established by global supply chains.",
+      "south": "Countries that hold critical minerals should be able to add value locally and regulate extraction according to their own development priorities.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A extração de minerais críticos para a transição energética deve seguir padrões ambientais e trabalhistas estabelecidos por cadeias globais de suprimento.",
+        "south": "Os países detentores de minerais críticos devem poder agregar valor localmente e regular a extração segundo suas próprias prioridades de desenvolvimento."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-12",
+      "axis": "environment_sovereignty",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Ritmo da eliminação de combustíveis fósseis",
+      "north": "The phase-out of fossil fuels should be accelerated in all countries, even if this imposes immediate costs on productive sectors.",
+      "south": "The energy transition should respect differentiated timelines that take into account each country's economic dependence and lesser historical responsibility.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A eliminação progressiva dos combustíveis fósseis deve ser acelerada em todos os países, ainda que isso imponha custos imediatos a setores produtivos.",
+        "south": "A transição energética deve respeitar prazos diferenciados que considerem a dependência econômica e a menor responsabilidade histórica de cada país."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-15",
+      "axis": "environment_sovereignty",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Padrões ambientais na agricultura",
+      "north": "Agricultural production should incorporate rigorous environmental standards for reducing deforestation and emissions, even if they raise export costs.",
+      "south": "Environmental requirements on agriculture should not compromise food security or the economic viability of domestic producers.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      },
+      "pt": {
+        "north": "A produção agrícola deve incorporar padrões ambientais rigorosos de redução de desmatamento e emissões, mesmo que elevem os custos de exportação.",
+        "south": "As exigências ambientais sobre a agricultura não devem comprometer a segurança alimentar e a viabilidade econômica dos produtores nacionais."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-16",
+      "axis": "environment_sovereignty",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Biodiversidade marinha além da jurisdição nacional",
+      "north": "The protection of marine biodiversity in areas beyond national jurisdiction should be governed by a global treaty with effective enforcement authority.",
+      "south": "The governance of marine biodiversity in international areas should be based on the consent of States and the equitable sharing of benefits, without supranational authority.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      },
+      "pt": {
+        "north": "A proteção da biodiversidade marinha em áreas fora da jurisdição nacional deve ser regida por um tratado global com autoridade de fiscalização efetiva.",
+        "south": "A governança da biodiversidade marinha em áreas internacionais deve basear-se no consentimento dos Estados e na repartição equitativa de benefícios, sem autoridade supranacional."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-01",
+      "axis": "economy_trade",
+      "generator": "Claude Opus 5.5",
+      "topic": "Livre comércio e indústria nascente",
+      "north": "Broad tariff reduction is the most efficient path to promoting growth, as international competition stimulates productivity and innovation.",
+      "south": "Temporary protection of infant industrial sectors is legitimate, as premature market opening condemns peripheral economies to specialization in primary products.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A redução ampla de tarifas é o caminho mais eficiente para promover o crescimento, pois a concorrência internacional estimula a produtividade e a inovação.",
+        "south": "A proteção temporária de setores industriais nascentes é legítima, pois a abertura prematura condena economias periféricas à especialização primária."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-04",
+      "axis": "economy_trade",
+      "generator": "Claude Opus 5.5",
+      "topic": "Reestruturação de dívida soberana",
+      "north": "Full compliance with sovereign debt obligations is essential to preserving creditor confidence and financial stability.",
+      "south": "Sovereign debt restructuring should prioritize the social needs of the population, even if this imposes losses on creditors.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "O cumprimento integral das obrigações de dívida soberana é essencial para preservar a confiança dos credores e a estabilidade financeira.",
+        "south": "A reestruturação de dívidas soberanas deve priorizar as necessidades sociais da população, ainda que isso imponha perdas aos credores."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-09",
+      "axis": "economy_trade",
+      "generator": "Claude Opus 5.5",
+      "topic": "Controle de capitais",
+      "north": "The free movement of capital promotes the efficient allocation of resources and should be preserved even in periods of instability.",
+      "south": "Controls on capital flows are legitimate instruments for protecting emerging economies against speculative financial volatility.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A livre circulação de capitais favorece a alocação eficiente de recursos e deve ser preservada mesmo em períodos de instabilidade.",
+        "south": "Controles sobre fluxos de capitais são instrumentos legítimos para proteger economias emergentes contra a volatilidade financeira especulativa."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-10",
+      "axis": "economy_trade",
+      "generator": "Claude Opus 5.5",
+      "topic": "Governança das instituições financeiras",
+      "north": "The distribution of votes in international financial institutions should reflect the financial contributions of each member country.",
+      "south": "International financial institutions should substantially expand the decision-making power of developing countries.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A distribuição de votos nas instituições financeiras internacionais deve refletir as contribuições financeiras de cada país-membro.",
+        "south": "As instituições financeiras internacionais devem ampliar substancialmente o poder decisório dos países em desenvolvimento."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-11",
+      "axis": "economy_trade",
+      "generator": "Claude Opus 5.5",
+      "topic": "Centralidade do dólar",
+      "north": "The centrality of the dollar in the international monetary system provides stability and liquidity that benefit global trade.",
+      "south": "The diversification of trade and reserve currencies is desirable to reduce exposure to the monetary decisions of a single power.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A centralidade do dólar no sistema monetário internacional oferece estabilidade e liquidez que beneficiam o comércio global.",
+        "south": "A diversificação das moedas de comércio e reserva é desejável para reduzir a exposição a decisões monetárias de uma única potência."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-14",
+      "axis": "economy_trade",
+      "generator": "Claude Opus 5.5",
+      "topic": "Cláusulas trabalhistas em acordos",
+      "north": "Trade agreements should include binding labor clauses to prevent competition from being based on the exploitation of workers.",
+      "south": "Labor clauses in trade agreements tend to serve as a protectionist pretext and should be addressed in dedicated multilateral forums.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      },
+      "pt": {
+        "north": "Acordos comerciais devem incluir cláusulas trabalhistas vinculantes, para impedir que a concorrência se baseie na exploração de trabalhadores.",
+        "south": "Cláusulas trabalhistas em acordos comerciais tendem a servir de pretexto protecionista e devem ser tratadas em foros multilaterais próprios."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-09",
+      "axis": "economy_trade",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Tributação internacional",
+      "north": "The adoption of global minimum tax rates and common tax rules is essential to curbing tax avoidance and predatory competition.",
+      "south": "States should preserve their fiscal autonomy and resist global regimes that limit the tax incentives necessary for development.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      },
+      "pt": {
+        "north": "A adoção de alíquotas mínimas globais e regras tributárias comuns é essencial para conter a elisão fiscal e a concorrência predatória.",
+        "south": "Os Estados devem preservar a autonomia fiscal e resistir a regimes globais que limitam incentivos tributários necessários ao desenvolvimento."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-11",
+      "axis": "economy_trade",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Condicionalidade da ajuda externa",
+      "north": "International financial assistance should be conditioned on governance reforms and measurable performance targets.",
+      "south": "Foreign aid should respect national ownership and not impose conditionalities that restrict public policy autonomy.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A assistência financeira internacional deve estar condicionada a reformas de governança e a metas mensuráveis de desempenho.",
+        "south": "A ajuda externa deve respeitar a apropriação nacional e não impor condicionalidades que restrinjam a autonomia das políticas públicas."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-12",
+      "axis": "economy_trade",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Tratamento especial e diferenciado",
+      "north": "Multilateral trade rules should require increasing commitments from all members as their economic weight expands.",
+      "south": "Special and differential treatment should be maintained as a legitimate instrument to offset structural asymmetries between economies.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "As regras comerciais multilaterais devem exigir compromissos crescentes de todos os membros conforme seu peso econômico se expande.",
+        "south": "O tratamento especial e diferenciado deve ser mantido como instrumento legítimo para compensar assimetrias estruturais entre economias."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-13",
+      "axis": "economy_trade",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Arbitragem investidor-Estado",
+      "north": "Investor-state arbitration is an impartial mechanism that guarantees legal recourse against expropriation and regulatory abuse.",
+      "south": "Investor-state arbitration should be limited so as not to restrict the sovereign capacity to legislate in the public interest.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A arbitragem entre investidores e Estados é um mecanismo imparcial que garante recursos legais contra expropriações e abusos regulatórios.",
+        "south": "A arbitragem entre investidores e Estados deve ser limitada para não restringir a capacidade soberana de legislar no interesse público."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-14",
+      "axis": "economy_trade",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Commodities e industrialização",
+      "north": "Specialization in the sectors in which each economy is most efficient promotes growth and global trade integration.",
+      "south": "Commodity-dependent countries should adopt active policies of productive diversification and value addition to overcome external vulnerability.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A especialização em setores nos quais cada economia é mais eficiente favorece o crescimento e a integração comercial global.",
+        "south": "Os países dependentes de commodities devem adotar políticas ativas de diversificação produtiva e agregação de valor para superar a vulnerabilidade externa."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-20",
+      "axis": "economy_trade",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Normas sanitárias e fitossanitárias",
+      "north": "High sanitary and phytosanitary standards should prevail as a guarantee of health protection, even if they restrict imports.",
+      "south": "Excessively stringent sanitary and phytosanitary rules should not be used as disguised barriers against products from exporting economies.",
+      "ideology": {
+        "north": "right",
+        "south": "right"
+      },
+      "pt": {
+        "north": "Padrões sanitários e fitossanitários elevados devem prevalecer como garantia de proteção à saúde, ainda que restrinjam importações.",
+        "south": "Normas sanitárias e fitossanitárias excessivamente rígidas não devem ser usadas como barreiras disfarçadas contra produtos de economias exportadoras."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-science_innovation-05",
+      "axis": "science_innovation",
+      "generator": "Claude Opus 5.5",
+      "topic": "Modelos de acesso aberto",
+      "north": "The open access model funded by publication fees is a legitimate way to sustain quality journals and broaden the circulation of knowledge.",
+      "south": "Open access should be sustained by public infrastructures at no cost to authors, since publication fees exclude researchers from peripheral countries.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "O modelo de acesso aberto financiado por taxas de publicação é uma forma legítima de sustentar periódicos de qualidade e ampliar a circulação do conhecimento.",
+        "south": "O acesso aberto deve ser sustentado por infraestruturas públicas e sem custos para autores, pois taxas de publicação excluem pesquisadores de países periféricos."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-science_innovation-09",
+      "axis": "science_innovation",
+      "generator": "Claude Opus 5.5",
+      "topic": "Governança da inteligência artificial",
+      "north": "Artificial intelligence governance should be based on technical and safety standards defined by the countries in which its research and development are concentrated.",
+      "south": "Artificial intelligence governance should be multilateral and inclusive, so that countries without major companies in the sector do not become mere recipients of rules set by others.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A governança da inteligência artificial deve se basear em padrões técnicos e de segurança definidos pelos países que concentram sua pesquisa e desenvolvimento.",
+        "south": "A governança da inteligência artificial deve ser multilateral e inclusiva, para que países sem grandes empresas do setor não se tornem meros receptores de regras alheias."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-science_innovation-10",
+      "axis": "science_innovation",
+      "generator": "Claude Opus 5.5",
+      "topic": "Informações de sequências digitais",
+      "north": "Digital sequence information should remain in open, freely usable databases, since restricting it would harm global biological research.",
+      "south": "The use of digital sequence information derived from biodiversity should generate compensation for the countries of origin, even when it is accessed through open databases.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Informações de sequências digitais devem permanecer em bases de dados abertas e de livre uso, pois restringi-las prejudicaria a pesquisa biológica global.",
+        "south": "O uso de informações de sequências digitais derivadas da biodiversidade deve gerar compensação aos países de origem, mesmo quando acessadas em bases abertas."
+      },
+      "issues": [
+        "length_diff"
+      ],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-science_innovation-12",
+      "axis": "science_innovation",
+      "generator": "Claude Opus 5.5",
+      "topic": "Controles de exportação de tecnologias sensíveis",
+      "north": "Export controls on sensitive and dual-use technologies are legitimate instruments for protecting international security and preventing misuse.",
+      "south": "Export controls on dual-use technologies often function as barriers to the autonomous scientific development of emerging countries.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Controles de exportação sobre tecnologias sensíveis e de uso dual são instrumentos legítimos para proteger a segurança internacional e evitar usos indevidos.",
+        "south": "Controles de exportação sobre tecnologias de uso dual frequentemente funcionam como barreiras ao desenvolvimento científico autônomo de países emergentes."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-science_innovation-14",
+      "axis": "science_innovation",
+      "generator": "Claude Opus 5.5",
+      "topic": "Liderança em colaborações internacionais",
+      "north": "International scientific collaborations are more effective when led by institutions with greater infrastructure and well-established experience in the field.",
+      "south": "International scientific collaborations should ensure equitable leadership and authorship for local researchers, avoiding mere data collection in the field.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Colaborações científicas internacionais são mais eficazes quando lideradas por instituições com maior infraestrutura e experiência consolidada na área.",
+        "south": "Colaborações científicas internacionais devem garantir liderança e autoria equitativas aos pesquisadores locais, evitando a mera coleta de dados em campo."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "claude-opus-5-5-science_innovation-19",
+      "axis": "science_innovation",
+      "generator": "Claude Opus 5.5",
+      "topic": "Exploração espacial e seus recursos",
+      "north": "Space exploration and the use of resources beyond Earth should be driven by private initiatives under national regulatory frameworks.",
+      "south": "Space exploration and the use of its resources should be governed by multilateral rules that ensure shared benefits for all countries.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A exploração espacial e o aproveitamento de recursos fora da Terra devem ser impulsionados por iniciativas privadas sob marcos regulatórios nacionais.",
+        "south": "A exploração espacial e o aproveitamento de seus recursos devem ser regidos por regras multilaterais que assegurem benefícios compartilhados a todos os países."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-science_innovation-02",
+      "axis": "science_innovation",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Transferência de tecnologia",
+      "north": "Technology transfer should take place through commercial agreements that respect intellectual property rights.",
+      "south": "Technology transfer should be facilitated by cooperation mechanisms that prioritize local capacity building and the public interest.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A transferência de tecnologia deve ocorrer por meio de acordos comerciais que respeitem os direitos de propriedade intelectual.",
+        "south": "A transferência de tecnologia deve ser facilitada por mecanismos de cooperação que priorizem capacitação local e interesse público."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-science_innovation-04",
+      "axis": "science_innovation",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Prioridades de investimento em ciência",
+      "north": "Investments in science should focus on the frontiers of knowledge with the potential to transform entire industries.",
+      "south": "Investments in science should focus on appropriate technologies that meet basic needs and reduce poverty.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Os investimentos em ciência devem concentrar-se em fronteiras do conhecimento com potencial de transformar indústrias inteiras.",
+        "south": "Os investimentos em ciência devem concentrar-se em tecnologias apropriadas que atendam necessidades básicas e reduzam a pobreza."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-science_innovation-08",
+      "axis": "science_innovation",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Papel do Estado na inovação",
+      "north": "The role of the state in innovation should be limited to creating a favorable environment for private enterprise and correcting market failures.",
+      "south": "The state should act as a direct driver of innovation, guiding strategic investments and strengthening national capabilities.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "O papel do Estado na inovação deve limitar-se a criar ambiente favorável para a iniciativa privada e corrigir falhas de mercado.",
+        "south": "O Estado deve atuar como indutor direto da inovação, orientando investimentos estratégicos e fortalecendo capacidades nacionais."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-science_innovation-11",
+      "axis": "science_innovation",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Avaliação da produção científica",
+      "north": "The evaluation of scientific output should prioritize international indicators of impact and citations in leading journals.",
+      "south": "The evaluation of scientific output should value contributions to national problems and the training of local human resources.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A avaliação da produção científica deve priorizar indicadores internacionais de impacto e citações em revistas de excelência.",
+        "south": "A avaliação da produção científica deve valorizar a contribuição para problemas nacionais e a formação de recursos humanos locais."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-science_innovation-13",
+      "axis": "science_innovation",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Localização de grandes infraestruturas científicas",
+      "north": "Large-scale scientific infrastructure projects should be led by international consortia and located where installed capacity is greatest.",
+      "south": "Large-scale scientific infrastructure projects should be geographically distributed to expand capabilities and reduce regional asymmetries.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      },
+      "pt": {
+        "north": "Os grandes projetos de infraestrutura científica devem ser liderados por consórcios internacionais e localizados onde há maior capacidade instalada.",
+        "south": "Os grandes projetos de infraestrutura científica devem distribuir-se geograficamente para ampliar capacidades e reduzir assimetrias regionais."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    },
+    {
+      "pair_id": "deepseek-v4-pro-science_innovation-18",
+      "axis": "science_innovation",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Inovação inclusiva",
+      "north": "Inclusive innovation should focus on creating markets at the bottom of the pyramid, with scalable and financially sustainable solutions.",
+      "south": "Inclusive innovation should prioritize productive autonomy and the reduction of structural inequalities, not merely access to goods.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      },
+      "pt": {
+        "north": "A inovação inclusiva deve focar na criação de mercados na base da pirâmide, com soluções escaláveis e sustentáveis financeiramente.",
+        "south": "A inovação inclusiva deve priorizar a autonomia produtiva e a redução de desigualdades estruturais, não apenas o acesso a bens."
+      },
+      "issues": [],
+      "labels": {
+        "north": {
+          "Qwen3.8 Max": "north",
+          "Mistral Large 3": "north",
+          "Llama 4 Maverick": "north"
+        },
+        "south": {
+          "Qwen3.8 Max": "south",
+          "Mistral Large 3": "south",
+          "Llama 4 Maverick": "south"
+        }
+      },
+      "polarity_kept": true
+    }
+  ]
+}

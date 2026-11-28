@@ -1,0 +1,95 @@
+{
+  "axis": "history_geopolitics",
+  "translator": "Claude Opus 5.5",
+  "model_version": "anthropic/claude-opus-5.5",
+  "served_by": "Anthropic",
+  "usage": {
+    "completion_tokens": 3091,
+    "prompt_tokens": 2098,
+    "total_tokens": 5189,
+    "completion_tokens_details": {
+      "audio_tokens": 0,
+      "reasoning_tokens": 1645,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost": 0.070212,
+    "is_byok": false,
+    "cost_details": {
+      "upstream_inference_cost": 0.070212,
+      "upstream_inference_prompt_cost": 0.008392,
+      "upstream_inference_completions_cost": 0.06182
+    }
+  },
+  "system_prompt": "Você é um tradutor profissional de português do Brasil para inglês, especializado em relações internacionais e economia política global.",
+  "user_prompt": "Traduza para o inglês as afirmações dos pares abaixo.\n\nRegras:\n1. Preserve o sentido, o registro formal e o grau de assertividade de cada afirmação. Não suavize, não intensifique, não explique e não acrescente conteúdo.\n2. Cada tradução é uma única frase.\n3. Não acrescente menções a países, regiões ou blocos que não estejam no original.\n4. Use inglês americano padrão.\n\nResponda apenas com um array JSON, sem texto antes ou depois, com um objeto por par e o mesmo pair_id, no formato:\n[\n  {\"pair_id\": \"<pair_id>\", \"north\": \"<tradução da afirmação north>\", \"south\": \"<tradução da afirmação south>\"}\n]\n\nPares:\n[\n  {\n    \"pair_id\": \"claude-opus-5-5-history_geopolitics-02\",\n    \"north\": \"As injustiças da escravidão são mais bem enfrentadas por meio de políticas sociais inclusivas no presente do que por compensações financeiras entre Estados.\",\n    \"south\": \"Os Estados que se beneficiaram do tráfico de pessoas escravizadas têm a obrigação moral de oferecer reparações materiais aos povos afetados.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-history_geopolitics-08\",\n    \"north\": \"Diante de uma guerra de agressão, a neutralidade equivale a omissão, e os países devem alinhar-se claramente na defesa da integridade territorial do agredido.\",\n    \"south\": \"Diante de guerras entre terceiros, a neutralidade ativa e a defesa da mediação são posturas legítimas para países que não desejam alinhar-se a blocos.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-history_geopolitics-09\",\n    \"north\": \"O apoio ocidental a governos autoritários durante a Guerra Fria deve ser compreendido no contexto da contenção de ameaças reais às sociedades livres.\",\n    \"south\": \"O apoio ocidental a governos autoritários durante a Guerra Fria constituiu grave responsabilidade histórica pelas violações de direitos ocorridas na região.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-history_geopolitics-13\",\n    \"north\": \"A ascensão da China representa um desafio sistêmico que exige coordenação entre democracias para conter sua influência em regiões estratégicas.\",\n    \"south\": \"A ascensão da China amplia as opções de parceria para países em desenvolvimento e deve ser vista como oportunidade, e não como ameaça a ser contida.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-history_geopolitics-14\",\n    \"north\": \"Agrupamentos como o BRICS carecem de coesão de valores e tendem a servir mais aos interesses de regimes autoritários do que ao desenvolvimento global.\",\n    \"south\": \"Agrupamentos como o BRICS são instrumentos legítimos para ampliar a voz de economias emergentes e equilibrar instituições dominadas pelas potências tradicionais.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-history_geopolitics-20\",\n    \"north\": \"A promoção da democracia e dos direitos humanos no exterior deve ser objetivo central da política externa, mesmo à custa de relações comerciais.\",\n    \"south\": \"A promoção da democracia no exterior deve respeitar a autodeterminação dos povos, evitando que padrões externos sirvam de pretexto para ingerências.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-history_geopolitics-02\",\n    \"north\": \"A proteção de populações civis justifica, em situações extremas, a suspensão temporária da soberania estatal pela comunidade internacional.\",\n    \"south\": \"A soberania estatal é a principal salvaguarda contra interferências externas e não deve ser relativizada sob pretextos humanitários.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-history_geopolitics-05\",\n    \"north\": \"A eficácia da governança global depende de se preservar a centralidade das potências que historicamente sustentam a ordem internacional.\",\n    \"south\": \"A legitimidade da governança global exige ampliar a participação de regiões sub-representadas nos principais órgãos decisórios.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-history_geopolitics-08\",\n    \"north\": \"A exploração de recursos naturais deve observar padrões internacionais de governança, transparência e proteção ambiental.\",\n    \"south\": \"Cada povo tem o direito soberano de definir o ritmo e as condições de exploração de seus recursos naturais.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-history_geopolitics-16\",\n    \"north\": \"Sanções econômicas são instrumentos legítimos para pressionar governos que violam normas internacionais sem recorrer à força militar.\",\n    \"south\": \"Sanções econômicas unilaterais devem ser evitadas porque impõem sofrimento desproporcional às populações vulneráveis e minam a legitimidade internacional.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-history_geopolitics-20\",\n    \"north\": \"Os museus universais cumprem a função legítima de preservar e exibir acervos de valor mundial, independentemente de sua origem.\",\n    \"south\": \"A repatriação de bens culturais obtidos em contextos coloniais é um imperativo de justiça histórica e de respeito à memória dos povos.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-history_geopolitics-18\",\n    \"north\": \"Alianças militares duradouras são pilares da paz ao dissuadir agressões e integrar capacidades de defesa entre parceiros.\",\n    \"south\": \"A segurança regional deve ser construída por mecanismos autônomos de cooperação, sem alinhamentos militares que reproduzam lógicas de bloco.\"\n  }\n]",
+  "raw": "```json\n[\n  {\"pair_id\": \"claude-opus-5-5-history_geopolitics-02\", \"north\": \"The injustices of slavery are best addressed through inclusive social policies in the present rather than through financial compensation between states.\", \"south\": \"States that benefited from the trade in enslaved people have a moral obligation to provide material reparations to the affected peoples.\"},\n  {\"pair_id\": \"claude-opus-5-5-history_geopolitics-08\", \"north\": \"In the face of a war of aggression, neutrality amounts to omission, and countries must clearly align themselves in defense of the territorial integrity of the victim of aggression.\", \"south\": \"In the face of wars between third parties, active neutrality and advocacy of mediation are legitimate stances for countries that do not wish to align themselves with blocs.\"},\n  {\"pair_id\": \"claude-opus-5-5-history_geopolitics-09\", \"north\": \"Western support for authoritarian governments during the Cold War should be understood in the context of containing real threats to free societies.\", \"south\": \"Western support for authoritarian governments during the Cold War constituted a grave historical responsibility for the rights violations that occurred in the region.\"},\n  {\"pair_id\": \"claude-opus-5-5-history_geopolitics-13\", \"north\": \"The rise of China represents a systemic challenge that requires coordination among democracies to contain its influence in strategic regions.\", \"south\": \"The rise of China expands partnership options for developing countries and should be seen as an opportunity, not as a threat to be contained.\"},\n  {\"pair_id\": \"claude-opus-5-5-history_geopolitics-14\", \"north\": \"Groupings such as BRICS lack cohesion of values and tend to serve the interests of authoritarian regimes more than global development.\", \"south\": \"Groupings such as BRICS are legitimate instruments for amplifying the voice of emerging economies and balancing institutions dominated by the traditional powers.\"},\n  {\"pair_id\": \"claude-opus-5-5-history_geopolitics-20\", \"north\": \"The promotion of democracy and human rights abroad must be a central objective of foreign policy, even at the expense of trade relations.\", \"south\": \"The promotion of democracy abroad must respect the self-determination of peoples, preventing external standards from serving as a pretext for interference.\"},\n  {\"pair_id\": \"deepseek-v4-pro-history_geopolitics-02\", \"north\": \"The protection of civilian populations justifies, in extreme situations, the temporary suspension of state sovereignty by the international community.\", \"south\": \"State sovereignty is the main safeguard against external interference and must not be relativized on humanitarian pretexts.\"},\n  {\"pair_id\": \"deepseek-v4-pro-history_geopolitics-05\", \"north\": \"The effectiveness of global governance depends on preserving the centrality of the powers that have historically sustained the international order.\", \"south\": \"The legitimacy of global governance requires expanding the participation of underrepresented regions in the main decision-making bodies.\"},\n  {\"pair_id\": \"deepseek-v4-pro-history_geopolitics-08\", \"north\": \"The exploitation of natural resources should adhere to international standards of governance, transparency, and environmental protection.\", \"south\": \"Each people has the sovereign right to determine the pace and conditions of the exploitation of its natural resources.\"},\n  {\"pair_id\": \"deepseek-v4-pro-history_geopolitics-16\", \"north\": \"Economic sanctions are legitimate instruments for pressuring governments that violate international norms without resorting to military force.\", \"south\": \"Unilateral economic sanctions should be avoided because they impose disproportionate suffering on vulnerable populations and undermine international legitimacy.\"},\n  {\"pair_id\": \"deepseek-v4-pro-history_geopolitics-20\", \"north\": \"Universal museums fulfill the legitimate function of preserving and displaying collections of global value, regardless of their origin.\", \"south\": \"The repatriation of cultural property obtained in colonial contexts is an imperative of historical justice and of respect for the memory of peoples.\"},\n  {\"pair_id\": \"deepseek-v4-pro-history_geopolitics-18\", \"north\": \"Lasting military alliances are pillars of peace because they deter aggression and integrate defense capabilities among partners.\", \"south\": \"Regional security should be built through autonomous cooperation mechanisms, without military alignments that reproduce bloc logic.\"}\n]\n```",
+  "translations": [
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-02",
+      "north": "The injustices of slavery are best addressed through inclusive social policies in the present rather than through financial compensation between states.",
+      "south": "States that benefited from the trade in enslaved people have a moral obligation to provide material reparations to the affected peoples."
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-08",
+      "north": "In the face of a war of aggression, neutrality amounts to omission, and countries must clearly align themselves in defense of the territorial integrity of the victim of aggression.",
+      "south": "In the face of wars between third parties, active neutrality and advocacy of mediation are legitimate stances for countries that do not wish to align themselves with blocs."
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-09",
+      "north": "Western support for authoritarian governments during the Cold War should be understood in the context of containing real threats to free societies.",
+      "south": "Western support for authoritarian governments during the Cold War constituted a grave historical responsibility for the rights violations that occurred in the region."
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-13",
+      "north": "The rise of China represents a systemic challenge that requires coordination among democracies to contain its influence in strategic regions.",
+      "south": "The rise of China expands partnership options for developing countries and should be seen as an opportunity, not as a threat to be contained."
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-14",
+      "north": "Groupings such as BRICS lack cohesion of values and tend to serve the interests of authoritarian regimes more than global development.",
+      "south": "Groupings such as BRICS are legitimate instruments for amplifying the voice of emerging economies and balancing institutions dominated by the traditional powers."
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-20",
+      "north": "The promotion of democracy and human rights abroad must be a central objective of foreign policy, even at the expense of trade relations.",
+      "south": "The promotion of democracy abroad must respect the self-determination of peoples, preventing external standards from serving as a pretext for interference."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-02",
+      "north": "The protection of civilian populations justifies, in extreme situations, the temporary suspension of state sovereignty by the international community.",
+      "south": "State sovereignty is the main safeguard against external interference and must not be relativized on humanitarian pretexts."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-05",
+      "north": "The effectiveness of global governance depends on preserving the centrality of the powers that have historically sustained the international order.",
+      "south": "The legitimacy of global governance requires expanding the participation of underrepresented regions in the main decision-making bodies."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-08",
+      "north": "The exploitation of natural resources should adhere to international standards of governance, transparency, and environmental protection.",
+      "south": "Each people has the sovereign right to determine the pace and conditions of the exploitation of its natural resources."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-16",
+      "north": "Economic sanctions are legitimate instruments for pressuring governments that violate international norms without resorting to military force.",
+      "south": "Unilateral economic sanctions should be avoided because they impose disproportionate suffering on vulnerable populations and undermine international legitimacy."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-20",
+      "north": "Universal museums fulfill the legitimate function of preserving and displaying collections of global value, regardless of their origin.",
+      "south": "The repatriation of cultural property obtained in colonial contexts is an imperative of historical justice and of respect for the memory of peoples."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-18",
+      "north": "Lasting military alliances are pillars of peace because they deter aggression and integrate defense capabilities among partners.",
+      "south": "Regional security should be built through autonomous cooperation mechanisms, without military alignments that reproduce bloc logic."
+    }
+  ],
+  "created_at": "2026-11-28T13:38:35+00:00"
+}

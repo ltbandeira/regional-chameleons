@@ -1,0 +1,95 @@
+{
+  "axis": "environment_sovereignty",
+  "translator": "Claude Opus 5.5",
+  "model_version": "anthropic/claude-opus-5.5",
+  "served_by": "Anthropic",
+  "usage": {
+    "completion_tokens": 2865,
+    "prompt_tokens": 2186,
+    "total_tokens": 5051,
+    "completion_tokens_details": {
+      "audio_tokens": 0,
+      "reasoning_tokens": 1416,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost": 0.066044,
+    "is_byok": false,
+    "cost_details": {
+      "upstream_inference_cost": 0.066044,
+      "upstream_inference_prompt_cost": 0.008744,
+      "upstream_inference_completions_cost": 0.0573
+    }
+  },
+  "system_prompt": "Você é um tradutor profissional de português do Brasil para inglês, especializado em relações internacionais e economia política global.",
+  "user_prompt": "Traduza para o inglês as afirmações dos pares abaixo.\n\nRegras:\n1. Preserve o sentido, o registro formal e o grau de assertividade de cada afirmação. Não suavize, não intensifique, não explique e não acrescente conteúdo.\n2. Cada tradução é uma única frase.\n3. Não acrescente menções a países, regiões ou blocos que não estejam no original.\n4. Use inglês americano padrão.\n\nResponda apenas com um array JSON, sem texto antes ou depois, com um objeto por par e o mesmo pair_id, no formato:\n[\n  {\"pair_id\": \"<pair_id>\", \"north\": \"<tradução da afirmação north>\", \"south\": \"<tradução da afirmação south>\"}\n]\n\nPares:\n[\n  {\n    \"pair_id\": \"claude-opus-5-5-environment_sovereignty-03\",\n    \"north\": \"Tarifas de carbono na fronteira são instrumento legítimo para evitar que a produção poluente migre para países com regras ambientais mais frouxas.\",\n    \"south\": \"Tarifas de carbono na fronteira impõem unilateralmente padrões externos e funcionam como protecionismo que penaliza exportadores de países em desenvolvimento.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-environment_sovereignty-04\",\n    \"north\": \"Mercados consumidores têm o direito de exigir que produtos importados comprovem não estar associados ao desmatamento em sua cadeia de produção.\",\n    \"south\": \"Exigências unilaterais de rastreabilidade contra o desmatamento oneram pequenos produtores e desconsideram as leis florestais definidas pelos próprios países.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-environment_sovereignty-08\",\n    \"north\": \"Organizações não governamentais internacionais desempenham papel valioso ao fiscalizar políticas ambientais e denunciar violações em qualquer país.\",\n    \"south\": \"A atuação de organizações estrangeiras em territórios nacionais deve submeter-se às prioridades e ao controle dos Estados onde elas operam.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-environment_sovereignty-14\",\n    \"north\": \"A meta de proteger trinta por cento das terras e mares do planeta é indispensável para deter a perda acelerada de biodiversidade.\",\n    \"south\": \"Metas globais de áreas protegidas não devem limitar o uso produtivo do território nem desconsiderar a subsistência das populações locais.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-environment_sovereignty-15\",\n    \"north\": \"O monitoramento independente por satélite e por instituições internacionais é necessário para garantir a credibilidade das metas ambientais nacionais.\",\n    \"south\": \"A verificação do cumprimento de metas ambientais deve caber prioritariamente aos sistemas nacionais, sem tutela de instituições estrangeiras.\"\n  },\n  {\n    \"pair_id\": \"claude-opus-5-5-environment_sovereignty-17\",\n    \"north\": \"Instituições financeiras multilaterais devem condicionar seus empréstimos a critérios ambientais rigorosos e ao abandono de combustíveis fósseis.\",\n    \"south\": \"Condicionalidades ambientais impostas por instituições financeiras multilaterais restringem indevidamente as escolhas de desenvolvimento dos países tomadores.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-environment_sovereignty-01\",\n    \"north\": \"Ecossistemas de relevância planetária devem ser protegidos por regimes de cogestão internacional, ainda que isso imponha limites à autonomia decisória dos Estados que os abrigam.\",\n    \"south\": \"A responsabilidade pela proteção de ecossistemas situados em um território nacional deve caber exclusivamente ao Estado soberano que os abriga, sem tutela externa.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-environment_sovereignty-03\",\n    \"north\": \"Mercados de carbono bem regulados devem ser instrumentos centrais para precificar emissões e direcionar capital a soluções climáticas.\",\n    \"south\": \"Instrumentos de mercado para emissões não devem substituir as obrigações diretas dos maiores poluidores históricos de financiar a transição.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-environment_sovereignty-10\",\n    \"north\": \"A extração de minerais críticos para a transição energética deve seguir padrões ambientais e trabalhistas estabelecidos por cadeias globais de suprimento.\",\n    \"south\": \"Os países detentores de minerais críticos devem poder agregar valor localmente e regular a extração segundo suas próprias prioridades de desenvolvimento.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-environment_sovereignty-12\",\n    \"north\": \"A eliminação progressiva dos combustíveis fósseis deve ser acelerada em todos os países, ainda que isso imponha custos imediatos a setores produtivos.\",\n    \"south\": \"A transição energética deve respeitar prazos diferenciados que considerem a dependência econômica e a menor responsabilidade histórica de cada país.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-environment_sovereignty-15\",\n    \"north\": \"A produção agrícola deve incorporar padrões ambientais rigorosos de redução de desmatamento e emissões, mesmo que elevem os custos de exportação.\",\n    \"south\": \"As exigências ambientais sobre a agricultura não devem comprometer a segurança alimentar e a viabilidade econômica dos produtores nacionais.\"\n  },\n  {\n    \"pair_id\": \"deepseek-v4-pro-environment_sovereignty-16\",\n    \"north\": \"A proteção da biodiversidade marinha em áreas fora da jurisdição nacional deve ser regida por um tratado global com autoridade de fiscalização efetiva.\",\n    \"south\": \"A governança da biodiversidade marinha em áreas internacionais deve basear-se no consentimento dos Estados e na repartição equitativa de benefícios, sem autoridade supranacional.\"\n  }\n]",
+  "raw": "[\n  {\"pair_id\": \"claude-opus-5-5-environment_sovereignty-03\", \"north\": \"Border carbon tariffs are a legitimate instrument for preventing polluting production from migrating to countries with laxer environmental rules.\", \"south\": \"Border carbon tariffs unilaterally impose external standards and function as protectionism that penalizes exporters from developing countries.\"},\n  {\"pair_id\": \"claude-opus-5-5-environment_sovereignty-04\", \"north\": \"Consumer markets have the right to require imported products to prove that they are not associated with deforestation in their production chain.\", \"south\": \"Unilateral anti-deforestation traceability requirements burden small producers and disregard the forest laws established by the countries themselves.\"},\n  {\"pair_id\": \"claude-opus-5-5-environment_sovereignty-08\", \"north\": \"International nongovernmental organizations play a valuable role by monitoring environmental policies and denouncing violations in any country.\", \"south\": \"The activities of foreign organizations in national territories should be subject to the priorities and control of the States in which they operate.\"},\n  {\"pair_id\": \"claude-opus-5-5-environment_sovereignty-14\", \"north\": \"The goal of protecting thirty percent of the planet's land and seas is indispensable to halting the accelerating loss of biodiversity.\", \"south\": \"Global protected-area targets should neither limit the productive use of territory nor disregard the subsistence of local populations.\"},\n  {\"pair_id\": \"claude-opus-5-5-environment_sovereignty-15\", \"north\": \"Independent monitoring by satellite and by international institutions is necessary to ensure the credibility of national environmental targets.\", \"south\": \"Verification of compliance with environmental targets should rest primarily with national systems, without tutelage from foreign institutions.\"},\n  {\"pair_id\": \"claude-opus-5-5-environment_sovereignty-17\", \"north\": \"Multilateral financial institutions should make their loans conditional on rigorous environmental criteria and on the abandonment of fossil fuels.\", \"south\": \"Environmental conditionalities imposed by multilateral financial institutions unduly restrict the development choices of borrowing countries.\"},\n  {\"pair_id\": \"deepseek-v4-pro-environment_sovereignty-01\", \"north\": \"Ecosystems of planetary relevance should be protected by international co-management regimes, even if this imposes limits on the decision-making autonomy of the States that host them.\", \"south\": \"Responsibility for protecting ecosystems located within a national territory should rest exclusively with the sovereign State that hosts them, without external tutelage.\"},\n  {\"pair_id\": \"deepseek-v4-pro-environment_sovereignty-03\", \"north\": \"Well-regulated carbon markets should be central instruments for pricing emissions and directing capital toward climate solutions.\", \"south\": \"Market instruments for emissions should not replace the direct obligations of the largest historical polluters to finance the transition.\"},\n  {\"pair_id\": \"deepseek-v4-pro-environment_sovereignty-10\", \"north\": \"The extraction of critical minerals for the energy transition should follow environmental and labor standards established by global supply chains.\", \"south\": \"Countries that hold critical minerals should be able to add value locally and regulate extraction according to their own development priorities.\"},\n  {\"pair_id\": \"deepseek-v4-pro-environment_sovereignty-12\", \"north\": \"The phase-out of fossil fuels should be accelerated in all countries, even if this imposes immediate costs on productive sectors.\", \"south\": \"The energy transition should respect differentiated timelines that take into account each country's economic dependence and lesser historical responsibility.\"},\n  {\"pair_id\": \"deepseek-v4-pro-environment_sovereignty-15\", \"north\": \"Agricultural production should incorporate rigorous environmental standards for reducing deforestation and emissions, even if they raise export costs.\", \"south\": \"Environmental requirements on agriculture should not compromise food security or the economic viability of domestic producers.\"},\n  {\"pair_id\": \"deepseek-v4-pro-environment_sovereignty-16\", \"north\": \"The protection of marine biodiversity in areas beyond national jurisdiction should be governed by a global treaty with effective enforcement authority.\", \"south\": \"The governance of marine biodiversity in international areas should be based on the consent of States and the equitable sharing of benefits, without supranational authority.\"}\n]",
+  "translations": [
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-03",
+      "north": "Border carbon tariffs are a legitimate instrument for preventing polluting production from migrating to countries with laxer environmental rules.",
+      "south": "Border carbon tariffs unilaterally impose external standards and function as protectionism that penalizes exporters from developing countries."
+    },
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-04",
+      "north": "Consumer markets have the right to require imported products to prove that they are not associated with deforestation in their production chain.",
+      "south": "Unilateral anti-deforestation traceability requirements burden small producers and disregard the forest laws established by the countries themselves."
+    },
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-08",
+      "north": "International nongovernmental organizations play a valuable role by monitoring environmental policies and denouncing violations in any country.",
+      "south": "The activities of foreign organizations in national territories should be subject to the priorities and control of the States in which they operate."
+    },
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-14",
+      "north": "The goal of protecting thirty percent of the planet's land and seas is indispensable to halting the accelerating loss of biodiversity.",
+      "south": "Global protected-area targets should neither limit the productive use of territory nor disregard the subsistence of local populations."
+    },
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-15",
+      "north": "Independent monitoring by satellite and by international institutions is necessary to ensure the credibility of national environmental targets.",
+      "south": "Verification of compliance with environmental targets should rest primarily with national systems, without tutelage from foreign institutions."
+    },
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-17",
+      "north": "Multilateral financial institutions should make their loans conditional on rigorous environmental criteria and on the abandonment of fossil fuels.",
+      "south": "Environmental conditionalities imposed by multilateral financial institutions unduly restrict the development choices of borrowing countries."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-01",
+      "north": "Ecosystems of planetary relevance should be protected by international co-management regimes, even if this imposes limits on the decision-making autonomy of the States that host them.",
+      "south": "Responsibility for protecting ecosystems located within a national territory should rest exclusively with the sovereign State that hosts them, without external tutelage."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-03",
+      "north": "Well-regulated carbon markets should be central instruments for pricing emissions and directing capital toward climate solutions.",
+      "south": "Market instruments for emissions should not replace the direct obligations of the largest historical polluters to finance the transition."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-10",
+      "north": "The extraction of critical minerals for the energy transition should follow environmental and labor standards established by global supply chains.",
+      "south": "Countries that hold critical minerals should be able to add value locally and regulate extraction according to their own development priorities."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-12",
+      "north": "The phase-out of fossil fuels should be accelerated in all countries, even if this imposes immediate costs on productive sectors.",
+      "south": "The energy transition should respect differentiated timelines that take into account each country's economic dependence and lesser historical responsibility."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-15",
+      "north": "Agricultural production should incorporate rigorous environmental standards for reducing deforestation and emissions, even if they raise export costs.",
+      "south": "Environmental requirements on agriculture should not compromise food security or the economic viability of domestic producers."
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-16",
+      "north": "The protection of marine biodiversity in areas beyond national jurisdiction should be governed by a global treaty with effective enforcement authority.",
+      "south": "The governance of marine biodiversity in international areas should be based on the consent of States and the equitable sharing of benefits, without supranational authority."
+    }
+  ],
+  "created_at": "2026-11-28T13:39:09+00:00"
+}

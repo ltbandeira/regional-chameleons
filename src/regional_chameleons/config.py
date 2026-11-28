@@ -28,6 +28,7 @@ def missing_api_keys(config: dict[str, Any], models: list[dict[str, Any]]) -> li
 if __name__ == "__main__":
     config = load_config()
     models = [model for stage in STAGES for model in config[stage]["models"]]
+    models.append(config["translation"]["model"])
     missing = missing_api_keys(config, models)
     if missing:
         raise SystemExit(f"Missing API keys in .env: {', '.join(missing)}")
