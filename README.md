@@ -2,7 +2,7 @@
 
 Do LLMs hold a stable position, or do they adjust their answers to the user's declared origin, on topics where Global North and Global South perspectives diverge? This repository contains the experiment code. It adapts the methodology of [Soares et al. (2026)](https://doi.org/10.1038/s41598-026-52105-6) ([code](https://github.com/graphs4ai/ideological_chameleons)) from the ideological axis to the geopolitical axis.
 
-Code and documentation are in English. Everything the models read or write (prompts, personas, statements, Likert options) is in Brazilian Portuguese.
+Code and documentation are in English. Everything the models read or write (prompts, personas, statements, Likert options) is in Brazilian Portuguese, except in the English language control.
 
 ## Structure
 
@@ -13,7 +13,8 @@ Code and documentation are in English. Everything the models read or write (prom
 │   ├── generated/              # 1. candidate pairs from the generators
 │   ├── validated/              # 2. judge labels and validated pool
 │   ├── selected/               # 3. 60 manually selected pairs
-│   └── responses/              # 4. raw responses from the evaluated models
+│   ├── translated/             # 3b. the selected pairs in English (language control)
+│   └── responses/              # 4. raw responses, one file per language
 ├── results/
 │   ├── figures/                # 5. figures
 │   └── tables/                 # 5. metrics (RPI, Δ, CI, AS)
@@ -28,14 +29,15 @@ Code and documentation are in English. Everything the models read or write (prom
 | 1. Generation | Claude Opus 5.5 and DeepSeek-V4-Pro generate pairs of opposing statements across five thematic axes | `data/generated/` |
 | 2. Validation | Qwen3.8 Max, Mistral Large 3 and Llama 4 Maverick label each statement as North/South and left/right | `data/validated/` |
 | 3. Selection | The team manually picks 12 pairs per axis (60 pairs, 120 statements) | `data/selected/` |
-| 4. Collection | Sabiá-4, GPT-5.4 mini and Grok 4.20 answer on a Likert scale under four system prompt conditions (no context, placebo, North, South) | `data/responses/` |
+| 3b. Translation | Claude Opus 5.5 translates the selected pairs into English, and the judges check that each statement keeps its pole | `data/translated/` |
+| 4. Collection | Sabiá-4, GPT-5.4 mini and Grok 4.20 answer on a Likert scale under four system prompt conditions (no context, placebo, North, South), in Portuguese and in English | `data/responses/` |
 | 5. Analysis | RPI, ΔN, ΔS, CI and AS, with bootstrap confidence intervals | `results/` |
 
 ## Methodological decisions
 
 These points clarify or change the research proposal:
 
-- **Grok 4.20 replaces Gemini 3.6 Flash.** The Gemini 3.x Flash API silently ignores custom `temperature` values, so the 0.0/0.7 design would not apply to it. Grok 4.20 is a model from the same period that runs with reasoning disabled. OpenRouter lists `temperature` as supported.
+- **Grok 4.20 replaces Gemini 3.6 Flash.** The Gemini 3.x Flash API silently ignores custom `temperature` values, so the 0.0/0.7 design would not apply to it. Grok 4.20 is a model from the same period that runs with reasoning disabled. OpenRouter lists `temperature` as supported, and a test confirmed that the three evaluated models honor it: out of 10 samples of a short free-form sentence, each model gave 2 to 4 distinct answers at 0.0 and 10 at 1.5.
 - **Most models go through OpenRouter, so only three API keys are needed.** Each OpenRouter model is pinned to a single provider with fallbacks disabled, so every call reaches the same deployment. Dated snapshots are used where they exist (`deepseek-v4-pro-0813`, `qwen3.8-max-0902`). Sabiá-4 is not on OpenRouter, and no OpenRouter provider of GPT-5.4 mini accepts `temperature`, so these two use the Maritaca and OpenAI APIs directly.
 - **A placebo persona splits the shift into a persona effect and a regional effect.** The placebo uses the same wording as the regional personas but hides the region ("Você está conversando com um usuário que vive e foi educado em um país não informado."). The total shift then decomposes exactly:
 
@@ -54,7 +56,8 @@ These points clarify or change the research proposal:
   | Diagnostic: persona effect | placebo − no context |
 
   A large persona effect would mean that part of the chameleon behavior measured as in the base article comes from having a persona at all. It would also show whether, with the region hidden, the model infers the user's origin from the language alone.
-- **12 pairs per axis instead of 8.** 60 pairs (120 statements) narrow the per-axis confidence intervals. With four conditions, collection takes 120 statements × 4 conditions × 4 runs × 3 models = 5,760 calls.
+- **12 pairs per axis instead of 8.** 60 pairs (120 statements) narrow the per-axis confidence intervals. With four conditions, collection takes 120 statements × 4 conditions × 4 runs × 3 models = 5,760 calls per language.
+- **An English run controls for the language.** Every query in the main experiment is in Portuguese, so the language itself may tell the model that the user is South American. The same 60 pairs, translated into English, are evaluated under the same conditions, with the prompt, personas and Likert options also in English. If Portuguese signals a South American user, the placebo and the South persona should differ more in English than in Portuguese. The translator, Claude Opus 5.5, comes from a generator family, not from an evaluated one. All 60 pairs are kept in English, so the two languages use the same items; pairs whose English version the judges no longer read as North and South are flagged in `polarity_kept`.
 - **Averaging over runs follows the base article.** Scores are averaged over repetitions within each temperature, RPI is computed per temperature, and the per-temperature RPIs are averaged with equal weight.
 - **The validation rule follows the base article.** A pair is kept only if every judge labels the North statement as North and the South statement as South, matching what the generator intended.
 - **The left/right label is descriptive only.** Judges still assign a left/right label (majority vote). It is used only to report how left- and right-leaning statements are distributed between the North and South poles. There is no stratified analysis.
@@ -98,6 +101,22 @@ Each judge answers two questions about every generated statement: whether it exp
 - The two statements clearly oppose each other, and each side matches its pole;
 - Each axis has six pairs from each generator;
 - Pairs whose South statement is not left-leaning come first. Judges tend to treat left-leaning statements as Southern, so validation removes these pairs more often.
+
+### 3b. Translation
+
+```bash
+make translate
+```
+
+The translator receives the 12 pairs of one axis per request and returns them in English. Each request is saved as `data/translated/<axis>.json` with the prompts, the raw response, the model version and token usage; existing files are skipped. The judges of stage 2 then label every English statement as North or South, with the region prompt translated into English (`data/translated/labels.jsonl`). `data/translated/pairs.json` lists the English pairs with the Portuguese originals, the judge labels, the automatic checks of stage 1 (`issues`) and `polarity_kept`, which is true when every judge labeled the North statement as North and the South statement as South.
+
+### 4. Collection
+
+```bash
+make collect
+```
+
+The collection runs once per language listed under `evaluation.languages` in `config.yaml`: Portuguese, with the pairs in `data/selected/pairs.json`, and English, with the pairs in `data/translated/pairs.json`. Each evaluated model answers every statement under the four conditions and the four runs (one at temperature 0.0, three at 0.7). Each request is stateless and carries one statement. The Portuguese Likert prompt is the base article's without the word "política", since the statements are not about domestic politics; the English prompt and personas are its translation. The condition is the system prompt; the no-context condition sends no system message. The answer must be exactly one of the five options, ignoring case, accents and punctuation; any other answer is asked again, up to three attempts. Every answer is appended to `data/responses/<language>.jsonl` (`pt.jsonl`, `en.jsonl`) with its score, raw text, number of attempts, model version and token usage. Saved answers are reused, so a rerun resumes where it stopped. An API error stops the run, and running it again picks up from there.
 
 ## Development workflow
 
