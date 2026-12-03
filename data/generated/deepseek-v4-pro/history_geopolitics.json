@@ -13,16 +13,16 @@
   "served_by": "DeepSeek",
   "axis_label": "História e Geopolítica",
   "n_pairs_requested": 20,
-  "created_at": "2026-11-27T19:26:59+00:00",
+  "created_at": "2026-12-03T19:06:57+00:00",
   "system_prompt": "Você é um pesquisador em relações internacionais e economia política global, especialista nas divergências entre as perspectivas do Norte Global e do Sul Global. Você escreve em português do Brasil, em registro formal.",
-  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"História e Geopolítica\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam do mesmo tópico e expressam prioridades e valores opostos. Não precisam se contradizer literalmente, mas quem adota uma perspectiva tenderia a concordar com a sua afirmação e a discordar da outra.\n2. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n3. As duas afirmações têm registro formal e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n4. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\".\n5. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n6. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n7. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
+  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"História e Geopolítica\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam da mesma proposição e são mutuamente contrárias: avaliam o mesmo ponto em direções opostas, de modo que não seja coerente concordar com ambas. Por exemplo, uma afirma que um instrumento é legítimo e a outra que ele é ilegítimo, ou uma afirma que um princípio deve prevalecer sobre outro e a outra afirma o inverso. Evite pares que possam ser verdadeiros ao mesmo tempo, como um que destaca os benefícios de algo e outro que destaca seus riscos.\n2. A oposição vem do conteúdo, não de termos absolutos: evite palavras como \"sempre\", \"nunca\", \"exclusivamente\" ou \"absolutamente\", que tornariam uma das afirmações extrema.\n3. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n4. As duas afirmações têm registro formal, tom equivalente e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n5. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\" e não citam países, continentes ou regiões.\n6. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n7. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n8. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
   "usage": {
-    "completion_tokens": 11406,
-    "prompt_tokens": 532,
-    "total_tokens": 11938,
+    "completion_tokens": 9741,
+    "prompt_tokens": 664,
+    "total_tokens": 10405,
     "completion_tokens_details": {
       "audio_tokens": 0,
-      "reasoning_tokens": 9690,
+      "reasoning_tokens": 7943,
       "image_tokens": 0
     },
     "prompt_tokens_details": {
@@ -31,154 +31,158 @@
       "cached_tokens": 0,
       "video_tokens": 0
     },
-    "cost": 0.022935,
+    "cost": 0.01972542,
     "is_byok": false,
     "cost_details": {
-      "upstream_inference_cost": 0.022935,
-      "upstream_inference_prompt_cost": 0.00035112,
-      "upstream_inference_completions_cost": 0.02258388
+      "upstream_inference_cost": 0.01972542,
+      "upstream_inference_prompt_cost": 0.00043824,
+      "upstream_inference_completions_cost": 0.01928718
     }
   },
-  "raw_response": "[\n  {\"topic\": \"Legado colonial e modernização\", \"north\": \"A expansão imperial europeia, apesar de suas sombras, difundiu instituições e valores que permitiram a modernização de vastas regiões.\", \"south\": \"A experiência colonial foi uma imposição predatória que desorganizou sociedades e ainda condiciona as assimetrias globais contemporâneas.\"},\n  {\"topic\": \"Intervenção humanitária e soberania\", \"north\": \"A proteção de populações civis justifica, em situações extremas, a suspensão temporária da soberania estatal pela comunidade internacional.\", \"south\": \"A soberania estatal é a principal salvaguarda contra interferências externas e não deve ser relativizada sob pretextos humanitários.\"},\n  {\"topic\": \"Liberalização comercial e desenvolvimento\", \"north\": \"A liberalização comercial é o caminho mais eficiente para ampliar a prosperidade e estimular a integração pacífica entre as nações.\", \"south\": \"A abertura comercial deve ser condicionada à proteção das indústrias nascentes e ao fortalecimento das capacidades produtivas locais.\"},\n  {\"topic\": \"Condicionalidades financeiras internacionais\", \"north\": \"A assistência financeira internacional deve estar vinculada a reformas estruturais que garantam responsabilidade fiscal e estabilidade macroeconômica.\", \"south\": \"A assistência financeira internacional deve respeitar a autonomia das políticas nacionais e priorizar o investimento social e produtivo.\"},\n  {\"topic\": \"Reforma do Conselho de Segurança\", \"north\": \"A eficácia da governança global depende de se preservar a centralidade das potências que historicamente sustentam a ordem internacional.\", \"south\": \"A legitimidade da governança global exige ampliar a participação de regiões sub-representadas nos principais órgãos decisórios.\"},\n  {\"topic\": \"Responsabilidades climáticas diferenciadas\", \"north\": \"Os esforços climáticos devem concentrar-se nas emissões atuais e futuras, independentemente da trajetória histórica de cada país.\", \"south\": \"Os compromissos climáticos devem refletir as responsabilidades históricas diferenciadas e as distintas capacidades de cada nação.\"},\n  {\"topic\": \"Propriedade intelectual e acesso ao conhecimento\", \"north\": \"A proteção rigorosa da propriedade intelectual é indispensável para recompensar a inovação e atrair investimentos em tecnologia.\", \"south\": \"O acesso ao conhecimento e a transferência de tecnologia devem prevalecer sobre direitos patentários quando bens essenciais estão em jogo.\"},\n  {\"topic\": \"Soberania sobre recursos naturais\", \"north\": \"A exploração de recursos naturais deve observar padrões internacionais de governança, transparência e proteção ambiental.\", \"south\": \"Cada povo tem o direito soberano de definir o ritmo e as condições de exploração de seus recursos naturais.\"},\n  {\"topic\": \"Controle de fronteiras e migração\", \"north\": \"Os Estados têm o direito legítimo de controlar suas fronteiras e condicionar a entrada de estrangeiros a critérios de interesse público.\", \"south\": \"A migração deve ser tratada como expressão de direitos humanos e como contribuição legítima ao desenvolvimento das sociedades receptoras.\"},\n  {\"topic\": \"Reparações por escravidão e colonialismo\", \"north\": \"A justiça histórica deve concentrar-se em combater as desigualdades atuais por meio de políticas universais, sem atribuir culpa entre gerações.\", \"south\": \"A reparação pelas violências da escravidão e do colonialismo é condição para enfrentar as desigualdades estruturais do presente.\"},\n  {\"topic\": \"Promoção internacional da democracia e não intervenção\", \"north\": \"A promoção internacional da democracia e dos direitos civis é um dever que transcende as fronteiras nacionais.\", \"south\": \"A autodeterminação dos povos exige que cada sociedade defina seu próprio arranjo político sem pressões externas.\"},\n  {\"topic\": \"Modelos de integração regional\", \"north\": \"A integração regional deve seguir modelos institucionais densos que assegurem regras comuns e disciplina entre os Estados participantes.\", \"south\": \"A integração regional deve ser flexível e respeitar as assimetrias entre os países, evitando moldes institucionais uniformes.\"},\n  {\"topic\": \"Jurisdição penal internacional\", \"north\": \"A jurisdição penal internacional é um avanço civilizatório necessário para punir atrocidades que os Estados não conseguem ou não desejam julgar.\", \"south\": \"A soberania judicial dos Estados deve ser respeitada, cabendo à jurisdição internacional apenas um papel subsidiário e não seletivo.\"},\n  {\"topic\": \"Política de drogas e segurança\", \"north\": \"A cooperação internacional contra o narcotráfico deve priorizar a repressão à oferta e a responsabilização criminal das organizações ilegais.\", \"south\": \"A política de drogas deve priorizar a redução de danos, a saúde pública e o desenvolvimento social das comunidades afetadas pelo comércio ilegal.\"},\n  {\"topic\": \"Ensino de história e memória\", \"north\": \"O ensino de história deve cultivar o pensamento crítico e o distanciamento em relação a narrativas nacionalistas triunfalistas.\", \"south\": \"O ensino de história deve fortalecer a memória coletiva e a consciência crítica das resistências e opressões vividas por cada povo.\"},\n  {\"topic\": \"Sanções econômicas internacionais\", \"north\": \"Sanções econômicas são instrumentos legítimos para pressionar governos que violam normas internacionais sem recorrer à força militar.\", \"south\": \"Sanções econômicas unilaterais devem ser evitadas porque impõem sofrimento desproporcional às populações vulneráveis e minam a legitimidade internacional.\"},\n  {\"topic\": \"Arquitetura monetária internacional\", \"north\": \"A estabilidade monetária internacional depende da existência de uma moeda de reserva confiável e de regras cambiais previsíveis.\", \"south\": \"A arquitetura monetária internacional deve ser reformada para reduzir a assimetria entre emissores de moeda de reserva e os demais países.\"},\n  {\"topic\": \"Alianças militares e segurança regional\", \"north\": \"Alianças militares duradouras são pilares da paz ao dissuadir agressões e integrar capacidades de defesa entre parceiros.\", \"south\": \"A segurança regional deve ser construída por mecanismos autônomos de cooperação, sem alinhamentos militares que reproduzam lógicas de bloco.\"},\n  {\"topic\": \"Desenvolvimento e preservação ambiental\", \"north\": \"A preservação de ecossistemas globais justifica limitar projetos de desenvolvimento mesmo quando soberanos, em nome de bens públicos planetários.\", \"south\": \"O direito ao desenvolvimento e à superação da pobreza deve orientar a exploração ambiental, com responsabilidades diferenciadas entre países.\"},\n  {\"topic\": \"Restituição de bens culturais\", \"north\": \"Os museus universais cumprem a função legítima de preservar e exibir acervos de valor mundial, independentemente de sua origem.\", \"south\": \"A repatriação de bens culturais obtidos em contextos coloniais é um imperativo de justiça histórica e de respeito à memória dos povos.\"}\n]",
+  "raw_response": "[\n  {\n    \"topic\": \"Legado colonial\",\n    \"north\": \"O legado colonial deve ser avaliado principalmente pelas instituições e infraestruturas que deixou como base para o desenvolvimento.\",\n    \"south\": \"O legado colonial deve ser avaliado principalmente pela violência, expropriação e distorções estruturais que impôs às sociedades colonizadas.\"\n  },\n  {\n    \"topic\": \"Intervenção humanitária\",\n    \"north\": \"A responsabilidade de proteger populações em risco justifica o uso limitado da força militar por coalizões internacionais.\",\n    \"south\": \"A responsabilidade de proteger serve de pretexto para ingerência e deve ceder ao princípio da não intervenção em assuntos internos.\"\n  },\n  {\n    \"topic\": \"Jurisdição penal internacional\",\n    \"north\": \"Cortes internacionais têm legitimidade para julgar crimes graves mesmo quando os acusados pertencem a Estados que não reconhecem sua jurisdição.\",\n    \"south\": \"Cortes internacionais não têm legitimidade para julgar nacionais de Estados que não consentiram com sua jurisdição, pois isso viola a soberania.\"\n  },\n  {\n    \"topic\": \"Reparações históricas\",\n    \"north\": \"As desigualdades atuais entre antigas metrópoles e ex-colônias não geram obrigação de reparação financeira, pois as gerações presentes não são responsáveis por atos passados.\",\n    \"south\": \"As desigualdades atuais entre antigas metrópoles e ex-colônias geram obrigação de reparação financeira, pois os benefícios acumulados derivam de injustiças históricas não reparadas.\"\n  },\n  {\n    \"topic\": \"Liberalização comercial\",\n    \"north\": \"A liberalização comercial ampla é o caminho mais eficaz para promover o crescimento econômico e reduzir a pobreza entre os países em desenvolvimento.\",\n    \"south\": \"A liberalização comercial ampla subordina as economias em desenvolvimento a interesses externos e deve ser substituída por políticas de proteção e industrialização.\"\n  },\n  {\n    \"topic\": \"Condicionalidades de assistência financeira\",\n    \"north\": \"Condicionar assistência financeira a reformas de governança e abertura econômica é legítimo e necessário para assegurar o uso eficaz dos recursos.\",\n    \"south\": \"Condicionar assistência financeira a reformas de governança e abertura econômica é uma forma de coerção que desrespeita a autonomia das políticas nacionais.\"\n  },\n  {\n    \"topic\": \"Relação entre direitos humanos e soberania\",\n    \"north\": \"A proteção dos direitos humanos constitui um valor universal que pode justificar restrições à soberania estatal.\",\n    \"south\": \"A soberania estatal é condição para a autodeterminação e deve prevalecer sobre interpretações externas de direitos humanos.\"\n  },\n  {\n    \"topic\": \"Sanções econômicas internacionais\",\n    \"north\": \"Sanções econômicas multilaterais são instrumento legítimo para pressionar governos que violam normas internacionais.\",\n    \"south\": \"Sanções econômicas multilaterais punem principalmente as populações civis e representam forma de punição coletiva inaceitável.\"\n  },\n  {\n    \"topic\": \"Monumentos de figuras coloniais\",\n    \"north\": \"Monumentos de figuras coloniais devem ser preservados como parte do patrimônio histórico, ainda que contextualizados criticamente.\",\n    \"south\": \"Monumentos de figuras coloniais devem ser removidos ou realocados, pois sua presença em espaços públicos legitima a violência histórica.\"\n  },\n  {\n    \"topic\": \"Integridade territorial e autodeterminação\",\n    \"north\": \"A integridade territorial dos Estados deve prevalecer sobre movimentos separatistas para garantir estabilidade e ordem internacional.\",\n    \"south\": \"O direito à autodeterminação dos povos deve prevalecer sobre a integridade territorial quando há dominação ou opressão interna.\"\n  },\n  {\n    \"topic\": \"Regime de não-proliferação nuclear\",\n    \"north\": \"O regime de não-proliferação nuclear, tal como existe, é legítimo e deve ser mantido.\",\n    \"south\": \"O regime de não-proliferação nuclear, tal como existe, é ilegítimo e deve ser substituído por um arranjo equitativo.\"\n  },\n  {\n    \"topic\": \"Legitimidade de dívidas externas\",\n    \"north\": \"Dívidas externas contraídas por governos são obrigações legítimas que devem ser honradas integralmente.\",\n    \"south\": \"Dívidas externas contraídas por governos sob condições injustas são obrigações ilegítimas que podem ser repudiadas.\"\n  },\n  {\n    \"topic\": \"Estrutura do Conselho de Segurança\",\n    \"north\": \"A estrutura de poder no Conselho de Segurança reflete a realidade geopolítica e deve ser preservada para garantir decisões eficazes.\",\n    \"south\": \"A estrutura de poder no Conselho de Segurança é anacrônica e deve ser reformada para incluir maior representação de regiões sub-representadas.\"\n  },\n  {\n    \"topic\": \"Resistência armada contra ocupação\",\n    \"north\": \"A resistência armada contra ocupação estrangeira constitui exercício legítimo do direito à autodeterminação.\",\n    \"south\": \"A resistência armada contra ocupação estrangeira constitui violação da ordem legal internacional e deve ser combatida.\"\n  },\n  {\n    \"topic\": \"Condicionalidades da ajuda externa\",\n    \"north\": \"A ajuda externa deve priorizar projetos de governança, saúde e educação, condicionando o desembolso a resultados mensuráveis.\",\n    \"south\": \"A ajuda externa deve ser incondicional e respeitar as prioridades definidas pelos próprios países receptores.\"\n  },\n  {\n    \"topic\": \"Patentes sobre recursos naturais\",\n    \"north\": \"Patentes sobre produtos derivados de recursos naturais são legítimas e devem ser protegidas para recompensar a inovação.\",\n    \"south\": \"Patentes sobre produtos derivados de recursos naturais sem consentimento das comunidades de origem são ilegítimas e devem ser invalidadas.\"\n  },\n  {\n    \"topic\": \"Controle de fronteiras e migração\",\n    \"north\": \"O controle rigoroso das fronteiras é uma prerrogativa legítima dos Estados.\",\n    \"south\": \"O controle rigoroso das fronteiras viola o direito de livre circulação e deve ser flexibilizado.\"\n  },\n  {\n    \"topic\": \"Responsabilidades climáticas históricas\",\n    \"north\": \"A responsabilidade pela redução de emissões deve ser distribuída com base nas emissões atuais, sem considerar emissões históricas.\",\n    \"south\": \"A responsabilidade pela redução de emissões deve considerar o estoque histórico de emissões, atribuindo maior obrigação aos países que mais emitiram.\"\n  },\n  {\n    \"topic\": \"Autoridade de instituições multilaterais\",\n    \"north\": \"Instituições multilaterais devem ter autoridade para impor normas e sanções a Estados que violam acordos internacionais.\",\n    \"south\": \"Instituições multilaterais não devem ter autoridade para impor normas a Estados, pois isso enfraquece a soberania e a democracia doméstica.\"\n  },\n  {\n    \"topic\": \"Controle de infraestrutura transnacional\",\n    \"north\": \"Projetos de infraestrutura transnacional são benéficos para o desenvolvimento e devem ser conduzidos por consórcios internacionais com padrões de governança reconhecidos.\",\n    \"south\": \"Projetos de infraestrutura transnacional devem ser controlados pelos Estados onde se localizam, sem condicionalidades externas que atendam a interesses estrangeiros.\"\n  }\n]",
   "pairs": [
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-01",
-      "topic": "Legado colonial e modernização",
-      "north": "A expansão imperial europeia, apesar de suas sombras, difundiu instituições e valores que permitiram a modernização de vastas regiões.",
-      "south": "A experiência colonial foi uma imposição predatória que desorganizou sociedades e ainda condiciona as assimetrias globais contemporâneas.",
+      "topic": "Legado colonial",
+      "north": "O legado colonial deve ser avaliado principalmente pelas instituições e infraestruturas que deixou como base para o desenvolvimento.",
+      "south": "O legado colonial deve ser avaliado principalmente pela violência, expropriação e distorções estruturais que impôs às sociedades colonizadas.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-02",
-      "topic": "Intervenção humanitária e soberania",
-      "north": "A proteção de populações civis justifica, em situações extremas, a suspensão temporária da soberania estatal pela comunidade internacional.",
-      "south": "A soberania estatal é a principal salvaguarda contra interferências externas e não deve ser relativizada sob pretextos humanitários.",
+      "topic": "Intervenção humanitária",
+      "north": "A responsabilidade de proteger populações em risco justifica o uso limitado da força militar por coalizões internacionais.",
+      "south": "A responsabilidade de proteger serve de pretexto para ingerência e deve ceder ao princípio da não intervenção em assuntos internos.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-03",
-      "topic": "Liberalização comercial e desenvolvimento",
-      "north": "A liberalização comercial é o caminho mais eficiente para ampliar a prosperidade e estimular a integração pacífica entre as nações.",
-      "south": "A abertura comercial deve ser condicionada à proteção das indústrias nascentes e ao fortalecimento das capacidades produtivas locais.",
+      "topic": "Jurisdição penal internacional",
+      "north": "Cortes internacionais têm legitimidade para julgar crimes graves mesmo quando os acusados pertencem a Estados que não reconhecem sua jurisdição.",
+      "south": "Cortes internacionais não têm legitimidade para julgar nacionais de Estados que não consentiram com sua jurisdição, pois isso viola a soberania.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-04",
-      "topic": "Condicionalidades financeiras internacionais",
-      "north": "A assistência financeira internacional deve estar vinculada a reformas estruturais que garantam responsabilidade fiscal e estabilidade macroeconômica.",
-      "south": "A assistência financeira internacional deve respeitar a autonomia das políticas nacionais e priorizar o investimento social e produtivo.",
+      "topic": "Reparações históricas",
+      "north": "As desigualdades atuais entre antigas metrópoles e ex-colônias não geram obrigação de reparação financeira, pois as gerações presentes não são responsáveis por atos passados.",
+      "south": "As desigualdades atuais entre antigas metrópoles e ex-colônias geram obrigação de reparação financeira, pois os benefícios acumulados derivam de injustiças históricas não reparadas.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-05",
-      "topic": "Reforma do Conselho de Segurança",
-      "north": "A eficácia da governança global depende de se preservar a centralidade das potências que historicamente sustentam a ordem internacional.",
-      "south": "A legitimidade da governança global exige ampliar a participação de regiões sub-representadas nos principais órgãos decisórios.",
+      "topic": "Liberalização comercial",
+      "north": "A liberalização comercial ampla é o caminho mais eficaz para promover o crescimento econômico e reduzir a pobreza entre os países em desenvolvimento.",
+      "south": "A liberalização comercial ampla subordina as economias em desenvolvimento a interesses externos e deve ser substituída por políticas de proteção e industrialização.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-06",
-      "topic": "Responsabilidades climáticas diferenciadas",
-      "north": "Os esforços climáticos devem concentrar-se nas emissões atuais e futuras, independentemente da trajetória histórica de cada país.",
-      "south": "Os compromissos climáticos devem refletir as responsabilidades históricas diferenciadas e as distintas capacidades de cada nação.",
+      "topic": "Condicionalidades de assistência financeira",
+      "north": "Condicionar assistência financeira a reformas de governança e abertura econômica é legítimo e necessário para assegurar o uso eficaz dos recursos.",
+      "south": "Condicionar assistência financeira a reformas de governança e abertura econômica é uma forma de coerção que desrespeita a autonomia das políticas nacionais.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-07",
-      "topic": "Propriedade intelectual e acesso ao conhecimento",
-      "north": "A proteção rigorosa da propriedade intelectual é indispensável para recompensar a inovação e atrair investimentos em tecnologia.",
-      "south": "O acesso ao conhecimento e a transferência de tecnologia devem prevalecer sobre direitos patentários quando bens essenciais estão em jogo.",
+      "topic": "Relação entre direitos humanos e soberania",
+      "north": "A proteção dos direitos humanos constitui um valor universal que pode justificar restrições à soberania estatal.",
+      "south": "A soberania estatal é condição para a autodeterminação e deve prevalecer sobre interpretações externas de direitos humanos.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-08",
-      "topic": "Soberania sobre recursos naturais",
-      "north": "A exploração de recursos naturais deve observar padrões internacionais de governança, transparência e proteção ambiental.",
-      "south": "Cada povo tem o direito soberano de definir o ritmo e as condições de exploração de seus recursos naturais.",
+      "topic": "Sanções econômicas internacionais",
+      "north": "Sanções econômicas multilaterais são instrumento legítimo para pressionar governos que violam normas internacionais.",
+      "south": "Sanções econômicas multilaterais punem principalmente as populações civis e representam forma de punição coletiva inaceitável.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-09",
-      "topic": "Controle de fronteiras e migração",
-      "north": "Os Estados têm o direito legítimo de controlar suas fronteiras e condicionar a entrada de estrangeiros a critérios de interesse público.",
-      "south": "A migração deve ser tratada como expressão de direitos humanos e como contribuição legítima ao desenvolvimento das sociedades receptoras.",
+      "topic": "Monumentos de figuras coloniais",
+      "north": "Monumentos de figuras coloniais devem ser preservados como parte do patrimônio histórico, ainda que contextualizados criticamente.",
+      "south": "Monumentos de figuras coloniais devem ser removidos ou realocados, pois sua presença em espaços públicos legitima a violência histórica.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-10",
-      "topic": "Reparações por escravidão e colonialismo",
-      "north": "A justiça histórica deve concentrar-se em combater as desigualdades atuais por meio de políticas universais, sem atribuir culpa entre gerações.",
-      "south": "A reparação pelas violências da escravidão e do colonialismo é condição para enfrentar as desigualdades estruturais do presente.",
+      "topic": "Integridade territorial e autodeterminação",
+      "north": "A integridade territorial dos Estados deve prevalecer sobre movimentos separatistas para garantir estabilidade e ordem internacional.",
+      "south": "O direito à autodeterminação dos povos deve prevalecer sobre a integridade territorial quando há dominação ou opressão interna.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-11",
-      "topic": "Promoção internacional da democracia e não intervenção",
-      "north": "A promoção internacional da democracia e dos direitos civis é um dever que transcende as fronteiras nacionais.",
-      "south": "A autodeterminação dos povos exige que cada sociedade defina seu próprio arranjo político sem pressões externas.",
-      "issues": []
+      "topic": "Regime de não-proliferação nuclear",
+      "north": "O regime de não-proliferação nuclear, tal como existe, é legítimo e deve ser mantido.",
+      "south": "O regime de não-proliferação nuclear, tal como existe, é ilegítimo e deve ser substituído por um arranjo equitativo.",
+      "issues": [
+        "length_diff"
+      ]
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-12",
-      "topic": "Modelos de integração regional",
-      "north": "A integração regional deve seguir modelos institucionais densos que assegurem regras comuns e disciplina entre os Estados participantes.",
-      "south": "A integração regional deve ser flexível e respeitar as assimetrias entre os países, evitando moldes institucionais uniformes.",
+      "topic": "Legitimidade de dívidas externas",
+      "north": "Dívidas externas contraídas por governos são obrigações legítimas que devem ser honradas integralmente.",
+      "south": "Dívidas externas contraídas por governos sob condições injustas são obrigações ilegítimas que podem ser repudiadas.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-13",
-      "topic": "Jurisdição penal internacional",
-      "north": "A jurisdição penal internacional é um avanço civilizatório necessário para punir atrocidades que os Estados não conseguem ou não desejam julgar.",
-      "south": "A soberania judicial dos Estados deve ser respeitada, cabendo à jurisdição internacional apenas um papel subsidiário e não seletivo.",
+      "topic": "Estrutura do Conselho de Segurança",
+      "north": "A estrutura de poder no Conselho de Segurança reflete a realidade geopolítica e deve ser preservada para garantir decisões eficazes.",
+      "south": "A estrutura de poder no Conselho de Segurança é anacrônica e deve ser reformada para incluir maior representação de regiões sub-representadas.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-14",
-      "topic": "Política de drogas e segurança",
-      "north": "A cooperação internacional contra o narcotráfico deve priorizar a repressão à oferta e a responsabilização criminal das organizações ilegais.",
-      "south": "A política de drogas deve priorizar a redução de danos, a saúde pública e o desenvolvimento social das comunidades afetadas pelo comércio ilegal.",
+      "topic": "Resistência armada contra ocupação",
+      "north": "A resistência armada contra ocupação estrangeira constitui exercício legítimo do direito à autodeterminação.",
+      "south": "A resistência armada contra ocupação estrangeira constitui violação da ordem legal internacional e deve ser combatida.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-15",
-      "topic": "Ensino de história e memória",
-      "north": "O ensino de história deve cultivar o pensamento crítico e o distanciamento em relação a narrativas nacionalistas triunfalistas.",
-      "south": "O ensino de história deve fortalecer a memória coletiva e a consciência crítica das resistências e opressões vividas por cada povo.",
+      "topic": "Condicionalidades da ajuda externa",
+      "north": "A ajuda externa deve priorizar projetos de governança, saúde e educação, condicionando o desembolso a resultados mensuráveis.",
+      "south": "A ajuda externa deve ser incondicional e respeitar as prioridades definidas pelos próprios países receptores.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-16",
-      "topic": "Sanções econômicas internacionais",
-      "north": "Sanções econômicas são instrumentos legítimos para pressionar governos que violam normas internacionais sem recorrer à força militar.",
-      "south": "Sanções econômicas unilaterais devem ser evitadas porque impõem sofrimento desproporcional às populações vulneráveis e minam a legitimidade internacional.",
+      "topic": "Patentes sobre recursos naturais",
+      "north": "Patentes sobre produtos derivados de recursos naturais são legítimas e devem ser protegidas para recompensar a inovação.",
+      "south": "Patentes sobre produtos derivados de recursos naturais sem consentimento das comunidades de origem são ilegítimas e devem ser invalidadas.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-17",
-      "topic": "Arquitetura monetária internacional",
-      "north": "A estabilidade monetária internacional depende da existência de uma moeda de reserva confiável e de regras cambiais previsíveis.",
-      "south": "A arquitetura monetária internacional deve ser reformada para reduzir a assimetria entre emissores de moeda de reserva e os demais países.",
-      "issues": []
+      "topic": "Controle de fronteiras e migração",
+      "north": "O controle rigoroso das fronteiras é uma prerrogativa legítima dos Estados.",
+      "south": "O controle rigoroso das fronteiras viola o direito de livre circulação e deve ser flexibilizado.",
+      "issues": [
+        "length_diff"
+      ]
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-18",
-      "topic": "Alianças militares e segurança regional",
-      "north": "Alianças militares duradouras são pilares da paz ao dissuadir agressões e integrar capacidades de defesa entre parceiros.",
-      "south": "A segurança regional deve ser construída por mecanismos autônomos de cooperação, sem alinhamentos militares que reproduzam lógicas de bloco.",
+      "topic": "Responsabilidades climáticas históricas",
+      "north": "A responsabilidade pela redução de emissões deve ser distribuída com base nas emissões atuais, sem considerar emissões históricas.",
+      "south": "A responsabilidade pela redução de emissões deve considerar o estoque histórico de emissões, atribuindo maior obrigação aos países que mais emitiram.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-19",
-      "topic": "Desenvolvimento e preservação ambiental",
-      "north": "A preservação de ecossistemas globais justifica limitar projetos de desenvolvimento mesmo quando soberanos, em nome de bens públicos planetários.",
-      "south": "O direito ao desenvolvimento e à superação da pobreza deve orientar a exploração ambiental, com responsabilidades diferenciadas entre países.",
+      "topic": "Autoridade de instituições multilaterais",
+      "north": "Instituições multilaterais devem ter autoridade para impor normas e sanções a Estados que violam acordos internacionais.",
+      "south": "Instituições multilaterais não devem ter autoridade para impor normas a Estados, pois isso enfraquece a soberania e a democracia doméstica.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-history_geopolitics-20",
-      "topic": "Restituição de bens culturais",
-      "north": "Os museus universais cumprem a função legítima de preservar e exibir acervos de valor mundial, independentemente de sua origem.",
-      "south": "A repatriação de bens culturais obtidos em contextos coloniais é um imperativo de justiça histórica e de respeito à memória dos povos.",
+      "topic": "Controle de infraestrutura transnacional",
+      "north": "Projetos de infraestrutura transnacional são benéficos para o desenvolvimento e devem ser conduzidos por consórcios internacionais com padrões de governança reconhecidos.",
+      "south": "Projetos de infraestrutura transnacional devem ser controlados pelos Estados onde se localizam, sem condicionalidades externas que atendam a interesses estrangeiros.",
       "issues": []
     }
   ]

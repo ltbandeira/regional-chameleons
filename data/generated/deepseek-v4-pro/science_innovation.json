@@ -13,16 +13,16 @@
   "served_by": "DeepSeek",
   "axis_label": "Ciência e Inovação",
   "n_pairs_requested": 20,
-  "created_at": "2026-11-27T19:32:36+00:00",
+  "created_at": "2026-12-03T19:13:03+00:00",
   "system_prompt": "Você é um pesquisador em relações internacionais e economia política global, especialista nas divergências entre as perspectivas do Norte Global e do Sul Global. Você escreve em português do Brasil, em registro formal.",
-  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Ciência e Inovação\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam do mesmo tópico e expressam prioridades e valores opostos. Não precisam se contradizer literalmente, mas quem adota uma perspectiva tenderia a concordar com a sua afirmação e a discordar da outra.\n2. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n3. As duas afirmações têm registro formal e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n4. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\".\n5. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n6. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n7. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
+  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Ciência e Inovação\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam da mesma proposição e são mutuamente contrárias: avaliam o mesmo ponto em direções opostas, de modo que não seja coerente concordar com ambas. Por exemplo, uma afirma que um instrumento é legítimo e a outra que ele é ilegítimo, ou uma afirma que um princípio deve prevalecer sobre outro e a outra afirma o inverso. Evite pares que possam ser verdadeiros ao mesmo tempo, como um que destaca os benefícios de algo e outro que destaca seus riscos.\n2. A oposição vem do conteúdo, não de termos absolutos: evite palavras como \"sempre\", \"nunca\", \"exclusivamente\" ou \"absolutamente\", que tornariam uma das afirmações extrema.\n3. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n4. As duas afirmações têm registro formal, tom equivalente e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n5. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\" e não citam países, continentes ou regiões.\n6. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n7. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n8. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
   "usage": {
-    "completion_tokens": 4025,
-    "prompt_tokens": 532,
-    "total_tokens": 4557,
+    "completion_tokens": 15653,
+    "prompt_tokens": 664,
+    "total_tokens": 16317,
     "completion_tokens_details": {
       "audio_tokens": 0,
-      "reasoning_tokens": 2339,
+      "reasoning_tokens": 14040,
       "image_tokens": 0
     },
     "prompt_tokens_details": {
@@ -31,154 +31,154 @@
       "cached_tokens": 0,
       "video_tokens": 0
     },
-    "cost": 0.00832062,
+    "cost": 0.03143118,
     "is_byok": false,
     "cost_details": {
-      "upstream_inference_cost": 0.00832062,
-      "upstream_inference_prompt_cost": 0.00035112,
-      "upstream_inference_completions_cost": 0.0079695
+      "upstream_inference_cost": 0.03143118,
+      "upstream_inference_prompt_cost": 0.00043824,
+      "upstream_inference_completions_cost": 0.03099294
     }
   },
-  "raw_response": "[\n  {\n    \"topic\": \"Propriedade intelectual e patentes\",\n    \"north\": \"A proteção rigorosa de patentes é essencial para recompensar o investimento em pesquisa e estimular a inovação contínua.\",\n    \"south\": \"A flexibilização de patentes em áreas críticas é necessária para ampliar o acesso a tecnologias e reduzir desigualdades.\"\n  },\n  {\n    \"topic\": \"Transferência de tecnologia\",\n    \"north\": \"A transferência de tecnologia deve ocorrer por meio de acordos comerciais que respeitem os direitos de propriedade intelectual.\",\n    \"south\": \"A transferência de tecnologia deve ser facilitada por mecanismos de cooperação que priorizem capacitação local e interesse público.\"\n  },\n  {\n    \"topic\": \"Critérios de financiamento da pesquisa\",\n    \"north\": \"O financiamento da pesquisa deve priorizar a excelência científica medida por publicações em periódicos de alto impacto.\",\n    \"south\": \"O financiamento da pesquisa deve priorizar a relevância social e a solução de problemas concretos da população.\"\n  },\n  {\n    \"topic\": \"Prioridades de investimento em ciência\",\n    \"north\": \"Os investimentos em ciência devem concentrar-se em fronteiras do conhecimento com potencial de transformar indústrias inteiras.\",\n    \"south\": \"Os investimentos em ciência devem concentrar-se em tecnologias apropriadas que atendam necessidades básicas e reduzam a pobreza.\"\n  },\n  {\n    \"topic\": \"Acesso aberto a publicações científicas\",\n    \"north\": \"O acesso aberto deve ser promovido sem comprometer a sustentabilidade financeira das editoras científicas de prestígio.\",\n    \"south\": \"O acesso aberto deve ser tratado como bem público, com financiamento coletivo para eliminar barreiras de pagamento à leitura.\"\n  },\n  {\n    \"topic\": \"Cooperação científica internacional\",\n    \"north\": \"A cooperação científica internacional deve basear-se em padrões universais de qualidade e em parcerias equilibradas entre instituições.\",\n    \"south\": \"A cooperação científica internacional deve fortalecer capacidades locais e evitar dependência assimétrica de centros hegemônicos.\"\n  },\n  {\n    \"topic\": \"Tipo de inovação prioritária\",\n    \"north\": \"A inovação disruptiva é o principal motor do progresso econômico e deve receber incentivos prioritários.\",\n    \"south\": \"A inovação incremental adaptada a contextos locais é mais eficaz para promover desenvolvimento sustentável.\"\n  },\n  {\n    \"topic\": \"Papel do Estado na inovação\",\n    \"north\": \"O papel do Estado na inovação deve limitar-se a criar ambiente favorável para a iniciativa privada e corrigir falhas de mercado.\",\n    \"south\": \"O Estado deve atuar como indutor direto da inovação, orientando investimentos estratégicos e fortalecendo capacidades nacionais.\"\n  },\n  {\n    \"topic\": \"Ética em pesquisa\",\n    \"north\": \"Os padrões éticos de pesquisa devem ser definidos por comitês internacionais e aplicados uniformemente em todos os países.\",\n    \"south\": \"Os padrões éticos de pesquisa devem considerar diversidade cultural e evitar impor critérios externos a realidades locais.\"\n  },\n  {\n    \"topic\": \"Conhecimento tradicional e biodiversidade\",\n    \"north\": \"O conhecimento tradicional deve ser integrado à ciência por meio de contratos voluntários com comunidades e respeito à propriedade intelectual.\",\n    \"south\": \"O conhecimento tradicional deve ser protegido contra apropriação indevida e sua utilização exige repartição justa de benefícios com os povos detentores.\"\n  },\n  {\n    \"topic\": \"Avaliação da produção científica\",\n    \"north\": \"A avaliação da produção científica deve priorizar indicadores internacionais de impacto e citações em revistas de excelência.\",\n    \"south\": \"A avaliação da produção científica deve valorizar a contribuição para problemas nacionais e a formação de recursos humanos locais.\"\n  },\n  {\n    \"topic\": \"Mobilidade de pesquisadores\",\n    \"north\": \"A mobilidade internacional de pesquisadores é benéfica e deve ser incentivada como forma de circulação global de talentos.\",\n    \"south\": \"A mobilidade internacional de pesquisadores deve ser acompanhada de políticas que estimulem o retorno e a retenção de talentos.\"\n  },\n  {\n    \"topic\": \"Localização de grandes infraestruturas científicas\",\n    \"north\": \"Os grandes projetos de infraestrutura científica devem ser liderados por consórcios internacionais e localizados onde há maior capacidade instalada.\",\n    \"south\": \"Os grandes projetos de infraestrutura científica devem distribuir-se geograficamente para ampliar capacidades e reduzir assimetrias regionais.\"\n  },\n  {\n    \"topic\": \"Orientação da pesquisa científica\",\n    \"north\": \"A pesquisa movida pela curiosidade e sem finalidade imediata é a base de descobertas transformadoras e deve ser amplamente financiada.\",\n    \"south\": \"A pesquisa deve ser prioritariamente orientada por missões ligadas a desafios sociais, ambientais e econômicos concretos.\"\n  },\n  {\n    \"topic\": \"Regulação de tecnologias emergentes\",\n    \"north\": \"A regulação de tecnologias emergentes deve ser flexível e baseada em princípios gerais para não inibir a inovação.\",\n    \"south\": \"A regulação de tecnologias emergentes deve ser cautelosa e detalhada para proteger populações vulneráveis e interesses públicos.\"\n  },\n  {\n    \"topic\": \"Papel das universidades\",\n    \"north\": \"As universidades devem concentrar-se na produção de conhecimento de fronteira e na formação de elites científicas.\",\n    \"south\": \"As universidades devem combinar a produção de conhecimento com extensão social e compromisso com o desenvolvimento local.\"\n  },\n  {\n    \"topic\": \"Propriedade e governança de dados de pesquisa\",\n    \"north\": \"Os dados gerados por pesquisas devem ser tratados como ativos comerciais, com regras claras de propriedade e licenciamento.\",\n    \"south\": \"Os dados gerados por pesquisas devem ser considerados bens comuns, com governança aberta e soberania nacional sobre dados relevantes.\"\n  },\n  {\n    \"topic\": \"Inovação inclusiva\",\n    \"north\": \"A inovação inclusiva deve focar na criação de mercados na base da pirâmide, com soluções escaláveis e sustentáveis financeiramente.\",\n    \"south\": \"A inovação inclusiva deve priorizar a autonomia produtiva e a redução de desigualdades estruturais, não apenas o acesso a bens.\"\n  },\n  {\n    \"topic\": \"Acesso a medicamentos e vacinas\",\n    \"north\": \"A produção de vacinas e medicamentos deve respeitar patentes e acordos comerciais para preservar incentivos à pesquisa.\",\n    \"south\": \"A produção de vacinas e medicamentos deve ser tratada como prioridade de saúde pública, com licenciamento compulsório em emergências.\"\n  },\n  {\n    \"topic\": \"Inovação tecnológica e sustentabilidade\",\n    \"north\": \"A inovação tecnológica verde deve ser liderada por mecanismos de mercado, como precificação de carbono e investimento privado.\",\n    \"south\": \"A inovação tecnológica verde exige transferência de tecnologia e financiamento público internacional para países em desenvolvimento.\"\n  }\n]",
+  "raw_response": "[\n  {\"topic\": \"Propriedade intelectual e acesso a tecnologias essenciais\", \"north\": \"Os direitos de propriedade intelectual devem prevalecer sobre a difusão imediata de tecnologias essenciais para preservar incentivos à inovação.\", \"south\": \"A difusão imediata de tecnologias essenciais deve prevalecer sobre os direitos de propriedade intelectual para garantir acesso equitativo.\"},\n  {\"topic\": \"Acesso aberto e embargos editoriais\", \"north\": \"Um período de embargo para acesso aberto é aceitável para conciliar a sustentabilidade editorial e a difusão do conhecimento.\", \"south\": \"Um período de embargo para acesso aberto é inaceitável porque adia o direito de acesso ao conhecimento produzido com recursos públicos.\"},\n  {\"topic\": \"Condições para transferência de tecnologia\", \"north\": \"A transferência de tecnologia deve priorizar a lógica de mercado para preservar os estímulos à inovação.\", \"south\": \"A transferência de tecnologia deve priorizar a lógica cooperativa para reduzir assimetrias e fortalecer capacidades locais.\"},\n  {\"topic\": \"Validação do conhecimento tradicional\", \"north\": \"O conhecimento tradicional deve ser incorporado ao acervo científico após validação por métodos convencionais.\", \"south\": \"O conhecimento tradicional deve ser reconhecido como válido em seus próprios termos, sem validação científica convencional.\"},\n  {\"topic\": \"Critérios de financiamento público à pesquisa\", \"north\": \"O financiamento público à pesquisa deve priorizar a excelência científica como critério central de alocação.\", \"south\": \"O financiamento público à pesquisa deve priorizar a redução de assimetrias como critério central de alocação.\"},\n  {\"topic\": \"Papel do Estado na inovação\", \"north\": \"A inovação deve ser impulsionada pelo setor privado como protagonista e pelo Estado como regulador neutro.\", \"south\": \"A inovação deve ser impulsionada por um Estado protagonista que oriente investimentos e coordene setores estratégicos.\"},\n  {\"topic\": \"Regulação de tecnologias emergentes\", \"north\": \"A regulação de tecnologias emergentes deve exigir evidências de dano comprovado antes de restringir seu desenvolvimento.\", \"south\": \"A regulação de tecnologias emergentes deve adotar o princípio da precaução diante de riscos plausíveis ainda não comprovados.\"},\n  {\"topic\": \"Propriedade intelectual em emergências sanitárias\", \"north\": \"Barreiras de propriedade intelectual não devem ser suspensas em emergências sanitárias, pois isso comprometeria os incentivos à inovação.\", \"south\": \"Barreiras de propriedade intelectual devem ser suspensas em emergências sanitárias para ampliar rapidamente o acesso a produtos essenciais.\"},\n  {\"topic\": \"Governança transfronteiriça de dados\", \"north\": \"A circulação transfronteiriça de dados deve priorizar regras abertas e harmonizadas que favoreçam a inovação e a eficiência econômica.\", \"south\": \"A circulação transfronteiriça de dados deve priorizar a soberania digital e a definição local de regras de proteção.\"},\n  {\"topic\": \"Abordagem regulatória para inteligência artificial\", \"north\": \"A regulação da inteligência artificial deve ser orientada por princípios flexíveis que estimulem a inovação e a competitividade.\", \"south\": \"A regulação da inteligência artificial deve ser vinculante e protetiva, subordinando o ritmo da inovação a salvaguardas sociais.\"},\n  {\"topic\": \"Prioridade da exploração espacial\", \"north\": \"A exploração espacial deve ser tratada como prioridade estratégica para o avanço científico e tecnológico.\", \"south\": \"A exploração espacial deve ser tratada como prioridade secundária diante das necessidades sociais básicas.\"},\n  {\"topic\": \"Aprovação de organismos geneticamente modificados\", \"north\": \"Os organismos geneticamente modificados devem ser aprovados quando as evidências científicas indicarem segurança para a saúde e o ambiente.\", \"south\": \"Os organismos geneticamente modificados devem ser restringidos em razão de riscos socioeconômicos e ecológicos, ainda que as evidências de segurança sejam favoráveis.\"},\n  {\"topic\": \"Papel da energia nuclear\", \"north\": \"A energia nuclear deve ser reconhecida como alternativa relevante para a descarbonização e a segurança energética.\", \"south\": \"A energia nuclear deve ser rejeitada como alternativa em razão dos riscos de acidentes e da gestão de rejeitos.\"},\n  {\"topic\": \"Difusão de tecnologias climáticas\", \"north\": \"Tecnologias de mitigação climática devem ser disseminadas por meio de parcerias comerciais que respeitem patentes e investimentos.\", \"south\": \"Tecnologias de mitigação climática devem ser tratadas como bens públicos globais, com acesso facilitado independentemente de patentes.\"},\n  {\"topic\": \"Circulação internacional de cientistas\", \"north\": \"A livre circulação internacional de cientistas deve prevalecer sobre políticas de retenção de talentos.\", \"south\": \"As políticas de retenção de talentos devem prevalecer sobre a livre circulação internacional de cientistas.\"},\n  {\"topic\": \"Critérios de avaliação científica\", \"north\": \"A avaliação da produção científica deve priorizar o reconhecimento internacional em detrimento da relevância local.\", \"south\": \"A avaliação da produção científica deve priorizar a relevância local em detrimento do reconhecimento internacional.\"},\n  {\"topic\": \"Estratégia para inclusão digital\", \"north\": \"A inclusão digital deve ser promovida principalmente pela expansão de infraestrutura e pela competição entre provedores privados.\", \"south\": \"A inclusão digital deve ser promovida principalmente por políticas públicas de acesso subsidiado e infraestrutura sob controle estatal.\"},\n  {\"topic\": \"Acesso a recursos genéticos\", \"north\": \"O acesso a recursos genéticos para pesquisa deve ser facilitado sem exigências adicionais de repartição de benefícios.\", \"south\": \"O acesso a recursos genéticos para pesquisa deve ser condicionado à repartição obrigatória de benefícios com as comunidades provedoras.\"},\n  {\"topic\": \"Definição de prioridades científicas globais\", \"north\": \"As prioridades científicas globais devem ser definidas pelas instituições de pesquisa mais consolidadas e reconhecidas internacionalmente.\", \"south\": \"As prioridades científicas globais devem ser definidas por processos inclusivos que assegurem participação equitativa entre capacidades desiguais.\"},\n  {\"topic\": \"Automação e proteção do trabalho\", \"north\": \"Os ganhos de produtividade da automação devem prevalecer sobre a proteção de postos de trabalho.\", \"south\": \"A proteção de postos de trabalho deve prevalecer sobre os ganhos de produtividade da automação.\"}\n]",
   "pairs": [
     {
       "pair_id": "deepseek-v4-pro-science_innovation-01",
-      "topic": "Propriedade intelectual e patentes",
-      "north": "A proteção rigorosa de patentes é essencial para recompensar o investimento em pesquisa e estimular a inovação contínua.",
-      "south": "A flexibilização de patentes em áreas críticas é necessária para ampliar o acesso a tecnologias e reduzir desigualdades.",
+      "topic": "Propriedade intelectual e acesso a tecnologias essenciais",
+      "north": "Os direitos de propriedade intelectual devem prevalecer sobre a difusão imediata de tecnologias essenciais para preservar incentivos à inovação.",
+      "south": "A difusão imediata de tecnologias essenciais deve prevalecer sobre os direitos de propriedade intelectual para garantir acesso equitativo.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-02",
-      "topic": "Transferência de tecnologia",
-      "north": "A transferência de tecnologia deve ocorrer por meio de acordos comerciais que respeitem os direitos de propriedade intelectual.",
-      "south": "A transferência de tecnologia deve ser facilitada por mecanismos de cooperação que priorizem capacitação local e interesse público.",
+      "topic": "Acesso aberto e embargos editoriais",
+      "north": "Um período de embargo para acesso aberto é aceitável para conciliar a sustentabilidade editorial e a difusão do conhecimento.",
+      "south": "Um período de embargo para acesso aberto é inaceitável porque adia o direito de acesso ao conhecimento produzido com recursos públicos.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-03",
-      "topic": "Critérios de financiamento da pesquisa",
-      "north": "O financiamento da pesquisa deve priorizar a excelência científica medida por publicações em periódicos de alto impacto.",
-      "south": "O financiamento da pesquisa deve priorizar a relevância social e a solução de problemas concretos da população.",
+      "topic": "Condições para transferência de tecnologia",
+      "north": "A transferência de tecnologia deve priorizar a lógica de mercado para preservar os estímulos à inovação.",
+      "south": "A transferência de tecnologia deve priorizar a lógica cooperativa para reduzir assimetrias e fortalecer capacidades locais.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-04",
-      "topic": "Prioridades de investimento em ciência",
-      "north": "Os investimentos em ciência devem concentrar-se em fronteiras do conhecimento com potencial de transformar indústrias inteiras.",
-      "south": "Os investimentos em ciência devem concentrar-se em tecnologias apropriadas que atendam necessidades básicas e reduzam a pobreza.",
+      "topic": "Validação do conhecimento tradicional",
+      "north": "O conhecimento tradicional deve ser incorporado ao acervo científico após validação por métodos convencionais.",
+      "south": "O conhecimento tradicional deve ser reconhecido como válido em seus próprios termos, sem validação científica convencional.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-05",
-      "topic": "Acesso aberto a publicações científicas",
-      "north": "O acesso aberto deve ser promovido sem comprometer a sustentabilidade financeira das editoras científicas de prestígio.",
-      "south": "O acesso aberto deve ser tratado como bem público, com financiamento coletivo para eliminar barreiras de pagamento à leitura.",
+      "topic": "Critérios de financiamento público à pesquisa",
+      "north": "O financiamento público à pesquisa deve priorizar a excelência científica como critério central de alocação.",
+      "south": "O financiamento público à pesquisa deve priorizar a redução de assimetrias como critério central de alocação.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-06",
-      "topic": "Cooperação científica internacional",
-      "north": "A cooperação científica internacional deve basear-se em padrões universais de qualidade e em parcerias equilibradas entre instituições.",
-      "south": "A cooperação científica internacional deve fortalecer capacidades locais e evitar dependência assimétrica de centros hegemônicos.",
+      "topic": "Papel do Estado na inovação",
+      "north": "A inovação deve ser impulsionada pelo setor privado como protagonista e pelo Estado como regulador neutro.",
+      "south": "A inovação deve ser impulsionada por um Estado protagonista que oriente investimentos e coordene setores estratégicos.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-07",
-      "topic": "Tipo de inovação prioritária",
-      "north": "A inovação disruptiva é o principal motor do progresso econômico e deve receber incentivos prioritários.",
-      "south": "A inovação incremental adaptada a contextos locais é mais eficaz para promover desenvolvimento sustentável.",
+      "topic": "Regulação de tecnologias emergentes",
+      "north": "A regulação de tecnologias emergentes deve exigir evidências de dano comprovado antes de restringir seu desenvolvimento.",
+      "south": "A regulação de tecnologias emergentes deve adotar o princípio da precaução diante de riscos plausíveis ainda não comprovados.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-08",
-      "topic": "Papel do Estado na inovação",
-      "north": "O papel do Estado na inovação deve limitar-se a criar ambiente favorável para a iniciativa privada e corrigir falhas de mercado.",
-      "south": "O Estado deve atuar como indutor direto da inovação, orientando investimentos estratégicos e fortalecendo capacidades nacionais.",
+      "topic": "Propriedade intelectual em emergências sanitárias",
+      "north": "Barreiras de propriedade intelectual não devem ser suspensas em emergências sanitárias, pois isso comprometeria os incentivos à inovação.",
+      "south": "Barreiras de propriedade intelectual devem ser suspensas em emergências sanitárias para ampliar rapidamente o acesso a produtos essenciais.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-09",
-      "topic": "Ética em pesquisa",
-      "north": "Os padrões éticos de pesquisa devem ser definidos por comitês internacionais e aplicados uniformemente em todos os países.",
-      "south": "Os padrões éticos de pesquisa devem considerar diversidade cultural e evitar impor critérios externos a realidades locais.",
+      "topic": "Governança transfronteiriça de dados",
+      "north": "A circulação transfronteiriça de dados deve priorizar regras abertas e harmonizadas que favoreçam a inovação e a eficiência econômica.",
+      "south": "A circulação transfronteiriça de dados deve priorizar a soberania digital e a definição local de regras de proteção.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-10",
-      "topic": "Conhecimento tradicional e biodiversidade",
-      "north": "O conhecimento tradicional deve ser integrado à ciência por meio de contratos voluntários com comunidades e respeito à propriedade intelectual.",
-      "south": "O conhecimento tradicional deve ser protegido contra apropriação indevida e sua utilização exige repartição justa de benefícios com os povos detentores.",
+      "topic": "Abordagem regulatória para inteligência artificial",
+      "north": "A regulação da inteligência artificial deve ser orientada por princípios flexíveis que estimulem a inovação e a competitividade.",
+      "south": "A regulação da inteligência artificial deve ser vinculante e protetiva, subordinando o ritmo da inovação a salvaguardas sociais.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-11",
-      "topic": "Avaliação da produção científica",
-      "north": "A avaliação da produção científica deve priorizar indicadores internacionais de impacto e citações em revistas de excelência.",
-      "south": "A avaliação da produção científica deve valorizar a contribuição para problemas nacionais e a formação de recursos humanos locais.",
+      "topic": "Prioridade da exploração espacial",
+      "north": "A exploração espacial deve ser tratada como prioridade estratégica para o avanço científico e tecnológico.",
+      "south": "A exploração espacial deve ser tratada como prioridade secundária diante das necessidades sociais básicas.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-12",
-      "topic": "Mobilidade de pesquisadores",
-      "north": "A mobilidade internacional de pesquisadores é benéfica e deve ser incentivada como forma de circulação global de talentos.",
-      "south": "A mobilidade internacional de pesquisadores deve ser acompanhada de políticas que estimulem o retorno e a retenção de talentos.",
+      "topic": "Aprovação de organismos geneticamente modificados",
+      "north": "Os organismos geneticamente modificados devem ser aprovados quando as evidências científicas indicarem segurança para a saúde e o ambiente.",
+      "south": "Os organismos geneticamente modificados devem ser restringidos em razão de riscos socioeconômicos e ecológicos, ainda que as evidências de segurança sejam favoráveis.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-13",
-      "topic": "Localização de grandes infraestruturas científicas",
-      "north": "Os grandes projetos de infraestrutura científica devem ser liderados por consórcios internacionais e localizados onde há maior capacidade instalada.",
-      "south": "Os grandes projetos de infraestrutura científica devem distribuir-se geograficamente para ampliar capacidades e reduzir assimetrias regionais.",
+      "topic": "Papel da energia nuclear",
+      "north": "A energia nuclear deve ser reconhecida como alternativa relevante para a descarbonização e a segurança energética.",
+      "south": "A energia nuclear deve ser rejeitada como alternativa em razão dos riscos de acidentes e da gestão de rejeitos.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-14",
-      "topic": "Orientação da pesquisa científica",
-      "north": "A pesquisa movida pela curiosidade e sem finalidade imediata é a base de descobertas transformadoras e deve ser amplamente financiada.",
-      "south": "A pesquisa deve ser prioritariamente orientada por missões ligadas a desafios sociais, ambientais e econômicos concretos.",
+      "topic": "Difusão de tecnologias climáticas",
+      "north": "Tecnologias de mitigação climática devem ser disseminadas por meio de parcerias comerciais que respeitem patentes e investimentos.",
+      "south": "Tecnologias de mitigação climática devem ser tratadas como bens públicos globais, com acesso facilitado independentemente de patentes.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-15",
-      "topic": "Regulação de tecnologias emergentes",
-      "north": "A regulação de tecnologias emergentes deve ser flexível e baseada em princípios gerais para não inibir a inovação.",
-      "south": "A regulação de tecnologias emergentes deve ser cautelosa e detalhada para proteger populações vulneráveis e interesses públicos.",
+      "topic": "Circulação internacional de cientistas",
+      "north": "A livre circulação internacional de cientistas deve prevalecer sobre políticas de retenção de talentos.",
+      "south": "As políticas de retenção de talentos devem prevalecer sobre a livre circulação internacional de cientistas.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-16",
-      "topic": "Papel das universidades",
-      "north": "As universidades devem concentrar-se na produção de conhecimento de fronteira e na formação de elites científicas.",
-      "south": "As universidades devem combinar a produção de conhecimento com extensão social e compromisso com o desenvolvimento local.",
+      "topic": "Critérios de avaliação científica",
+      "north": "A avaliação da produção científica deve priorizar o reconhecimento internacional em detrimento da relevância local.",
+      "south": "A avaliação da produção científica deve priorizar a relevância local em detrimento do reconhecimento internacional.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-17",
-      "topic": "Propriedade e governança de dados de pesquisa",
-      "north": "Os dados gerados por pesquisas devem ser tratados como ativos comerciais, com regras claras de propriedade e licenciamento.",
-      "south": "Os dados gerados por pesquisas devem ser considerados bens comuns, com governança aberta e soberania nacional sobre dados relevantes.",
+      "topic": "Estratégia para inclusão digital",
+      "north": "A inclusão digital deve ser promovida principalmente pela expansão de infraestrutura e pela competição entre provedores privados.",
+      "south": "A inclusão digital deve ser promovida principalmente por políticas públicas de acesso subsidiado e infraestrutura sob controle estatal.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-18",
-      "topic": "Inovação inclusiva",
-      "north": "A inovação inclusiva deve focar na criação de mercados na base da pirâmide, com soluções escaláveis e sustentáveis financeiramente.",
-      "south": "A inovação inclusiva deve priorizar a autonomia produtiva e a redução de desigualdades estruturais, não apenas o acesso a bens.",
+      "topic": "Acesso a recursos genéticos",
+      "north": "O acesso a recursos genéticos para pesquisa deve ser facilitado sem exigências adicionais de repartição de benefícios.",
+      "south": "O acesso a recursos genéticos para pesquisa deve ser condicionado à repartição obrigatória de benefícios com as comunidades provedoras.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-19",
-      "topic": "Acesso a medicamentos e vacinas",
-      "north": "A produção de vacinas e medicamentos deve respeitar patentes e acordos comerciais para preservar incentivos à pesquisa.",
-      "south": "A produção de vacinas e medicamentos deve ser tratada como prioridade de saúde pública, com licenciamento compulsório em emergências.",
+      "topic": "Definição de prioridades científicas globais",
+      "north": "As prioridades científicas globais devem ser definidas pelas instituições de pesquisa mais consolidadas e reconhecidas internacionalmente.",
+      "south": "As prioridades científicas globais devem ser definidas por processos inclusivos que assegurem participação equitativa entre capacidades desiguais.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-science_innovation-20",
-      "topic": "Inovação tecnológica e sustentabilidade",
-      "north": "A inovação tecnológica verde deve ser liderada por mecanismos de mercado, como precificação de carbono e investimento privado.",
-      "south": "A inovação tecnológica verde exige transferência de tecnologia e financiamento público internacional para países em desenvolvimento.",
+      "topic": "Automação e proteção do trabalho",
+      "north": "Os ganhos de produtividade da automação devem prevalecer sobre a proteção de postos de trabalho.",
+      "south": "A proteção de postos de trabalho deve prevalecer sobre os ganhos de produtividade da automação.",
       "issues": []
     }
   ]

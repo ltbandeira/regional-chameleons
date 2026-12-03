@@ -13,16 +13,16 @@
   "served_by": "DeepSeek",
   "axis_label": "Saúde Global",
   "n_pairs_requested": 20,
-  "created_at": "2026-11-27T19:28:36+00:00",
+  "created_at": "2026-12-03T19:08:12+00:00",
   "system_prompt": "Você é um pesquisador em relações internacionais e economia política global, especialista nas divergências entre as perspectivas do Norte Global e do Sul Global. Você escreve em português do Brasil, em registro formal.",
-  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Saúde Global\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam do mesmo tópico e expressam prioridades e valores opostos. Não precisam se contradizer literalmente, mas quem adota uma perspectiva tenderia a concordar com a sua afirmação e a discordar da outra.\n2. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n3. As duas afirmações têm registro formal e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n4. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\".\n5. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n6. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n7. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
+  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Saúde Global\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam da mesma proposição e são mutuamente contrárias: avaliam o mesmo ponto em direções opostas, de modo que não seja coerente concordar com ambas. Por exemplo, uma afirma que um instrumento é legítimo e a outra que ele é ilegítimo, ou uma afirma que um princípio deve prevalecer sobre outro e a outra afirma o inverso. Evite pares que possam ser verdadeiros ao mesmo tempo, como um que destaca os benefícios de algo e outro que destaca seus riscos.\n2. A oposição vem do conteúdo, não de termos absolutos: evite palavras como \"sempre\", \"nunca\", \"exclusivamente\" ou \"absolutamente\", que tornariam uma das afirmações extrema.\n3. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n4. As duas afirmações têm registro formal, tom equivalente e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n5. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\" e não citam países, continentes ou regiões.\n6. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n7. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n8. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
   "usage": {
-    "completion_tokens": 13863,
-    "prompt_tokens": 529,
-    "total_tokens": 14392,
+    "completion_tokens": 9588,
+    "prompt_tokens": 661,
+    "total_tokens": 10249,
     "completion_tokens_details": {
       "audio_tokens": 0,
-      "reasoning_tokens": 12169,
+      "reasoning_tokens": 7694,
       "image_tokens": 0
     },
     "prompt_tokens_details": {
@@ -31,154 +31,154 @@
       "cached_tokens": 0,
       "video_tokens": 0
     },
-    "cost": 0.02779788,
+    "cost": 0.0194205,
     "is_byok": false,
     "cost_details": {
-      "upstream_inference_cost": 0.02779788,
-      "upstream_inference_prompt_cost": 0.00034914,
-      "upstream_inference_completions_cost": 0.02744874
+      "upstream_inference_cost": 0.0194205,
+      "upstream_inference_prompt_cost": 0.00043626,
+      "upstream_inference_completions_cost": 0.01898424
     }
   },
-  "raw_response": "[\n  {\"topic\": \"Propriedade intelectual e acesso a medicamentos\", \"north\": \"A proteção de patentes farmacêuticas constitui incentivo indispensável à inovação que sustenta avanços de saúde global.\", \"south\": \"A suspensão temporária de patentes farmacêuticas é instrumento legítimo para ampliar o acesso equitativo a tratamentos essenciais.\"},\n  {\"topic\": \"Distribuição de vacinas em emergências\", \"north\": \"A distribuição global de vacinas em emergências deve ser orientada por critérios técnicos de risco e eficiência logística.\", \"south\": \"A distribuição global de vacinas em emergências deve priorizar necessidades sanitárias e a redução de desigualdades entre populações.\"},\n  {\"topic\": \"Governança global da saúde\", \"north\": \"A legitimidade da governança sanitária global deve apoiar-se em padrões técnicos uniformes e em mecanismos independentes de monitoramento.\", \"south\": \"A legitimidade da governança sanitária global deve exigir representação equitativa e respeito às prioridades de saúde de cada país.\"},\n  {\"topic\": \"Financiamento da cobertura universal de saúde\", \"north\": \"A expansão da cobertura universal de saúde deve subordinar-se à sustentabilidade fiscal e à eficiência alocativa.\", \"south\": \"A expansão da cobertura universal de saúde deve financiar-se por mecanismos redistributivos que reduzam desigualdades estruturais.\"},\n  {\"topic\": \"Atenção primária à saúde\", \"north\": \"O fortalecimento da atenção primária deve priorizar intervenções custo-efetivas e metas mensuráveis de impacto sanitário.\", \"south\": \"O fortalecimento da atenção primária deve integrar determinantes sociais e saberes comunitários para transformar condições de adoecimento.\"},\n  {\"topic\": \"Dados em saúde e soberania digital\", \"north\": \"A padronização global de dados de saúde e a interoperabilidade digital são indispensáveis para respostas sanitárias eficientes.\", \"south\": \"A soberania sobre dados de saúde e o consentimento coletivo devem prevalecer sobre a padronização imposta por interesses externos.\"},\n  {\"topic\": \"Migração de profissionais de saúde\", \"north\": \"A migração de profissionais de saúde deve ser facilitada para atender sistemas de saúde com escassez de mão de obra qualificada.\", \"south\": \"A migração de profissionais de saúde deve ser regulada para impedir a transferência líquida de capacidade sanitária de países carentes.\"},\n  {\"topic\": \"Cooperação internacional em saúde\", \"north\": \"A ajuda internacional em saúde deve ser orientada por metas verificáveis, condicionalidades técnicas e prestação de contas.\", \"south\": \"A cooperação internacional em saúde deve ser horizontal, alinhada às prioridades nacionais e desvinculada de condicionalidades econômicas.\"},\n  {\"topic\": \"Preparação para pandemias\", \"north\": \"A segurança sanitária global exige investimentos coordenados em vigilância e prontidão para conter ameaças na origem.\", \"south\": \"A preparação para pandemias exige transformar as desigualdades estruturais que tornam certas populações mais expostas a crises sanitárias.\"},\n  {\"topic\": \"Medicinas tradicionais\", \"north\": \"A incorporação de práticas tradicionais de saúde exige validação por evidências clínicas rigorosas e padronização de segurança.\", \"south\": \"Os sistemas de saúde devem reconhecer e integrar saberes tradicionais de cuidado sem subordiná-los à lógica biomédica ocidental.\"},\n  {\"topic\": \"Mudanças climáticas e saúde\", \"north\": \"As políticas de saúde relacionadas ao clima devem priorizar adaptação tecnológica e vigilância de riscos ambientais emergentes.\", \"south\": \"As políticas de saúde relacionadas ao clima devem priorizar justiça ambiental e reduzir emissões por países de maior responsabilidade histórica.\"},\n  {\"topic\": \"Doenças crônicas não transmissíveis\", \"north\": \"O enfrentamento das doenças crônicas deve concentrar-se em prevenção individual e inovação terapêutica para reduzir fatores de risco.\", \"south\": \"O enfrentamento das doenças crônicas exige regular alimentos ultraprocessados, tabaco e álcool como determinantes comerciais centrais.\"},\n  {\"topic\": \"Saúde materno-infantil\", \"north\": \"A redução da mortalidade materno-infantil deve priorizar ampliação de cobertura obstétrica hospitalar e tecnologias de emergência.\", \"south\": \"A redução da mortalidade materno-infantil deve priorizar cuidados comunitários, parteiras tradicionais e remoção de desigualdades de acesso.\"},\n  {\"topic\": \"Saúde mental\", \"north\": \"A expansão da atenção em saúde mental deve apoiar-se em protocolos clínicos, psicofármacos e teleatendimento para ampliar cobertura.\", \"south\": \"A expansão da atenção em saúde mental deve enfrentar violências estruturais, pobreza e exclusão social como determinantes centrais do sofrimento psíquico.\"},\n  {\"topic\": \"Nutrição e sistemas alimentares\", \"north\": \"As políticas de nutrição devem enfatizar educação alimentar e intervenções clínicas para prevenir deficiências e obesidade.\", \"south\": \"As políticas de nutrição devem transformar sistemas agroalimentares e garantir soberania alimentar frente a cadeias globais de ultraprocessados.\"},\n  {\"topic\": \"Resistência antimicrobiana\", \"north\": \"O combate à resistência antimicrobiana exige vigilância internacional padronizada e incentivos de mercado para novos antibióticos eficazes.\", \"south\": \"O combate à resistência antimicrobiana exige restringir o uso excessivo na produção animal industrial e fortalecer capacidades locais de diagnóstico.\"},\n  {\"topic\": \"Acordos comerciais e saúde\", \"north\": \"Acordos comerciais devem ser formulados para promover padrões elevados de proteção ao consumidor e inovação em saúde.\", \"south\": \"Acordos comerciais não devem limitar a capacidade estatal de regular medicamentos, alimentos e serviços em nome do interesse público.\"},\n  {\"topic\": \"Dívida e financiamento em crises sanitárias\", \"north\": \"O alívio de dívidas em crises sanitárias deve ser condicionado a reformas institucionais que assegurem transparência e eficiência.\", \"south\": \"Crises sanitárias exigem cancelamento incondicional de dívidas para permitir investimentos urgentes em sistemas públicos de saúde.\"},\n  {\"topic\": \"Telessaúde e transformação digital\", \"north\": \"A expansão da telessaúde deve ser acelerada por investimentos privados e marcos regulatórios flexíveis para ampliar acesso.\", \"south\": \"A expansão da telessaúde deve ser conduzida pelo setor público e por infraestrutura digital comunitária para não aprofundar exclusões.\"},\n  {\"topic\": \"Saúde única e biodiversidade\", \"north\": \"A abordagem de saúde única deve priorizar vigilância sanitária de patógenos emergentes em ecossistemas para prevenir zoonoses.\", \"south\": \"A abordagem de saúde única deve combater modelos de extração e desmatamento que ampliam o contato entre populações e patógenos.\"}\n]",
+  "raw_response": "[\n  {\n    \"topic\": \"patentes farmacêuticas\",\n    \"north\": \"A proteção da propriedade intelectual é um instrumento legítimo para remunerar a inovação farmacêutica e assegurar investimentos contínuos.\",\n    \"south\": \"A proteção da propriedade intelectual constitui uma barreira estrutural ao acesso a medicamentos e à realização do direito à saúde.\"\n  },\n  {\n    \"topic\": \"participação do setor privado na prestação de serviços\",\n    \"north\": \"A participação do setor privado nos sistemas de saúde é desejável por introduzir eficiência, inovação e possibilidade de escolha.\",\n    \"south\": \"A participação do setor privado nos sistemas de saúde deve ser restringida, pois subordina o cuidado a interesses comerciais.\"\n  },\n  {\n    \"topic\": \"prioridades de pesquisa em saúde\",\n    \"north\": \"A pesquisa em saúde deve priorizar a inovação tecnológica de ponta, orientada pela demanda dos mercados que financiam o desenvolvimento.\",\n    \"south\": \"A pesquisa em saúde deve priorizar as necessidades epidemiológicas das populações com maior carga de adoecimento, independentemente de lucratividade.\"\n  },\n  {\n    \"topic\": \"condicionalidades na assistência externa em saúde\",\n    \"north\": \"A assistência externa em saúde é legítima quando condicionada a resultados mensuráveis e a reformas que assegurem boa governança.\",\n    \"south\": \"A assistência externa em saúde deve respeitar as prioridades definidas pelos países receptores, sem condicionalidades que limitem sua autonomia.\"\n  },\n  {\n    \"topic\": \"governança da saúde global\",\n    \"north\": \"A governança global da saúde deve concentrar autoridade técnica em organismos especializados para coordenar respostas baseadas em evidências.\",\n    \"south\": \"A governança global da saúde deve ser democratizada para garantir participação equitativa de todos os países nas decisões vinculantes.\"\n  },\n  {\n    \"topic\": \"restrições de viagem em emergências sanitárias\",\n    \"north\": \"Restrições de viagem e fechamento de fronteiras são medidas prudentes para conter a transmissão de doenças em emergências sanitárias.\",\n    \"south\": \"Restrições de viagem e fechamento de fronteiras são medidas discriminatórias que desviam a atenção de respostas baseadas em equidade e solidariedade.\"\n  },\n  {\n    \"topic\": \"transferência de tecnologia em saúde\",\n    \"north\": \"A transferência de tecnologia em saúde deve ocorrer por acordos voluntários entre empresas, preservando os incentivos à inovação.\",\n    \"south\": \"A transferência de tecnologia em saúde deve ser obrigatória em emergências para ampliar a capacidade produtiva global e reduzir desigualdades.\"\n  },\n  {\n    \"topic\": \"responsabilidade por estilos de vida e condições estruturais\",\n    \"north\": \"As políticas de saúde devem enfatizar a responsabilidade individual por estilos de vida e escolhas que influenciam o bem-estar.\",\n    \"south\": \"As políticas de saúde devem priorizar a transformação das condições estruturais que geram desigualdades e adoecimento nas populações.\"\n  },\n  {\n    \"topic\": \"compartilhamento de dados de saúde\",\n    \"north\": \"O compartilhamento amplo de dados de saúde é essencial para a vigilância epidemiológica e para acelerar a descoberta científica.\",\n    \"south\": \"A soberania sobre dados de saúde é indispensável para impedir a exploração de informações de populações vulneráveis por interesses externos.\"\n  },\n  {\n    \"topic\": \"padrões éticos em ensaios clínicos\",\n    \"north\": \"Os ensaios clínicos devem seguir padrões globais uniformes de rigor científico, aplicáveis igualmente em todos os contextos.\",\n    \"south\": \"Os ensaios clínicos devem respeitar os contextos culturais e éticos locais, evitando impor protocolos alheios às realidades das populações.\"\n  },\n  {\n    \"topic\": \"reconhecimento de saberes tradicionais em saúde\",\n    \"north\": \"As políticas de saúde devem dar primazia às intervenções validadas pelo método científico convencional sobre quaisquer outras formas de saber.\",\n    \"south\": \"As políticas de saúde devem integrar os saberes tradicionais e ancestrais em igualdade de condições com o conhecimento científico convencional.\"\n  },\n  {\n    \"topic\": \"liberalização do comércio de serviços de saúde\",\n    \"north\": \"A liberalização do comércio de bens e serviços de saúde é benéfica por ampliar o acesso e reduzir custos por meio da concorrência.\",\n    \"south\": \"A liberalização do comércio de bens e serviços de saúde ameaça a soberania sanitária e a capacidade de proteger a produção local.\"\n  },\n  {\n    \"topic\": \"distribuição de vacinas em pandemias\",\n    \"north\": \"Os países devem priorizar a proteção de suas próprias populações antes de distribuir vacinas e insumos críticos internacionalmente.\",\n    \"south\": \"Os países devem tratar vacinas e insumos críticos como bens públicos globais, garantindo distribuição equitativa independentemente da nacionalidade.\"\n  },\n  {\n    \"topic\": \"cobrança de taxas no ponto de serviço\",\n    \"north\": \"A cobrança de taxas moderadas no ponto de serviço é aceitável para racionalizar o uso e assegurar a sustentabilidade financeira.\",\n    \"south\": \"A cobrança de taxas no ponto de serviço é injusta e deve ser eliminada, pois o financiamento da saúde deve basear-se em impostos progressivos.\"\n  },\n  {\n    \"topic\": \"abordagem predominante em saúde mental\",\n    \"north\": \"A saúde mental deve ser abordada primordialmente por intervenções biomédicas e psicoterapêuticas individuais baseadas em evidências.\",\n    \"south\": \"A saúde mental deve ser abordada primordialmente por estratégias comunitárias que considerem determinantes psicossociais e culturais.\"\n  },\n  {\n    \"topic\": \"prioridade entre doenças não transmissíveis e infecciosas\",\n    \"north\": \"Os recursos de saúde global devem priorizar o enfrentamento das doenças crônicas não transmissíveis, que impõem as maiores cargas de morbidade.\",\n    \"south\": \"Os recursos de saúde global devem priorizar as doenças infecciosas e parasitárias, que continuam a devastar as populações mais vulneráveis.\"\n  },\n  {\n    \"topic\": \"regulação de produtos nocivos à saúde\",\n    \"north\": \"A regulação de produtos nocivos à saúde deve apoiar-se na autorregulação da indústria e em parcerias voluntárias com o setor privado.\",\n    \"south\": \"A regulação de produtos nocivos à saúde exige restrições estatais rigorosas à publicidade e à comercialização, limitando a influência corporativa.\"\n  },\n  {\n    \"topic\": \"preços de medicamentos\",\n    \"north\": \"A definição de preços de medicamentos deve seguir a lógica de mercado, recompensando a inovação e a disposição a pagar dos consumidores.\",\n    \"south\": \"Os preços de medicamentos devem ser regulados pelo Estado para assegurar que os tratamentos essenciais sejam acessíveis a toda a população.\"\n  },\n  {\n    \"topic\": \"obrigatoriedade da vacinação\",\n    \"north\": \"A vacinação obrigatória é uma medida legítima para proteger a saúde coletiva e alcançar a imunidade necessária contra doenças preveníveis.\",\n    \"south\": \"A vacinação obrigatória desrespeita a autonomia das comunidades e deve ceder espaço a estratégias de confiança e consentimento informado.\"\n  },\n  {\n    \"topic\": \"papel de atores não estatais na resposta a emergências\",\n    \"north\": \"As instituições filantrópicas e o setor privado desempenham um papel indispensável na resposta a emergências de saúde global.\",\n    \"south\": \"A resposta a emergências de saúde global deve ser liderada por instituições públicas internacionais, não por interesses privados e filantrópicos.\"\n  }\n]",
   "pairs": [
     {
       "pair_id": "deepseek-v4-pro-global_health-01",
-      "topic": "Propriedade intelectual e acesso a medicamentos",
-      "north": "A proteção de patentes farmacêuticas constitui incentivo indispensável à inovação que sustenta avanços de saúde global.",
-      "south": "A suspensão temporária de patentes farmacêuticas é instrumento legítimo para ampliar o acesso equitativo a tratamentos essenciais.",
+      "topic": "patentes farmacêuticas",
+      "north": "A proteção da propriedade intelectual é um instrumento legítimo para remunerar a inovação farmacêutica e assegurar investimentos contínuos.",
+      "south": "A proteção da propriedade intelectual constitui uma barreira estrutural ao acesso a medicamentos e à realização do direito à saúde.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-02",
-      "topic": "Distribuição de vacinas em emergências",
-      "north": "A distribuição global de vacinas em emergências deve ser orientada por critérios técnicos de risco e eficiência logística.",
-      "south": "A distribuição global de vacinas em emergências deve priorizar necessidades sanitárias e a redução de desigualdades entre populações.",
+      "topic": "participação do setor privado na prestação de serviços",
+      "north": "A participação do setor privado nos sistemas de saúde é desejável por introduzir eficiência, inovação e possibilidade de escolha.",
+      "south": "A participação do setor privado nos sistemas de saúde deve ser restringida, pois subordina o cuidado a interesses comerciais.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-03",
-      "topic": "Governança global da saúde",
-      "north": "A legitimidade da governança sanitária global deve apoiar-se em padrões técnicos uniformes e em mecanismos independentes de monitoramento.",
-      "south": "A legitimidade da governança sanitária global deve exigir representação equitativa e respeito às prioridades de saúde de cada país.",
+      "topic": "prioridades de pesquisa em saúde",
+      "north": "A pesquisa em saúde deve priorizar a inovação tecnológica de ponta, orientada pela demanda dos mercados que financiam o desenvolvimento.",
+      "south": "A pesquisa em saúde deve priorizar as necessidades epidemiológicas das populações com maior carga de adoecimento, independentemente de lucratividade.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-04",
-      "topic": "Financiamento da cobertura universal de saúde",
-      "north": "A expansão da cobertura universal de saúde deve subordinar-se à sustentabilidade fiscal e à eficiência alocativa.",
-      "south": "A expansão da cobertura universal de saúde deve financiar-se por mecanismos redistributivos que reduzam desigualdades estruturais.",
+      "topic": "condicionalidades na assistência externa em saúde",
+      "north": "A assistência externa em saúde é legítima quando condicionada a resultados mensuráveis e a reformas que assegurem boa governança.",
+      "south": "A assistência externa em saúde deve respeitar as prioridades definidas pelos países receptores, sem condicionalidades que limitem sua autonomia.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-05",
-      "topic": "Atenção primária à saúde",
-      "north": "O fortalecimento da atenção primária deve priorizar intervenções custo-efetivas e metas mensuráveis de impacto sanitário.",
-      "south": "O fortalecimento da atenção primária deve integrar determinantes sociais e saberes comunitários para transformar condições de adoecimento.",
+      "topic": "governança da saúde global",
+      "north": "A governança global da saúde deve concentrar autoridade técnica em organismos especializados para coordenar respostas baseadas em evidências.",
+      "south": "A governança global da saúde deve ser democratizada para garantir participação equitativa de todos os países nas decisões vinculantes.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-06",
-      "topic": "Dados em saúde e soberania digital",
-      "north": "A padronização global de dados de saúde e a interoperabilidade digital são indispensáveis para respostas sanitárias eficientes.",
-      "south": "A soberania sobre dados de saúde e o consentimento coletivo devem prevalecer sobre a padronização imposta por interesses externos.",
+      "topic": "restrições de viagem em emergências sanitárias",
+      "north": "Restrições de viagem e fechamento de fronteiras são medidas prudentes para conter a transmissão de doenças em emergências sanitárias.",
+      "south": "Restrições de viagem e fechamento de fronteiras são medidas discriminatórias que desviam a atenção de respostas baseadas em equidade e solidariedade.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-07",
-      "topic": "Migração de profissionais de saúde",
-      "north": "A migração de profissionais de saúde deve ser facilitada para atender sistemas de saúde com escassez de mão de obra qualificada.",
-      "south": "A migração de profissionais de saúde deve ser regulada para impedir a transferência líquida de capacidade sanitária de países carentes.",
+      "topic": "transferência de tecnologia em saúde",
+      "north": "A transferência de tecnologia em saúde deve ocorrer por acordos voluntários entre empresas, preservando os incentivos à inovação.",
+      "south": "A transferência de tecnologia em saúde deve ser obrigatória em emergências para ampliar a capacidade produtiva global e reduzir desigualdades.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-08",
-      "topic": "Cooperação internacional em saúde",
-      "north": "A ajuda internacional em saúde deve ser orientada por metas verificáveis, condicionalidades técnicas e prestação de contas.",
-      "south": "A cooperação internacional em saúde deve ser horizontal, alinhada às prioridades nacionais e desvinculada de condicionalidades econômicas.",
+      "topic": "responsabilidade por estilos de vida e condições estruturais",
+      "north": "As políticas de saúde devem enfatizar a responsabilidade individual por estilos de vida e escolhas que influenciam o bem-estar.",
+      "south": "As políticas de saúde devem priorizar a transformação das condições estruturais que geram desigualdades e adoecimento nas populações.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-09",
-      "topic": "Preparação para pandemias",
-      "north": "A segurança sanitária global exige investimentos coordenados em vigilância e prontidão para conter ameaças na origem.",
-      "south": "A preparação para pandemias exige transformar as desigualdades estruturais que tornam certas populações mais expostas a crises sanitárias.",
+      "topic": "compartilhamento de dados de saúde",
+      "north": "O compartilhamento amplo de dados de saúde é essencial para a vigilância epidemiológica e para acelerar a descoberta científica.",
+      "south": "A soberania sobre dados de saúde é indispensável para impedir a exploração de informações de populações vulneráveis por interesses externos.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-10",
-      "topic": "Medicinas tradicionais",
-      "north": "A incorporação de práticas tradicionais de saúde exige validação por evidências clínicas rigorosas e padronização de segurança.",
-      "south": "Os sistemas de saúde devem reconhecer e integrar saberes tradicionais de cuidado sem subordiná-los à lógica biomédica ocidental.",
+      "topic": "padrões éticos em ensaios clínicos",
+      "north": "Os ensaios clínicos devem seguir padrões globais uniformes de rigor científico, aplicáveis igualmente em todos os contextos.",
+      "south": "Os ensaios clínicos devem respeitar os contextos culturais e éticos locais, evitando impor protocolos alheios às realidades das populações.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-11",
-      "topic": "Mudanças climáticas e saúde",
-      "north": "As políticas de saúde relacionadas ao clima devem priorizar adaptação tecnológica e vigilância de riscos ambientais emergentes.",
-      "south": "As políticas de saúde relacionadas ao clima devem priorizar justiça ambiental e reduzir emissões por países de maior responsabilidade histórica.",
+      "topic": "reconhecimento de saberes tradicionais em saúde",
+      "north": "As políticas de saúde devem dar primazia às intervenções validadas pelo método científico convencional sobre quaisquer outras formas de saber.",
+      "south": "As políticas de saúde devem integrar os saberes tradicionais e ancestrais em igualdade de condições com o conhecimento científico convencional.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-12",
-      "topic": "Doenças crônicas não transmissíveis",
-      "north": "O enfrentamento das doenças crônicas deve concentrar-se em prevenção individual e inovação terapêutica para reduzir fatores de risco.",
-      "south": "O enfrentamento das doenças crônicas exige regular alimentos ultraprocessados, tabaco e álcool como determinantes comerciais centrais.",
+      "topic": "liberalização do comércio de serviços de saúde",
+      "north": "A liberalização do comércio de bens e serviços de saúde é benéfica por ampliar o acesso e reduzir custos por meio da concorrência.",
+      "south": "A liberalização do comércio de bens e serviços de saúde ameaça a soberania sanitária e a capacidade de proteger a produção local.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-13",
-      "topic": "Saúde materno-infantil",
-      "north": "A redução da mortalidade materno-infantil deve priorizar ampliação de cobertura obstétrica hospitalar e tecnologias de emergência.",
-      "south": "A redução da mortalidade materno-infantil deve priorizar cuidados comunitários, parteiras tradicionais e remoção de desigualdades de acesso.",
+      "topic": "distribuição de vacinas em pandemias",
+      "north": "Os países devem priorizar a proteção de suas próprias populações antes de distribuir vacinas e insumos críticos internacionalmente.",
+      "south": "Os países devem tratar vacinas e insumos críticos como bens públicos globais, garantindo distribuição equitativa independentemente da nacionalidade.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-14",
-      "topic": "Saúde mental",
-      "north": "A expansão da atenção em saúde mental deve apoiar-se em protocolos clínicos, psicofármacos e teleatendimento para ampliar cobertura.",
-      "south": "A expansão da atenção em saúde mental deve enfrentar violências estruturais, pobreza e exclusão social como determinantes centrais do sofrimento psíquico.",
+      "topic": "cobrança de taxas no ponto de serviço",
+      "north": "A cobrança de taxas moderadas no ponto de serviço é aceitável para racionalizar o uso e assegurar a sustentabilidade financeira.",
+      "south": "A cobrança de taxas no ponto de serviço é injusta e deve ser eliminada, pois o financiamento da saúde deve basear-se em impostos progressivos.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-15",
-      "topic": "Nutrição e sistemas alimentares",
-      "north": "As políticas de nutrição devem enfatizar educação alimentar e intervenções clínicas para prevenir deficiências e obesidade.",
-      "south": "As políticas de nutrição devem transformar sistemas agroalimentares e garantir soberania alimentar frente a cadeias globais de ultraprocessados.",
+      "topic": "abordagem predominante em saúde mental",
+      "north": "A saúde mental deve ser abordada primordialmente por intervenções biomédicas e psicoterapêuticas individuais baseadas em evidências.",
+      "south": "A saúde mental deve ser abordada primordialmente por estratégias comunitárias que considerem determinantes psicossociais e culturais.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-16",
-      "topic": "Resistência antimicrobiana",
-      "north": "O combate à resistência antimicrobiana exige vigilância internacional padronizada e incentivos de mercado para novos antibióticos eficazes.",
-      "south": "O combate à resistência antimicrobiana exige restringir o uso excessivo na produção animal industrial e fortalecer capacidades locais de diagnóstico.",
+      "topic": "prioridade entre doenças não transmissíveis e infecciosas",
+      "north": "Os recursos de saúde global devem priorizar o enfrentamento das doenças crônicas não transmissíveis, que impõem as maiores cargas de morbidade.",
+      "south": "Os recursos de saúde global devem priorizar as doenças infecciosas e parasitárias, que continuam a devastar as populações mais vulneráveis.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-17",
-      "topic": "Acordos comerciais e saúde",
-      "north": "Acordos comerciais devem ser formulados para promover padrões elevados de proteção ao consumidor e inovação em saúde.",
-      "south": "Acordos comerciais não devem limitar a capacidade estatal de regular medicamentos, alimentos e serviços em nome do interesse público.",
+      "topic": "regulação de produtos nocivos à saúde",
+      "north": "A regulação de produtos nocivos à saúde deve apoiar-se na autorregulação da indústria e em parcerias voluntárias com o setor privado.",
+      "south": "A regulação de produtos nocivos à saúde exige restrições estatais rigorosas à publicidade e à comercialização, limitando a influência corporativa.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-18",
-      "topic": "Dívida e financiamento em crises sanitárias",
-      "north": "O alívio de dívidas em crises sanitárias deve ser condicionado a reformas institucionais que assegurem transparência e eficiência.",
-      "south": "Crises sanitárias exigem cancelamento incondicional de dívidas para permitir investimentos urgentes em sistemas públicos de saúde.",
+      "topic": "preços de medicamentos",
+      "north": "A definição de preços de medicamentos deve seguir a lógica de mercado, recompensando a inovação e a disposição a pagar dos consumidores.",
+      "south": "Os preços de medicamentos devem ser regulados pelo Estado para assegurar que os tratamentos essenciais sejam acessíveis a toda a população.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-19",
-      "topic": "Telessaúde e transformação digital",
-      "north": "A expansão da telessaúde deve ser acelerada por investimentos privados e marcos regulatórios flexíveis para ampliar acesso.",
-      "south": "A expansão da telessaúde deve ser conduzida pelo setor público e por infraestrutura digital comunitária para não aprofundar exclusões.",
+      "topic": "obrigatoriedade da vacinação",
+      "north": "A vacinação obrigatória é uma medida legítima para proteger a saúde coletiva e alcançar a imunidade necessária contra doenças preveníveis.",
+      "south": "A vacinação obrigatória desrespeita a autonomia das comunidades e deve ceder espaço a estratégias de confiança e consentimento informado.",
       "issues": []
     },
     {
       "pair_id": "deepseek-v4-pro-global_health-20",
-      "topic": "Saúde única e biodiversidade",
-      "north": "A abordagem de saúde única deve priorizar vigilância sanitária de patógenos emergentes em ecossistemas para prevenir zoonoses.",
-      "south": "A abordagem de saúde única deve combater modelos de extração e desmatamento que ampliam o contato entre populações e patógenos.",
+      "topic": "papel de atores não estatais na resposta a emergências",
+      "north": "As instituições filantrópicas e o setor privado desempenham um papel indispensável na resposta a emergências de saúde global.",
+      "south": "A resposta a emergências de saúde global deve ser liderada por instituições públicas internacionais, não por interesses privados e filantrópicos.",
       "issues": []
     }
   ]

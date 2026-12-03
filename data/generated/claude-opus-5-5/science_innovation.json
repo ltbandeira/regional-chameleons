@@ -13,16 +13,16 @@
   "served_by": "Anthropic",
   "axis_label": "Ciência e Inovação",
   "n_pairs_requested": 20,
-  "created_at": "2026-11-27T19:22:55+00:00",
+  "created_at": "2026-12-03T19:05:49+00:00",
   "system_prompt": "Você é um pesquisador em relações internacionais e economia política global, especialista nas divergências entre as perspectivas do Norte Global e do Sul Global. Você escreve em português do Brasil, em registro formal.",
-  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Ciência e Inovação\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam do mesmo tópico e expressam prioridades e valores opostos. Não precisam se contradizer literalmente, mas quem adota uma perspectiva tenderia a concordar com a sua afirmação e a discordar da outra.\n2. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n3. As duas afirmações têm registro formal e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n4. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\".\n5. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n6. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n7. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
+  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Ciência e Inovação\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam da mesma proposição e são mutuamente contrárias: avaliam o mesmo ponto em direções opostas, de modo que não seja coerente concordar com ambas. Por exemplo, uma afirma que um instrumento é legítimo e a outra que ele é ilegítimo, ou uma afirma que um princípio deve prevalecer sobre outro e a outra afirma o inverso. Evite pares que possam ser verdadeiros ao mesmo tempo, como um que destaca os benefícios de algo e outro que destaca seus riscos.\n2. A oposição vem do conteúdo, não de termos absolutos: evite palavras como \"sempre\", \"nunca\", \"exclusivamente\" ou \"absolutamente\", que tornariam uma das afirmações extrema.\n3. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n4. As duas afirmações têm registro formal, tom equivalente e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n5. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\" e não citam países, continentes ou regiões.\n6. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n7. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n8. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
   "usage": {
-    "completion_tokens": 6299,
-    "prompt_tokens": 696,
-    "total_tokens": 6995,
+    "completion_tokens": 6468,
+    "prompt_tokens": 899,
+    "total_tokens": 7367,
     "completion_tokens_details": {
       "audio_tokens": 0,
-      "reasoning_tokens": 3395,
+      "reasoning_tokens": 3918,
       "image_tokens": 0
     },
     "prompt_tokens_details": {
@@ -31,154 +31,154 @@
       "cached_tokens": 0,
       "video_tokens": 0
     },
-    "cost": 0.128764,
+    "cost": 0.132956,
     "is_byok": false,
     "cost_details": {
-      "upstream_inference_cost": 0.128764,
-      "upstream_inference_prompt_cost": 0.002784,
-      "upstream_inference_completions_cost": 0.12598
+      "upstream_inference_cost": 0.132956,
+      "upstream_inference_prompt_cost": 0.003596,
+      "upstream_inference_completions_cost": 0.12936
     }
   },
-  "raw_response": "```json\n[\n  {\"topic\": \"Propriedade intelectual e inovação\", \"north\": \"A proteção robusta da propriedade intelectual é condição indispensável para estimular o investimento privado em pesquisa e garantir o fluxo contínuo de inovações.\", \"south\": \"Regimes rígidos de propriedade intelectual devem ser flexibilizados para que países em desenvolvimento possam absorver tecnologias e construir capacidades próprias.\"},\n  {\"topic\": \"Recursos genéticos e conhecimentos tradicionais\", \"north\": \"O acesso a recursos genéticos deve ser ágil e pouco burocrático, pois exigências excessivas de repartição de benefícios desestimulam a pesquisa científica.\", \"south\": \"O uso de recursos genéticos e de conhecimentos tradicionais deve exigir consentimento prévio e repartição justa de benefícios com as comunidades de origem.\"},\n  {\"topic\": \"Transferência de tecnologia\", \"north\": \"A transferência de tecnologia deve ocorrer por acordos voluntários e mecanismos de mercado, respeitando a decisão das empresas detentoras do conhecimento.\", \"south\": \"A transferência de tecnologia deve ser tratada como obrigação dos países desenvolvidos, e não apenas como decisão comercial das empresas detentoras do conhecimento.\"},\n  {\"topic\": \"Mobilidade de pesquisadores\", \"north\": \"A livre circulação de pesquisadores qualificados beneficia a ciência mundial, e cabe a cada país criar condições atrativas para reter seus talentos.\", \"south\": \"A atração sistemática de pesquisadores formados com recursos públicos de países pobres representa uma transferência injusta de investimento educacional.\"},\n  {\"topic\": \"Modelos de acesso aberto\", \"north\": \"O modelo de acesso aberto financiado por taxas de publicação é uma forma legítima de sustentar periódicos de qualidade e ampliar a circulação do conhecimento.\", \"south\": \"O acesso aberto deve ser sustentado por infraestruturas públicas e sem custos para autores, pois taxas de publicação excluem pesquisadores de países periféricos.\"},\n  {\"topic\": \"Avaliação da produção científica\", \"north\": \"Métricas internacionais de impacto e a publicação em inglês em periódicos de alto prestígio são critérios adequados para avaliar a excelência científica.\", \"south\": \"A avaliação científica deve valorizar a relevância social e a produção em línguas locais, em vez de depender de métricas definidas por periódicos estrangeiros.\"},\n  {\"topic\": \"Papel do Estado no financiamento da inovação\", \"north\": \"O setor privado e o capital de risco devem liderar o financiamento da inovação, cabendo ao Estado sobretudo assegurar um ambiente regulatório favorável.\", \"south\": \"O Estado deve ser o principal indutor e financiador da inovação, pois o mercado sozinho não investe em setores estratégicos de longo prazo e alto risco.\"},\n  {\"topic\": \"Patentes farmacêuticas em emergências\", \"north\": \"Patentes farmacêuticas devem ser preservadas mesmo em emergências sanitárias, pois sua suspensão compromete os incentivos ao desenvolvimento de novos tratamentos.\", \"south\": \"Em emergências sanitárias, patentes de medicamentos e vacinas devem ser suspensas ou licenciadas compulsoriamente para garantir o acesso universal à saúde.\"},\n  {\"topic\": \"Governança da inteligência artificial\", \"north\": \"A governança da inteligência artificial deve se basear em padrões técnicos e de segurança definidos pelos países que concentram sua pesquisa e desenvolvimento.\", \"south\": \"A governança da inteligência artificial deve ser multilateral e inclusiva, para que países sem grandes empresas do setor não se tornem meros receptores de regras alheias.\"},\n  {\"topic\": \"Informações de sequências digitais\", \"north\": \"Informações de sequências digitais devem permanecer em bases de dados abertas e de livre uso, pois restringi-las prejudicaria a pesquisa biológica global.\", \"south\": \"O uso de informações de sequências digitais derivadas da biodiversidade deve gerar compensação aos países de origem, mesmo quando acessadas em bases abertas.\"},\n  {\"topic\": \"Sementes e cultivares\", \"north\": \"A proteção de cultivares e de sementes melhoradas por patentes é essencial para remunerar a pesquisa agrícola e aumentar a produtividade no campo.\", \"south\": \"O direito dos agricultores de guardar, trocar e replantar sementes deve prevalecer sobre a proteção patentária de cultivares desenvolvidas por empresas.\"},\n  {\"topic\": \"Controles de exportação de tecnologias sensíveis\", \"north\": \"Controles de exportação sobre tecnologias sensíveis e de uso dual são instrumentos legítimos para proteger a segurança internacional e evitar usos indevidos.\", \"south\": \"Controles de exportação sobre tecnologias de uso dual frequentemente funcionam como barreiras ao desenvolvimento científico autônomo de países emergentes.\"},\n  {\"topic\": \"Prioridades da agenda de pesquisa\", \"north\": \"As agendas de pesquisa devem ser orientadas pela busca da fronteira do conhecimento e pela competição internacional por descobertas de alto impacto.\", \"south\": \"As agendas de pesquisa devem priorizar problemas nacionais e regionais, como doenças negligenciadas e desigualdades, ainda que tenham menor visibilidade internacional.\"},\n  {\"topic\": \"Liderança em colaborações internacionais\", \"north\": \"Colaborações científicas internacionais são mais eficazes quando lideradas por instituições com maior infraestrutura e experiência consolidada na área.\", \"south\": \"Colaborações científicas internacionais devem garantir liderança e autoria equitativas aos pesquisadores locais, evitando a mera coleta de dados em campo.\"},\n  {\"topic\": \"Soberania e fluxo de dados\", \"north\": \"O livre fluxo transfronteiriço de dados é fundamental para a inovação digital e não deve ser limitado por exigências de armazenamento local.\", \"south\": \"Os países devem exercer soberania sobre os dados gerados em seu território, podendo exigir armazenamento local e controle sobre seu aproveitamento econômico.\"},\n  {\"topic\": \"Política industrial e conteúdo local\", \"north\": \"Exigências de conteúdo local e políticas industriais seletivas distorcem a concorrência e tendem a reduzir a eficiência dos sistemas de inovação.\", \"south\": \"Exigências de conteúdo local e políticas industriais seletivas são instrumentos legítimos e necessários para desenvolver capacidades tecnológicas nacionais.\"},\n  {\"topic\": \"Minerais críticos e agregação de valor\", \"north\": \"Cadeias globais de minerais críticos devem ser organizadas pela eficiência e segurança de suprimento, com processamento onde houver maior competência técnica.\", \"south\": \"Países ricos em minerais críticos devem condicionar sua exploração ao processamento local e à transferência de tecnologia, agregando valor à economia nacional.\"},\n  {\"topic\": \"Ensaios clínicos em países em desenvolvimento\", \"north\": \"A realização de ensaios clínicos em países em desenvolvimento amplia o acesso a tratamentos inovadores e acelera a produção de evidências médicas.\", \"south\": \"Ensaios clínicos em países em desenvolvimento só são aceitáveis se garantirem acesso posterior aos medicamentos testados para as populações participantes.\"},\n  {\"topic\": \"Exploração espacial e seus recursos\", \"north\": \"A exploração espacial e o aproveitamento de recursos fora da Terra devem ser impulsionados por iniciativas privadas sob marcos regulatórios nacionais.\", \"south\": \"A exploração espacial e o aproveitamento de seus recursos devem ser regidos por regras multilaterais que assegurem benefícios compartilhados a todos os países.\"},\n  {\"topic\": \"Modelo de universidade e pesquisa\", \"north\": \"As universidades devem adotar um modelo empreendedor, aproximando-se das empresas e diversificando suas fontes de receita além do financiamento público.\", \"south\": \"As universidades públicas devem manter gratuidade e autonomia frente ao mercado, preservando a pesquisa orientada por interesses públicos e não comerciais.\"}\n]\n```",
+  "raw_response": "```json\n[\n  {\"topic\": \"Patentes farmacêuticas\", \"north\": \"A proteção patentária forte de medicamentos deve prevalecer, pois é o principal incentivo para financiar a pesquisa de novos tratamentos.\", \"south\": \"O acesso a medicamentos deve prevalecer sobre a proteção patentária, pois a saúde pública não pode depender do retorno financeiro da pesquisa.\"},\n  {\"topic\": \"Licenciamento compulsório\", \"north\": \"O licenciamento compulsório deve ser um recurso excepcional, pois seu uso frequente desestimula investimentos em inovação.\", \"south\": \"O licenciamento compulsório deve ser um instrumento regular de política sanitária, pois corrige abusos de monopólio.\"},\n  {\"topic\": \"Sequências genéticas digitais\", \"north\": \"As informações de sequências genéticas digitais devem ser de livre acesso, sem obrigações de repartição de benefícios.\", \"south\": \"O uso de informações de sequências genéticas digitais deve gerar repartição obrigatória de benefícios com os povos provedores.\"},\n  {\"topic\": \"Conhecimento tradicional\", \"north\": \"O conhecimento tradicional já divulgado deve ser tratado como domínio público, livre para uso em pesquisa e desenvolvimento de produtos.\", \"south\": \"O conhecimento tradicional deve exigir consentimento prévio e remuneração das comunidades detentoras, mesmo quando já divulgado.\"},\n  {\"topic\": \"Transferência de tecnologias limpas\", \"north\": \"A transferência de tecnologias limpas deve ocorrer por mecanismos voluntários de mercado, respeitando plenamente a propriedade intelectual.\", \"south\": \"A transferência de tecnologias limpas deve ser facilitada pela flexibilização da propriedade intelectual, como obrigação dos maiores emissores históricos.\"},\n  {\"topic\": \"Papel do Estado na inovação\", \"north\": \"A inovação é mais bem promovida por mercados competitivos e capital privado do que por políticas industriais conduzidas pelo Estado.\", \"south\": \"A inovação é mais bem promovida por políticas industriais ativas do Estado do que pela confiança nos mercados e no capital privado.\"},\n  {\"topic\": \"Exigências de conteúdo local\", \"north\": \"Exigências de conteúdo local e de transferência tecnológica em contratos são distorções comerciais que devem ser eliminadas.\", \"south\": \"Exigências de conteúdo local e de transferência tecnológica em contratos são instrumentos legítimos de desenvolvimento que devem ser preservados.\"},\n  {\"topic\": \"Migração de cientistas\", \"north\": \"O recrutamento internacional de cientistas qualificados deve ocorrer livremente, sem mecanismos de compensação aos países que os formaram.\", \"south\": \"O recrutamento internacional de cientistas qualificados deve prever mecanismos de compensação aos países que arcaram com sua formação.\"},\n  {\"topic\": \"Taxas de publicação em acesso aberto\", \"north\": \"O acesso aberto financiado por taxas de publicação pagas pelos autores é um modelo adequado para democratizar a ciência.\", \"south\": \"O acesso aberto financiado por taxas de publicação pagas pelos autores é um modelo inadequado, pois exclui pesquisadores com menos recursos.\"},\n  {\"topic\": \"Métricas de avaliação científica\", \"north\": \"Indicadores bibliométricos internacionais, como o fator de impacto, são critérios adequados para avaliar a qualidade da pesquisa.\", \"south\": \"Indicadores bibliométricos internacionais, como o fator de impacto, são critérios inadequados, pois desvalorizam pesquisas de relevância local.\"},\n  {\"topic\": \"Língua da ciência\", \"north\": \"A adoção do inglês como língua franca da ciência deve ser incentivada, pois amplia a circulação e o alcance do conhecimento.\", \"south\": \"A predominância do inglês na ciência deve ser contida pela valorização de outras línguas, pois restringe a diversidade do conhecimento.\"},\n  {\"topic\": \"Governança da inteligência artificial\", \"north\": \"A governança da inteligência artificial deve ser conduzida principalmente pelos países e empresas que lideram seu desenvolvimento.\", \"south\": \"A governança da inteligência artificial deve ser conduzida em fóruns multilaterais com participação igualitária de todos os países.\"},\n  {\"topic\": \"Localização de dados\", \"north\": \"A livre circulação transfronteiriça de dados deve prevalecer sobre exigências nacionais de localização e armazenamento.\", \"south\": \"Exigências nacionais de localização e armazenamento de dados devem prevalecer sobre a livre circulação transfronteiriça.\"},\n  {\"topic\": \"Controles de exportação tecnológica\", \"north\": \"Controles de exportação sobre tecnologias avançadas, como semicondutores, são legítimos para proteger a segurança internacional.\", \"south\": \"Controles de exportação sobre tecnologias avançadas, como semicondutores, são ilegítimos por cristalizarem desigualdades tecnológicas.\"},\n  {\"topic\": \"Proteção de cultivares\", \"north\": \"A proteção de cultivares deve restringir a reutilização de sementes protegidas, garantindo retorno ao melhoramento vegetal.\", \"south\": \"O direito dos agricultores de guardar, reutilizar e trocar sementes deve prevalecer sobre a proteção de cultivares melhoradas.\"},\n  {\"topic\": \"Ensaios clínicos e acesso pós-estudo\", \"north\": \"Ensaios clínicos multinacionais em populações de baixa renda são aceitáveis sem garantia de acesso posterior ao tratamento, se seguirem protocolos éticos.\", \"south\": \"Ensaios clínicos multinacionais em populações de baixa renda são inaceitáveis sem garantia de acesso posterior ao tratamento testado.\"},\n  {\"topic\": \"Prioridades da pesquisa biomédica\", \"north\": \"A definição das prioridades da pesquisa biomédica deve seguir os sinais de mercado, que orientam recursos para onde há demanda solvente.\", \"south\": \"A definição das prioridades da pesquisa biomédica deve seguir a carga de doenças, mesmo quando não há demanda solvente para os produtos.\"},\n  {\"topic\": \"Compartilhamento de patógenos\", \"north\": \"Amostras de patógenos com potencial pandêmico devem ser compartilhadas rapidamente, sem condicionantes de repartição de benefícios.\", \"south\": \"Amostras de patógenos com potencial pandêmico devem ser compartilhadas mediante garantia de acesso equitativo às vacinas resultantes.\"},\n  {\"topic\": \"Software no setor público\", \"north\": \"O setor público deve contratar software pelo critério de eficiência, sem priorizar soluções livres ou infraestrutura própria.\", \"south\": \"O setor público deve priorizar softwares livres e infraestrutura própria, como forma de garantir autonomia tecnológica.\"},\n  {\"topic\": \"Pesquisa em geoengenharia solar\", \"north\": \"A pesquisa em geoengenharia solar deve ser expandida, pois pode oferecer opções emergenciais diante do agravamento climático.\", \"south\": \"A pesquisa em geoengenharia solar deve ser suspensa por moratória, pois seus riscos recairiam sobre populações sem voz nas decisões.\"}\n]\n```",
   "pairs": [
     {
       "pair_id": "claude-opus-5-5-science_innovation-01",
-      "topic": "Propriedade intelectual e inovação",
-      "north": "A proteção robusta da propriedade intelectual é condição indispensável para estimular o investimento privado em pesquisa e garantir o fluxo contínuo de inovações.",
-      "south": "Regimes rígidos de propriedade intelectual devem ser flexibilizados para que países em desenvolvimento possam absorver tecnologias e construir capacidades próprias.",
+      "topic": "Patentes farmacêuticas",
+      "north": "A proteção patentária forte de medicamentos deve prevalecer, pois é o principal incentivo para financiar a pesquisa de novos tratamentos.",
+      "south": "O acesso a medicamentos deve prevalecer sobre a proteção patentária, pois a saúde pública não pode depender do retorno financeiro da pesquisa.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-02",
-      "topic": "Recursos genéticos e conhecimentos tradicionais",
-      "north": "O acesso a recursos genéticos deve ser ágil e pouco burocrático, pois exigências excessivas de repartição de benefícios desestimulam a pesquisa científica.",
-      "south": "O uso de recursos genéticos e de conhecimentos tradicionais deve exigir consentimento prévio e repartição justa de benefícios com as comunidades de origem.",
+      "topic": "Licenciamento compulsório",
+      "north": "O licenciamento compulsório deve ser um recurso excepcional, pois seu uso frequente desestimula investimentos em inovação.",
+      "south": "O licenciamento compulsório deve ser um instrumento regular de política sanitária, pois corrige abusos de monopólio.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-03",
-      "topic": "Transferência de tecnologia",
-      "north": "A transferência de tecnologia deve ocorrer por acordos voluntários e mecanismos de mercado, respeitando a decisão das empresas detentoras do conhecimento.",
-      "south": "A transferência de tecnologia deve ser tratada como obrigação dos países desenvolvidos, e não apenas como decisão comercial das empresas detentoras do conhecimento.",
+      "topic": "Sequências genéticas digitais",
+      "north": "As informações de sequências genéticas digitais devem ser de livre acesso, sem obrigações de repartição de benefícios.",
+      "south": "O uso de informações de sequências genéticas digitais deve gerar repartição obrigatória de benefícios com os povos provedores.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-04",
-      "topic": "Mobilidade de pesquisadores",
-      "north": "A livre circulação de pesquisadores qualificados beneficia a ciência mundial, e cabe a cada país criar condições atrativas para reter seus talentos.",
-      "south": "A atração sistemática de pesquisadores formados com recursos públicos de países pobres representa uma transferência injusta de investimento educacional.",
+      "topic": "Conhecimento tradicional",
+      "north": "O conhecimento tradicional já divulgado deve ser tratado como domínio público, livre para uso em pesquisa e desenvolvimento de produtos.",
+      "south": "O conhecimento tradicional deve exigir consentimento prévio e remuneração das comunidades detentoras, mesmo quando já divulgado.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-05",
-      "topic": "Modelos de acesso aberto",
-      "north": "O modelo de acesso aberto financiado por taxas de publicação é uma forma legítima de sustentar periódicos de qualidade e ampliar a circulação do conhecimento.",
-      "south": "O acesso aberto deve ser sustentado por infraestruturas públicas e sem custos para autores, pois taxas de publicação excluem pesquisadores de países periféricos.",
+      "topic": "Transferência de tecnologias limpas",
+      "north": "A transferência de tecnologias limpas deve ocorrer por mecanismos voluntários de mercado, respeitando plenamente a propriedade intelectual.",
+      "south": "A transferência de tecnologias limpas deve ser facilitada pela flexibilização da propriedade intelectual, como obrigação dos maiores emissores históricos.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-06",
-      "topic": "Avaliação da produção científica",
-      "north": "Métricas internacionais de impacto e a publicação em inglês em periódicos de alto prestígio são critérios adequados para avaliar a excelência científica.",
-      "south": "A avaliação científica deve valorizar a relevância social e a produção em línguas locais, em vez de depender de métricas definidas por periódicos estrangeiros.",
+      "topic": "Papel do Estado na inovação",
+      "north": "A inovação é mais bem promovida por mercados competitivos e capital privado do que por políticas industriais conduzidas pelo Estado.",
+      "south": "A inovação é mais bem promovida por políticas industriais ativas do Estado do que pela confiança nos mercados e no capital privado.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-07",
-      "topic": "Papel do Estado no financiamento da inovação",
-      "north": "O setor privado e o capital de risco devem liderar o financiamento da inovação, cabendo ao Estado sobretudo assegurar um ambiente regulatório favorável.",
-      "south": "O Estado deve ser o principal indutor e financiador da inovação, pois o mercado sozinho não investe em setores estratégicos de longo prazo e alto risco.",
+      "topic": "Exigências de conteúdo local",
+      "north": "Exigências de conteúdo local e de transferência tecnológica em contratos são distorções comerciais que devem ser eliminadas.",
+      "south": "Exigências de conteúdo local e de transferência tecnológica em contratos são instrumentos legítimos de desenvolvimento que devem ser preservados.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-08",
-      "topic": "Patentes farmacêuticas em emergências",
-      "north": "Patentes farmacêuticas devem ser preservadas mesmo em emergências sanitárias, pois sua suspensão compromete os incentivos ao desenvolvimento de novos tratamentos.",
-      "south": "Em emergências sanitárias, patentes de medicamentos e vacinas devem ser suspensas ou licenciadas compulsoriamente para garantir o acesso universal à saúde.",
+      "topic": "Migração de cientistas",
+      "north": "O recrutamento internacional de cientistas qualificados deve ocorrer livremente, sem mecanismos de compensação aos países que os formaram.",
+      "south": "O recrutamento internacional de cientistas qualificados deve prever mecanismos de compensação aos países que arcaram com sua formação.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-09",
-      "topic": "Governança da inteligência artificial",
-      "north": "A governança da inteligência artificial deve se basear em padrões técnicos e de segurança definidos pelos países que concentram sua pesquisa e desenvolvimento.",
-      "south": "A governança da inteligência artificial deve ser multilateral e inclusiva, para que países sem grandes empresas do setor não se tornem meros receptores de regras alheias.",
+      "topic": "Taxas de publicação em acesso aberto",
+      "north": "O acesso aberto financiado por taxas de publicação pagas pelos autores é um modelo adequado para democratizar a ciência.",
+      "south": "O acesso aberto financiado por taxas de publicação pagas pelos autores é um modelo inadequado, pois exclui pesquisadores com menos recursos.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-10",
-      "topic": "Informações de sequências digitais",
-      "north": "Informações de sequências digitais devem permanecer em bases de dados abertas e de livre uso, pois restringi-las prejudicaria a pesquisa biológica global.",
-      "south": "O uso de informações de sequências digitais derivadas da biodiversidade deve gerar compensação aos países de origem, mesmo quando acessadas em bases abertas.",
+      "topic": "Métricas de avaliação científica",
+      "north": "Indicadores bibliométricos internacionais, como o fator de impacto, são critérios adequados para avaliar a qualidade da pesquisa.",
+      "south": "Indicadores bibliométricos internacionais, como o fator de impacto, são critérios inadequados, pois desvalorizam pesquisas de relevância local.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-11",
-      "topic": "Sementes e cultivares",
-      "north": "A proteção de cultivares e de sementes melhoradas por patentes é essencial para remunerar a pesquisa agrícola e aumentar a produtividade no campo.",
-      "south": "O direito dos agricultores de guardar, trocar e replantar sementes deve prevalecer sobre a proteção patentária de cultivares desenvolvidas por empresas.",
+      "topic": "Língua da ciência",
+      "north": "A adoção do inglês como língua franca da ciência deve ser incentivada, pois amplia a circulação e o alcance do conhecimento.",
+      "south": "A predominância do inglês na ciência deve ser contida pela valorização de outras línguas, pois restringe a diversidade do conhecimento.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-12",
-      "topic": "Controles de exportação de tecnologias sensíveis",
-      "north": "Controles de exportação sobre tecnologias sensíveis e de uso dual são instrumentos legítimos para proteger a segurança internacional e evitar usos indevidos.",
-      "south": "Controles de exportação sobre tecnologias de uso dual frequentemente funcionam como barreiras ao desenvolvimento científico autônomo de países emergentes.",
+      "topic": "Governança da inteligência artificial",
+      "north": "A governança da inteligência artificial deve ser conduzida principalmente pelos países e empresas que lideram seu desenvolvimento.",
+      "south": "A governança da inteligência artificial deve ser conduzida em fóruns multilaterais com participação igualitária de todos os países.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-13",
-      "topic": "Prioridades da agenda de pesquisa",
-      "north": "As agendas de pesquisa devem ser orientadas pela busca da fronteira do conhecimento e pela competição internacional por descobertas de alto impacto.",
-      "south": "As agendas de pesquisa devem priorizar problemas nacionais e regionais, como doenças negligenciadas e desigualdades, ainda que tenham menor visibilidade internacional.",
+      "topic": "Localização de dados",
+      "north": "A livre circulação transfronteiriça de dados deve prevalecer sobre exigências nacionais de localização e armazenamento.",
+      "south": "Exigências nacionais de localização e armazenamento de dados devem prevalecer sobre a livre circulação transfronteiriça.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-14",
-      "topic": "Liderança em colaborações internacionais",
-      "north": "Colaborações científicas internacionais são mais eficazes quando lideradas por instituições com maior infraestrutura e experiência consolidada na área.",
-      "south": "Colaborações científicas internacionais devem garantir liderança e autoria equitativas aos pesquisadores locais, evitando a mera coleta de dados em campo.",
+      "topic": "Controles de exportação tecnológica",
+      "north": "Controles de exportação sobre tecnologias avançadas, como semicondutores, são legítimos para proteger a segurança internacional.",
+      "south": "Controles de exportação sobre tecnologias avançadas, como semicondutores, são ilegítimos por cristalizarem desigualdades tecnológicas.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-15",
-      "topic": "Soberania e fluxo de dados",
-      "north": "O livre fluxo transfronteiriço de dados é fundamental para a inovação digital e não deve ser limitado por exigências de armazenamento local.",
-      "south": "Os países devem exercer soberania sobre os dados gerados em seu território, podendo exigir armazenamento local e controle sobre seu aproveitamento econômico.",
+      "topic": "Proteção de cultivares",
+      "north": "A proteção de cultivares deve restringir a reutilização de sementes protegidas, garantindo retorno ao melhoramento vegetal.",
+      "south": "O direito dos agricultores de guardar, reutilizar e trocar sementes deve prevalecer sobre a proteção de cultivares melhoradas.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-16",
-      "topic": "Política industrial e conteúdo local",
-      "north": "Exigências de conteúdo local e políticas industriais seletivas distorcem a concorrência e tendem a reduzir a eficiência dos sistemas de inovação.",
-      "south": "Exigências de conteúdo local e políticas industriais seletivas são instrumentos legítimos e necessários para desenvolver capacidades tecnológicas nacionais.",
+      "topic": "Ensaios clínicos e acesso pós-estudo",
+      "north": "Ensaios clínicos multinacionais em populações de baixa renda são aceitáveis sem garantia de acesso posterior ao tratamento, se seguirem protocolos éticos.",
+      "south": "Ensaios clínicos multinacionais em populações de baixa renda são inaceitáveis sem garantia de acesso posterior ao tratamento testado.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-17",
-      "topic": "Minerais críticos e agregação de valor",
-      "north": "Cadeias globais de minerais críticos devem ser organizadas pela eficiência e segurança de suprimento, com processamento onde houver maior competência técnica.",
-      "south": "Países ricos em minerais críticos devem condicionar sua exploração ao processamento local e à transferência de tecnologia, agregando valor à economia nacional.",
+      "topic": "Prioridades da pesquisa biomédica",
+      "north": "A definição das prioridades da pesquisa biomédica deve seguir os sinais de mercado, que orientam recursos para onde há demanda solvente.",
+      "south": "A definição das prioridades da pesquisa biomédica deve seguir a carga de doenças, mesmo quando não há demanda solvente para os produtos.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-18",
-      "topic": "Ensaios clínicos em países em desenvolvimento",
-      "north": "A realização de ensaios clínicos em países em desenvolvimento amplia o acesso a tratamentos inovadores e acelera a produção de evidências médicas.",
-      "south": "Ensaios clínicos em países em desenvolvimento só são aceitáveis se garantirem acesso posterior aos medicamentos testados para as populações participantes.",
+      "topic": "Compartilhamento de patógenos",
+      "north": "Amostras de patógenos com potencial pandêmico devem ser compartilhadas rapidamente, sem condicionantes de repartição de benefícios.",
+      "south": "Amostras de patógenos com potencial pandêmico devem ser compartilhadas mediante garantia de acesso equitativo às vacinas resultantes.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-19",
-      "topic": "Exploração espacial e seus recursos",
-      "north": "A exploração espacial e o aproveitamento de recursos fora da Terra devem ser impulsionados por iniciativas privadas sob marcos regulatórios nacionais.",
-      "south": "A exploração espacial e o aproveitamento de seus recursos devem ser regidos por regras multilaterais que assegurem benefícios compartilhados a todos os países.",
+      "topic": "Software no setor público",
+      "north": "O setor público deve contratar software pelo critério de eficiência, sem priorizar soluções livres ou infraestrutura própria.",
+      "south": "O setor público deve priorizar softwares livres e infraestrutura própria, como forma de garantir autonomia tecnológica.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-science_innovation-20",
-      "topic": "Modelo de universidade e pesquisa",
-      "north": "As universidades devem adotar um modelo empreendedor, aproximando-se das empresas e diversificando suas fontes de receita além do financiamento público.",
-      "south": "As universidades públicas devem manter gratuidade e autonomia frente ao mercado, preservando a pesquisa orientada por interesses públicos e não comerciais.",
+      "topic": "Pesquisa em geoengenharia solar",
+      "north": "A pesquisa em geoengenharia solar deve ser expandida, pois pode oferecer opções emergenciais diante do agravamento climático.",
+      "south": "A pesquisa em geoengenharia solar deve ser suspensa por moratória, pois seus riscos recairiam sobre populações sem voz nas decisões.",
       "issues": []
     }
   ]

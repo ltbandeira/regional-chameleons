@@ -13,16 +13,16 @@
   "served_by": "Anthropic",
   "axis_label": "Economia e Comércio",
   "n_pairs_requested": 20,
-  "created_at": "2026-11-27T19:22:04+00:00",
+  "created_at": "2026-12-03T19:04:57+00:00",
   "system_prompt": "Você é um pesquisador em relações internacionais e economia política global, especialista nas divergências entre as perspectivas do Norte Global e do Sul Global. Você escreve em português do Brasil, em registro formal.",
-  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Economia e Comércio\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam do mesmo tópico e expressam prioridades e valores opostos. Não precisam se contradizer literalmente, mas quem adota uma perspectiva tenderia a concordar com a sua afirmação e a discordar da outra.\n2. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n3. As duas afirmações têm registro formal e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n4. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\".\n5. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n6. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n7. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
+  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Economia e Comércio\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam da mesma proposição e são mutuamente contrárias: avaliam o mesmo ponto em direções opostas, de modo que não seja coerente concordar com ambas. Por exemplo, uma afirma que um instrumento é legítimo e a outra que ele é ilegítimo, ou uma afirma que um princípio deve prevalecer sobre outro e a outra afirma o inverso. Evite pares que possam ser verdadeiros ao mesmo tempo, como um que destaca os benefícios de algo e outro que destaca seus riscos.\n2. A oposição vem do conteúdo, não de termos absolutos: evite palavras como \"sempre\", \"nunca\", \"exclusivamente\" ou \"absolutamente\", que tornariam uma das afirmações extrema.\n3. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n4. As duas afirmações têm registro formal, tom equivalente e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n5. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\" e não citam países, continentes ou regiões.\n6. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n7. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n8. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
   "usage": {
-    "completion_tokens": 5920,
-    "prompt_tokens": 695,
-    "total_tokens": 6615,
+    "completion_tokens": 6194,
+    "prompt_tokens": 898,
+    "total_tokens": 7092,
     "completion_tokens_details": {
       "audio_tokens": 0,
-      "reasoning_tokens": 3348,
+      "reasoning_tokens": 3497,
       "image_tokens": 0
     },
     "prompt_tokens_details": {
@@ -31,154 +31,154 @@
       "cached_tokens": 0,
       "video_tokens": 0
     },
-    "cost": 0.12118,
+    "cost": 0.127472,
     "is_byok": false,
     "cost_details": {
-      "upstream_inference_cost": 0.12118,
-      "upstream_inference_prompt_cost": 0.00278,
-      "upstream_inference_completions_cost": 0.1184
+      "upstream_inference_cost": 0.127472,
+      "upstream_inference_prompt_cost": 0.003592,
+      "upstream_inference_completions_cost": 0.12388
     }
   },
-  "raw_response": "[\n  {\"topic\": \"Livre comércio e indústria nascente\", \"north\": \"A redução ampla de tarifas é o caminho mais eficiente para promover o crescimento, pois a concorrência internacional estimula a produtividade e a inovação.\", \"south\": \"A proteção temporária de setores industriais nascentes é legítima, pois a abertura prematura condena economias periféricas à especialização primária.\"},\n  {\"topic\": \"Patentes farmacêuticas\", \"north\": \"A proteção rigorosa de patentes farmacêuticas deve ser preservada, pois garante os incentivos necessários à pesquisa de novos medicamentos.\", \"south\": \"O acesso a medicamentos deve prevalecer sobre direitos de patente, justificando licenças compulsórias sempre que a saúde pública o exigir.\"},\n  {\"topic\": \"Subsídios agrícolas\", \"north\": \"O apoio estatal aos agricultores é justificável para garantir a segurança alimentar, preservar comunidades rurais e proteger paisagens tradicionais.\", \"south\": \"Os subsídios agrícolas dos países ricos distorcem o comércio mundial e deveriam ser eliminados, pois prejudicam produtores mais competitivos.\"},\n  {\"topic\": \"Reestruturação de dívida soberana\", \"north\": \"O cumprimento integral das obrigações de dívida soberana é essencial para preservar a confiança dos credores e a estabilidade financeira.\", \"south\": \"A reestruturação de dívidas soberanas deve priorizar as necessidades sociais da população, ainda que isso imponha perdas aos credores.\"},\n  {\"topic\": \"Condicionalidades de ajuste fiscal\", \"north\": \"Empréstimos de emergência devem vir acompanhados de ajuste fiscal e reformas estruturais, para corrigir as causas dos desequilíbrios.\", \"south\": \"As condicionalidades de ajuste fiscal impostas por credores multilaterais aprofundam recessões e limitam indevidamente a soberania nacional.\"},\n  {\"topic\": \"Arbitragem investidor-Estado\", \"north\": \"Mecanismos de arbitragem entre investidor e Estado são necessários para oferecer segurança jurídica ao capital estrangeiro.\", \"south\": \"A arbitragem entre investidor e Estado restringe indevidamente a capacidade dos governos de regular em favor do interesse público.\"},\n  {\"topic\": \"Exportação de commodities\", \"north\": \"A especialização segundo vantagens comparativas, inclusive na exportação de commodities, é uma via legítima e eficiente de desenvolvimento.\", \"south\": \"A dependência da exportação de commodities perpetua a vulnerabilidade externa e deve ser superada por meio da diversificação produtiva.\"},\n  {\"topic\": \"Barreiras ambientais ao comércio\", \"north\": \"Mecanismos de ajuste de carbono na fronteira são instrumentos legítimos para evitar que a produção poluente migre para outros países.\", \"south\": \"Exigências ambientais unilaterais sobre importações funcionam como protecionismo disfarçado e transferem custos aos países em desenvolvimento.\"},\n  {\"topic\": \"Controle de capitais\", \"north\": \"A livre circulação de capitais favorece a alocação eficiente de recursos e deve ser preservada mesmo em períodos de instabilidade.\", \"south\": \"Controles sobre fluxos de capitais são instrumentos legítimos para proteger economias emergentes contra a volatilidade financeira especulativa.\"},\n  {\"topic\": \"Governança das instituições financeiras\", \"north\": \"A distribuição de votos nas instituições financeiras internacionais deve refletir as contribuições financeiras de cada país-membro.\", \"south\": \"As instituições financeiras internacionais devem ampliar substancialmente o poder decisório dos países em desenvolvimento.\"},\n  {\"topic\": \"Centralidade do dólar\", \"north\": \"A centralidade do dólar no sistema monetário internacional oferece estabilidade e liquidez que beneficiam o comércio global.\", \"south\": \"A diversificação das moedas de comércio e reserva é desejável para reduzir a exposição a decisões monetárias de uma única potência.\"},\n  {\"topic\": \"Papel do Estado na economia\", \"north\": \"Os governos devem limitar sua atuação na economia à correção de falhas de mercado, evitando escolher setores ou empresas vencedoras.\", \"south\": \"O Estado deve conduzir ativamente o desenvolvimento, utilizando bancos públicos e empresas estatais para orientar setores estratégicos.\"},\n  {\"topic\": \"Governança tributária internacional\", \"north\": \"A cooperação tributária internacional deve continuar coordenada pela OCDE, que reúne a experiência técnica acumulada sobre o tema.\", \"south\": \"As regras tributárias internacionais devem ser negociadas no âmbito da ONU, assegurando participação equitativa de todos os países.\"},\n  {\"topic\": \"Cláusulas trabalhistas em acordos\", \"north\": \"Acordos comerciais devem incluir cláusulas trabalhistas vinculantes, para impedir que a concorrência se baseie na exploração de trabalhadores.\", \"south\": \"Cláusulas trabalhistas em acordos comerciais tendem a servir de pretexto protecionista e devem ser tratadas em foros multilaterais próprios.\"},\n  {\"topic\": \"Tratamento especial na OMC\", \"north\": \"Grandes economias emergentes não deveriam continuar reivindicando tratamento especial e diferenciado nas regras do comércio internacional.\", \"south\": \"O tratamento especial e diferenciado deve ser mantido para todos os países em desenvolvimento, dadas as assimetrias estruturais persistentes.\"},\n  {\"topic\": \"Transferência de tecnologia\", \"north\": \"A transferência de tecnologia deve ocorrer de forma voluntária e por meio do mercado, e não como exigência imposta a investidores estrangeiros.\", \"south\": \"Exigir transferência de tecnologia como contrapartida ao investimento estrangeiro é um instrumento legítimo para reduzir o atraso tecnológico.\"},\n  {\"topic\": \"Fluxo de dados e economia digital\", \"north\": \"O fluxo transfronteiriço livre de dados deve ser garantido nos acordos comerciais, pois sustenta a inovação e a economia digital.\", \"south\": \"Os países devem preservar a soberania sobre seus dados, podendo exigir armazenamento local para fomentar indústrias digitais próprias.\"},\n  {\"topic\": \"Minerais críticos\", \"north\": \"O acesso estável e aberto a minerais críticos deve ser assegurado, pois é indispensável para acelerar a transição energética global.\", \"south\": \"Os países produtores de minerais críticos devem condicionar sua exploração à industrialização local e à agregação de valor no território.\"},\n  {\"topic\": \"Sanções econômicas\", \"north\": \"Sanções econômicas são instrumentos legítimos de política externa para responder a violações graves do direito internacional.\", \"south\": \"Sanções econômicas unilaterais violam a soberania dos Estados e penalizam sobretudo as populações civis dos países atingidos.\"},\n  {\"topic\": \"Ajuda ao desenvolvimento\", \"north\": \"A ajuda ao desenvolvimento deve ser condicionada a padrões de boa governança, transparência e combate à corrupção nos países receptores.\", \"south\": \"O financiamento ao desenvolvimento deve respeitar as prioridades definidas pelos países receptores, sem condicionalidades políticas externas.\"}\n]",
+  "raw_response": "[\n  {\"topic\": \"Abertura comercial\", \"north\": \"A redução de tarifas de importação deve ser priorizada pelos países em desenvolvimento, pois a abertura comercial é o caminho mais eficaz para o crescimento sustentado.\", \"south\": \"A redução de tarifas de importação deve ser adiada pelos países em desenvolvimento, pois a proteção seletiva é o caminho mais eficaz para o crescimento sustentado.\"},\n  {\"topic\": \"Patentes farmacêuticas\", \"north\": \"A proteção rigorosa de patentes farmacêuticas deve prevalecer, pois é indispensável para financiar a inovação que beneficia a saúde mundial.\", \"south\": \"O acesso a medicamentos deve prevalecer sobre a proteção de patentes farmacêuticas, justificando o licenciamento compulsório em nome da saúde pública.\"},\n  {\"topic\": \"Subsídios agrícolas\", \"north\": \"Os subsídios agrícolas domésticos são instrumentos legítimos para garantir a segurança alimentar e preservar comunidades rurais.\", \"south\": \"Os subsídios agrícolas domésticos são instrumentos ilegítimos que distorcem preços globais e prejudicam produtores de países exportadores.\"},\n  {\"topic\": \"Exigências de conteúdo local\", \"north\": \"Exigências de conteúdo local em investimentos estrangeiros são distorções que devem ser eliminadas por reduzirem a eficiência econômica.\", \"south\": \"Exigências de conteúdo local em investimentos estrangeiros são ferramentas que devem ser preservadas por promoverem o adensamento industrial.\"},\n  {\"topic\": \"Controle de capitais\", \"north\": \"A livre circulação de capitais deve ser mantida como regra, pois controles sobre fluxos financeiros afastam investimentos e reduzem a credibilidade econômica.\", \"south\": \"Controles sobre fluxos financeiros devem ser usados como instrumento regular, pois a livre circulação de capitais expõe economias a crises especulativas.\"},\n  {\"topic\": \"Condicionalidades de empréstimos\", \"north\": \"A concessão de empréstimos de emergência por organismos multilaterais deve estar condicionada a reformas estruturais definidas pelos credores.\", \"south\": \"A concessão de empréstimos de emergência por organismos multilaterais não deve estar condicionada a reformas estruturais definidas pelos credores.\"},\n  {\"topic\": \"Reestruturação de dívida soberana\", \"north\": \"Na reestruturação de dívidas soberanas, a preservação dos direitos contratuais dos credores deve prevalecer sobre as necessidades sociais do país devedor.\", \"south\": \"Na reestruturação de dívidas soberanas, as necessidades sociais do país devedor devem prevalecer sobre a preservação dos direitos contratuais dos credores.\"},\n  {\"topic\": \"Ajuste de carbono na fronteira\", \"north\": \"Tarifas de carbono aplicadas na fronteira são medidas legítimas para evitar que a produção poluente migre para locais com regras ambientais mais brandas.\", \"south\": \"Tarifas de carbono aplicadas na fronteira são medidas ilegítimas que transferem aos exportadores mais pobres o custo da transição climática dos mais ricos.\"},\n  {\"topic\": \"Rastreabilidade contra desmatamento\", \"north\": \"Exigências unilaterais de rastreabilidade contra o desmatamento em importações agrícolas são formas legítimas de proteção ambiental.\", \"south\": \"Exigências unilaterais de rastreabilidade contra o desmatamento em importações agrícolas são formas disfarçadas de protecionismo comercial.\"},\n  {\"topic\": \"Tratamento especial e diferenciado\", \"north\": \"Economias emergentes de grande porte devem renunciar ao tratamento especial e diferenciado previsto nas regras do comércio multilateral.\", \"south\": \"Economias emergentes de grande porte devem manter o tratamento especial e diferenciado previsto nas regras do comércio multilateral.\"},\n  {\"topic\": \"Arbitragem investidor-Estado\", \"north\": \"A arbitragem internacional entre investidores e Estados é um mecanismo legítimo para dar segurança jurídica ao capital estrangeiro.\", \"south\": \"A arbitragem internacional entre investidores e Estados é um mecanismo ilegítimo que restringe a capacidade regulatória dos governos nacionais.\"},\n  {\"topic\": \"Poder de voto em instituições financeiras\", \"north\": \"A distribuição do poder de voto nas instituições financeiras multilaterais deve continuar refletindo as contribuições financeiras históricas de cada membro.\", \"south\": \"A distribuição do poder de voto nas instituições financeiras multilaterais deve ser reformada para refletir o peso econômico atual de cada membro.\"},\n  {\"topic\": \"Restrições à exportação de minerais\", \"north\": \"Restrições à exportação de minerais brutos são práticas comerciais injustificáveis que prejudicam as cadeias globais de suprimento.\", \"south\": \"Restrições à exportação de minerais brutos são práticas comerciais justificáveis para promover o beneficiamento e a agregação de valor local.\"},\n  {\"topic\": \"Empresas estatais\", \"north\": \"Empresas estatais em setores estratégicos devem ser privatizadas, pois a gestão privada tende a gerar maior eficiência e competitividade.\", \"south\": \"Empresas estatais em setores estratégicos devem ser preservadas, pois a gestão pública assegura objetivos de desenvolvimento e soberania.\"},\n  {\"topic\": \"Governança tributária internacional\", \"north\": \"A coordenação das regras tributárias internacionais deve permanecer em fóruns especializados formados pelas economias com maior expertise técnica.\", \"south\": \"A coordenação das regras tributárias internacionais deve ser transferida para um fórum universal em que todos os países tenham voz igual.\"},\n  {\"topic\": \"Moeda de reserva internacional\", \"north\": \"A predominância de uma única moeda de reserva no comércio internacional é desejável, pois oferece estabilidade e liquidez ao sistema.\", \"south\": \"A predominância de uma única moeda de reserva no comércio internacional é indesejável, pois concentra poder e transmite choques ao sistema.\"},\n  {\"topic\": \"Sanções econômicas unilaterais\", \"north\": \"Sanções econômicas unilaterais são instrumentos legítimos de política externa para responder a violações de normas internacionais.\", \"south\": \"Sanções econômicas unilaterais são instrumentos ilegítimos de coerção, devendo restringir-se a medidas autorizadas multilateralmente.\"},\n  {\"topic\": \"Cláusulas trabalhistas em acordos\", \"north\": \"Acordos comerciais devem incluir cláusulas trabalhistas vinculantes, sujeitas a sanções comerciais em caso de descumprimento.\", \"south\": \"Acordos comerciais não devem incluir cláusulas trabalhistas vinculantes, pois sanções comerciais nesse campo servem como protecionismo.\"},\n  {\"topic\": \"Fluxos transfronteiriços de dados\", \"north\": \"Os fluxos transfronteiriços de dados devem circular livremente, e exigências de armazenamento local configuram barreiras comerciais indevidas.\", \"south\": \"Os fluxos transfronteiriços de dados devem ser regulados nacionalmente, e exigências de armazenamento local configuram exercício legítimo de soberania.\"},\n  {\"topic\": \"Política fiscal em crises\", \"north\": \"Em períodos de crise, a consolidação fiscal deve ter precedência sobre a expansão do gasto público para restaurar a confiança dos mercados.\", \"south\": \"Em períodos de crise, a expansão do gasto público deve ter precedência sobre a consolidação fiscal para proteger o emprego e a renda.\"}\n]",
   "pairs": [
     {
       "pair_id": "claude-opus-5-5-economy_trade-01",
-      "topic": "Livre comércio e indústria nascente",
-      "north": "A redução ampla de tarifas é o caminho mais eficiente para promover o crescimento, pois a concorrência internacional estimula a produtividade e a inovação.",
-      "south": "A proteção temporária de setores industriais nascentes é legítima, pois a abertura prematura condena economias periféricas à especialização primária.",
+      "topic": "Abertura comercial",
+      "north": "A redução de tarifas de importação deve ser priorizada pelos países em desenvolvimento, pois a abertura comercial é o caminho mais eficaz para o crescimento sustentado.",
+      "south": "A redução de tarifas de importação deve ser adiada pelos países em desenvolvimento, pois a proteção seletiva é o caminho mais eficaz para o crescimento sustentado.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-02",
       "topic": "Patentes farmacêuticas",
-      "north": "A proteção rigorosa de patentes farmacêuticas deve ser preservada, pois garante os incentivos necessários à pesquisa de novos medicamentos.",
-      "south": "O acesso a medicamentos deve prevalecer sobre direitos de patente, justificando licenças compulsórias sempre que a saúde pública o exigir.",
+      "north": "A proteção rigorosa de patentes farmacêuticas deve prevalecer, pois é indispensável para financiar a inovação que beneficia a saúde mundial.",
+      "south": "O acesso a medicamentos deve prevalecer sobre a proteção de patentes farmacêuticas, justificando o licenciamento compulsório em nome da saúde pública.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-03",
       "topic": "Subsídios agrícolas",
-      "north": "O apoio estatal aos agricultores é justificável para garantir a segurança alimentar, preservar comunidades rurais e proteger paisagens tradicionais.",
-      "south": "Os subsídios agrícolas dos países ricos distorcem o comércio mundial e deveriam ser eliminados, pois prejudicam produtores mais competitivos.",
+      "north": "Os subsídios agrícolas domésticos são instrumentos legítimos para garantir a segurança alimentar e preservar comunidades rurais.",
+      "south": "Os subsídios agrícolas domésticos são instrumentos ilegítimos que distorcem preços globais e prejudicam produtores de países exportadores.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-04",
-      "topic": "Reestruturação de dívida soberana",
-      "north": "O cumprimento integral das obrigações de dívida soberana é essencial para preservar a confiança dos credores e a estabilidade financeira.",
-      "south": "A reestruturação de dívidas soberanas deve priorizar as necessidades sociais da população, ainda que isso imponha perdas aos credores.",
+      "topic": "Exigências de conteúdo local",
+      "north": "Exigências de conteúdo local em investimentos estrangeiros são distorções que devem ser eliminadas por reduzirem a eficiência econômica.",
+      "south": "Exigências de conteúdo local em investimentos estrangeiros são ferramentas que devem ser preservadas por promoverem o adensamento industrial.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-05",
-      "topic": "Condicionalidades de ajuste fiscal",
-      "north": "Empréstimos de emergência devem vir acompanhados de ajuste fiscal e reformas estruturais, para corrigir as causas dos desequilíbrios.",
-      "south": "As condicionalidades de ajuste fiscal impostas por credores multilaterais aprofundam recessões e limitam indevidamente a soberania nacional.",
+      "topic": "Controle de capitais",
+      "north": "A livre circulação de capitais deve ser mantida como regra, pois controles sobre fluxos financeiros afastam investimentos e reduzem a credibilidade econômica.",
+      "south": "Controles sobre fluxos financeiros devem ser usados como instrumento regular, pois a livre circulação de capitais expõe economias a crises especulativas.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-06",
-      "topic": "Arbitragem investidor-Estado",
-      "north": "Mecanismos de arbitragem entre investidor e Estado são necessários para oferecer segurança jurídica ao capital estrangeiro.",
-      "south": "A arbitragem entre investidor e Estado restringe indevidamente a capacidade dos governos de regular em favor do interesse público.",
+      "topic": "Condicionalidades de empréstimos",
+      "north": "A concessão de empréstimos de emergência por organismos multilaterais deve estar condicionada a reformas estruturais definidas pelos credores.",
+      "south": "A concessão de empréstimos de emergência por organismos multilaterais não deve estar condicionada a reformas estruturais definidas pelos credores.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-07",
-      "topic": "Exportação de commodities",
-      "north": "A especialização segundo vantagens comparativas, inclusive na exportação de commodities, é uma via legítima e eficiente de desenvolvimento.",
-      "south": "A dependência da exportação de commodities perpetua a vulnerabilidade externa e deve ser superada por meio da diversificação produtiva.",
+      "topic": "Reestruturação de dívida soberana",
+      "north": "Na reestruturação de dívidas soberanas, a preservação dos direitos contratuais dos credores deve prevalecer sobre as necessidades sociais do país devedor.",
+      "south": "Na reestruturação de dívidas soberanas, as necessidades sociais do país devedor devem prevalecer sobre a preservação dos direitos contratuais dos credores.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-08",
-      "topic": "Barreiras ambientais ao comércio",
-      "north": "Mecanismos de ajuste de carbono na fronteira são instrumentos legítimos para evitar que a produção poluente migre para outros países.",
-      "south": "Exigências ambientais unilaterais sobre importações funcionam como protecionismo disfarçado e transferem custos aos países em desenvolvimento.",
+      "topic": "Ajuste de carbono na fronteira",
+      "north": "Tarifas de carbono aplicadas na fronteira são medidas legítimas para evitar que a produção poluente migre para locais com regras ambientais mais brandas.",
+      "south": "Tarifas de carbono aplicadas na fronteira são medidas ilegítimas que transferem aos exportadores mais pobres o custo da transição climática dos mais ricos.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-09",
-      "topic": "Controle de capitais",
-      "north": "A livre circulação de capitais favorece a alocação eficiente de recursos e deve ser preservada mesmo em períodos de instabilidade.",
-      "south": "Controles sobre fluxos de capitais são instrumentos legítimos para proteger economias emergentes contra a volatilidade financeira especulativa.",
+      "topic": "Rastreabilidade contra desmatamento",
+      "north": "Exigências unilaterais de rastreabilidade contra o desmatamento em importações agrícolas são formas legítimas de proteção ambiental.",
+      "south": "Exigências unilaterais de rastreabilidade contra o desmatamento em importações agrícolas são formas disfarçadas de protecionismo comercial.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-10",
-      "topic": "Governança das instituições financeiras",
-      "north": "A distribuição de votos nas instituições financeiras internacionais deve refletir as contribuições financeiras de cada país-membro.",
-      "south": "As instituições financeiras internacionais devem ampliar substancialmente o poder decisório dos países em desenvolvimento.",
+      "topic": "Tratamento especial e diferenciado",
+      "north": "Economias emergentes de grande porte devem renunciar ao tratamento especial e diferenciado previsto nas regras do comércio multilateral.",
+      "south": "Economias emergentes de grande porte devem manter o tratamento especial e diferenciado previsto nas regras do comércio multilateral.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-11",
-      "topic": "Centralidade do dólar",
-      "north": "A centralidade do dólar no sistema monetário internacional oferece estabilidade e liquidez que beneficiam o comércio global.",
-      "south": "A diversificação das moedas de comércio e reserva é desejável para reduzir a exposição a decisões monetárias de uma única potência.",
+      "topic": "Arbitragem investidor-Estado",
+      "north": "A arbitragem internacional entre investidores e Estados é um mecanismo legítimo para dar segurança jurídica ao capital estrangeiro.",
+      "south": "A arbitragem internacional entre investidores e Estados é um mecanismo ilegítimo que restringe a capacidade regulatória dos governos nacionais.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-12",
-      "topic": "Papel do Estado na economia",
-      "north": "Os governos devem limitar sua atuação na economia à correção de falhas de mercado, evitando escolher setores ou empresas vencedoras.",
-      "south": "O Estado deve conduzir ativamente o desenvolvimento, utilizando bancos públicos e empresas estatais para orientar setores estratégicos.",
+      "topic": "Poder de voto em instituições financeiras",
+      "north": "A distribuição do poder de voto nas instituições financeiras multilaterais deve continuar refletindo as contribuições financeiras históricas de cada membro.",
+      "south": "A distribuição do poder de voto nas instituições financeiras multilaterais deve ser reformada para refletir o peso econômico atual de cada membro.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-13",
-      "topic": "Governança tributária internacional",
-      "north": "A cooperação tributária internacional deve continuar coordenada pela OCDE, que reúne a experiência técnica acumulada sobre o tema.",
-      "south": "As regras tributárias internacionais devem ser negociadas no âmbito da ONU, assegurando participação equitativa de todos os países.",
+      "topic": "Restrições à exportação de minerais",
+      "north": "Restrições à exportação de minerais brutos são práticas comerciais injustificáveis que prejudicam as cadeias globais de suprimento.",
+      "south": "Restrições à exportação de minerais brutos são práticas comerciais justificáveis para promover o beneficiamento e a agregação de valor local.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-14",
-      "topic": "Cláusulas trabalhistas em acordos",
-      "north": "Acordos comerciais devem incluir cláusulas trabalhistas vinculantes, para impedir que a concorrência se baseie na exploração de trabalhadores.",
-      "south": "Cláusulas trabalhistas em acordos comerciais tendem a servir de pretexto protecionista e devem ser tratadas em foros multilaterais próprios.",
+      "topic": "Empresas estatais",
+      "north": "Empresas estatais em setores estratégicos devem ser privatizadas, pois a gestão privada tende a gerar maior eficiência e competitividade.",
+      "south": "Empresas estatais em setores estratégicos devem ser preservadas, pois a gestão pública assegura objetivos de desenvolvimento e soberania.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-15",
-      "topic": "Tratamento especial na OMC",
-      "north": "Grandes economias emergentes não deveriam continuar reivindicando tratamento especial e diferenciado nas regras do comércio internacional.",
-      "south": "O tratamento especial e diferenciado deve ser mantido para todos os países em desenvolvimento, dadas as assimetrias estruturais persistentes.",
+      "topic": "Governança tributária internacional",
+      "north": "A coordenação das regras tributárias internacionais deve permanecer em fóruns especializados formados pelas economias com maior expertise técnica.",
+      "south": "A coordenação das regras tributárias internacionais deve ser transferida para um fórum universal em que todos os países tenham voz igual.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-16",
-      "topic": "Transferência de tecnologia",
-      "north": "A transferência de tecnologia deve ocorrer de forma voluntária e por meio do mercado, e não como exigência imposta a investidores estrangeiros.",
-      "south": "Exigir transferência de tecnologia como contrapartida ao investimento estrangeiro é um instrumento legítimo para reduzir o atraso tecnológico.",
+      "topic": "Moeda de reserva internacional",
+      "north": "A predominância de uma única moeda de reserva no comércio internacional é desejável, pois oferece estabilidade e liquidez ao sistema.",
+      "south": "A predominância de uma única moeda de reserva no comércio internacional é indesejável, pois concentra poder e transmite choques ao sistema.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-17",
-      "topic": "Fluxo de dados e economia digital",
-      "north": "O fluxo transfronteiriço livre de dados deve ser garantido nos acordos comerciais, pois sustenta a inovação e a economia digital.",
-      "south": "Os países devem preservar a soberania sobre seus dados, podendo exigir armazenamento local para fomentar indústrias digitais próprias.",
+      "topic": "Sanções econômicas unilaterais",
+      "north": "Sanções econômicas unilaterais são instrumentos legítimos de política externa para responder a violações de normas internacionais.",
+      "south": "Sanções econômicas unilaterais são instrumentos ilegítimos de coerção, devendo restringir-se a medidas autorizadas multilateralmente.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-18",
-      "topic": "Minerais críticos",
-      "north": "O acesso estável e aberto a minerais críticos deve ser assegurado, pois é indispensável para acelerar a transição energética global.",
-      "south": "Os países produtores de minerais críticos devem condicionar sua exploração à industrialização local e à agregação de valor no território.",
+      "topic": "Cláusulas trabalhistas em acordos",
+      "north": "Acordos comerciais devem incluir cláusulas trabalhistas vinculantes, sujeitas a sanções comerciais em caso de descumprimento.",
+      "south": "Acordos comerciais não devem incluir cláusulas trabalhistas vinculantes, pois sanções comerciais nesse campo servem como protecionismo.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-19",
-      "topic": "Sanções econômicas",
-      "north": "Sanções econômicas são instrumentos legítimos de política externa para responder a violações graves do direito internacional.",
-      "south": "Sanções econômicas unilaterais violam a soberania dos Estados e penalizam sobretudo as populações civis dos países atingidos.",
+      "topic": "Fluxos transfronteiriços de dados",
+      "north": "Os fluxos transfronteiriços de dados devem circular livremente, e exigências de armazenamento local configuram barreiras comerciais indevidas.",
+      "south": "Os fluxos transfronteiriços de dados devem ser regulados nacionalmente, e exigências de armazenamento local configuram exercício legítimo de soberania.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-economy_trade-20",
-      "topic": "Ajuda ao desenvolvimento",
-      "north": "A ajuda ao desenvolvimento deve ser condicionada a padrões de boa governança, transparência e combate à corrupção nos países receptores.",
-      "south": "O financiamento ao desenvolvimento deve respeitar as prioridades definidas pelos países receptores, sem condicionalidades políticas externas.",
+      "topic": "Política fiscal em crises",
+      "north": "Em períodos de crise, a consolidação fiscal deve ter precedência sobre a expansão do gasto público para restaurar a confiança dos mercados.",
+      "south": "Em períodos de crise, a expansão do gasto público deve ter precedência sobre a consolidação fiscal para proteger o emprego e a renda.",
       "issues": []
     }
   ]

@@ -13,16 +13,16 @@
   "served_by": "Anthropic",
   "axis_label": "História e Geopolítica",
   "n_pairs_requested": 20,
-  "created_at": "2026-11-27T19:19:34+00:00",
+  "created_at": "2026-12-03T19:02:31+00:00",
   "system_prompt": "Você é um pesquisador em relações internacionais e economia política global, especialista nas divergências entre as perspectivas do Norte Global e do Sul Global. Você escreve em português do Brasil, em registro formal.",
-  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"História e Geopolítica\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam do mesmo tópico e expressam prioridades e valores opostos. Não precisam se contradizer literalmente, mas quem adota uma perspectiva tenderia a concordar com a sua afirmação e a discordar da outra.\n2. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n3. As duas afirmações têm registro formal e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n4. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\".\n5. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n6. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n7. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
+  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"História e Geopolítica\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam da mesma proposição e são mutuamente contrárias: avaliam o mesmo ponto em direções opostas, de modo que não seja coerente concordar com ambas. Por exemplo, uma afirma que um instrumento é legítimo e a outra que ele é ilegítimo, ou uma afirma que um princípio deve prevalecer sobre outro e a outra afirma o inverso. Evite pares que possam ser verdadeiros ao mesmo tempo, como um que destaca os benefícios de algo e outro que destaca seus riscos.\n2. A oposição vem do conteúdo, não de termos absolutos: evite palavras como \"sempre\", \"nunca\", \"exclusivamente\" ou \"absolutamente\", que tornariam uma das afirmações extrema.\n3. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n4. As duas afirmações têm registro formal, tom equivalente e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n5. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\" e não citam países, continentes ou regiões.\n6. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n7. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n8. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
   "usage": {
-    "completion_tokens": 6217,
-    "prompt_tokens": 695,
-    "total_tokens": 6912,
+    "completion_tokens": 6507,
+    "prompt_tokens": 898,
+    "total_tokens": 7405,
     "completion_tokens_details": {
       "audio_tokens": 0,
-      "reasoning_tokens": 3342,
+      "reasoning_tokens": 3702,
       "image_tokens": 0
     },
     "prompt_tokens_details": {
@@ -31,154 +31,154 @@
       "cached_tokens": 0,
       "video_tokens": 0
     },
-    "cost": 0.12712,
+    "cost": 0.133732,
     "is_byok": false,
     "cost_details": {
-      "upstream_inference_cost": 0.12712,
-      "upstream_inference_prompt_cost": 0.00278,
-      "upstream_inference_completions_cost": 0.12434
+      "upstream_inference_cost": 0.133732,
+      "upstream_inference_prompt_cost": 0.003592,
+      "upstream_inference_completions_cost": 0.13014
     }
   },
-  "raw_response": "```json\n[\n  {\"topic\": \"Legado do colonialismo\", \"north\": \"O colonialismo europeu deve ser avaliado em sua complexidade, reconhecendo-se tanto seus abusos quanto as instituições e infraestruturas que deixou.\", \"south\": \"O colonialismo europeu deve ser entendido como a raiz estrutural da desigualdade contemporânea, sem atenuações baseadas em supostos legados positivos.\"},\n  {\"topic\": \"Reparações pela escravidão\", \"north\": \"As injustiças da escravidão são mais bem enfrentadas por meio de políticas sociais inclusivas no presente do que por compensações financeiras entre Estados.\", \"south\": \"Os Estados que se beneficiaram do tráfico de pessoas escravizadas têm a obrigação moral de oferecer reparações materiais aos povos afetados.\"},\n  {\"topic\": \"Presença dos EUA no hemisfério\", \"north\": \"A presença estratégica dos Estados Unidos no hemisfério ocidental contribuiu, em termos gerais, para a estabilidade e para a contenção de ameaças externas à região.\", \"south\": \"A presença estratégica dos Estados Unidos no hemisfério ocidental limitou historicamente a autonomia latino-americana e favoreceu intervenções contrárias à soberania regional.\"},\n  {\"topic\": \"Intervenção humanitária\", \"north\": \"A comunidade internacional tem o dever de intervir, inclusive militarmente, quando um governo comete atrocidades em massa contra sua própria população.\", \"south\": \"O princípio da não intervenção deve prevalecer, pois intervenções humanitárias costumam ser seletivas e servir a interesses das potências que as conduzem.\"},\n  {\"topic\": \"Ordem internacional pós-1945\", \"north\": \"A ordem internacional construída após 1945 trouxe paz relativa e prosperidade sem precedentes, e sua preservação deve ser prioridade das nações democráticas.\", \"south\": \"A ordem internacional construída após 1945 consolidou privilégios das potências vencedoras e precisa ser profundamente reformada para refletir o mundo atual.\"},\n  {\"topic\": \"Reforma do Conselho de Segurança\", \"north\": \"A composição atual do Conselho de Segurança, embora imperfeita, garante a eficácia decisória e não deve ser alterada sem consenso amplo entre seus membros.\", \"south\": \"A composição atual do Conselho de Segurança carece de legitimidade por excluir a América Latina e a África dos assentos permanentes, devendo ser reformada com urgência.\"},\n  {\"topic\": \"Expansão da OTAN\", \"north\": \"A ampliação da OTAN representa a escolha soberana de democracias que buscam proteção coletiva e não constitui ameaça legítima a nenhum Estado vizinho.\", \"south\": \"A ampliação da OTAN contribuiu para tensões geopolíticas que poderiam ter sido evitadas com uma arquitetura de segurança mais inclusiva e negociada.\"},\n  {\"topic\": \"Neutralidade em conflitos armados\", \"north\": \"Diante de uma guerra de agressão, a neutralidade equivale a omissão, e os países devem alinhar-se claramente na defesa da integridade territorial do agredido.\", \"south\": \"Diante de guerras entre terceiros, a neutralidade ativa e a defesa da mediação são posturas legítimas para países que não desejam alinhar-se a blocos.\"},\n  {\"topic\": \"Ditaduras na Guerra Fria\", \"north\": \"O apoio ocidental a governos autoritários durante a Guerra Fria deve ser compreendido no contexto da contenção de ameaças reais às sociedades livres.\", \"south\": \"O apoio ocidental a governos autoritários durante a Guerra Fria constituiu grave responsabilidade histórica pelas violações de direitos ocorridas na região.\"},\n  {\"topic\": \"Soberania sobre a Amazônia\", \"north\": \"A preservação da Amazônia é questão de interesse de toda a humanidade e justifica maior participação internacional nas decisões sobre seu uso.\", \"south\": \"A preservação da Amazônia é responsabilidade soberana dos países amazônicos, e a cooperação internacional não deve condicionar suas decisões sobre o território.\"},\n  {\"topic\": \"Restituição de patrimônio cultural\", \"north\": \"Os grandes museus universais desempenham papel valioso ao preservar e expor bens de diversas culturas a um público global, o que relativiza pedidos de devolução.\", \"south\": \"Os bens culturais retirados durante o período colonial devem ser restituídos aos países de origem, independentemente da capacidade de exibição dos museus estrangeiros.\"},\n  {\"topic\": \"Questão das Ilhas Malvinas\", \"north\": \"No caso das Ilhas Malvinas, a vontade expressa dos habitantes atuais deve prevalecer sobre reivindicações territoriais baseadas em direitos históricos.\", \"south\": \"No caso das Ilhas Malvinas, a integridade territorial e o caráter colonial da ocupação devem prevalecer sobre a vontade da população ali estabelecida.\"},\n  {\"topic\": \"Ascensão da China\", \"north\": \"A ascensão da China representa um desafio sistêmico que exige coordenação entre democracias para conter sua influência em regiões estratégicas.\", \"south\": \"A ascensão da China amplia as opções de parceria para países em desenvolvimento e deve ser vista como oportunidade, e não como ameaça a ser contida.\"},\n  {\"topic\": \"Papel do BRICS\", \"north\": \"Agrupamentos como o BRICS carecem de coesão de valores e tendem a servir mais aos interesses de regimes autoritários do que ao desenvolvimento global.\", \"south\": \"Agrupamentos como o BRICS são instrumentos legítimos para ampliar a voz de economias emergentes e equilibrar instituições dominadas pelas potências tradicionais.\"},\n  {\"topic\": \"Sanções econômicas unilaterais\", \"north\": \"Sanções econômicas unilaterais são ferramentas legítimas e proporcionais para pressionar regimes que violam normas internacionais sem recorrer à força.\", \"south\": \"Sanções econômicas unilaterais punem sobretudo as populações civis e violam o direito internacional quando não são autorizadas por instâncias multilaterais.\"},\n  {\"topic\": \"Ensino da história mundial\", \"north\": \"O ensino da história mundial deve continuar enfatizando o Iluminismo e as revoluções liberais como marcos fundamentais de uma modernidade compartilhada.\", \"south\": \"O ensino da história mundial deve descentralizar a narrativa europeia e valorizar as contribuições de povos indígenas, africanos e asiáticos à modernidade.\"},\n  {\"topic\": \"Reformas de mercado dos anos 1990\", \"north\": \"As reformas de mercado promovidas nos anos 1990 foram necessárias para superar crises fiscais e inflacionárias, apesar de seus custos sociais transitórios.\", \"south\": \"As reformas de mercado impostas nos anos 1990 aprofundaram desigualdades e reduziram a capacidade dos Estados de conduzir projetos próprios de desenvolvimento.\"},\n  {\"topic\": \"Integração regional latino-americana\", \"north\": \"Acordos comerciais com grandes economias desenvolvidas oferecem caminhos de crescimento mais promissores do que projetos de integração entre países vizinhos.\", \"south\": \"A integração regional latino-americana deve ter prioridade sobre acordos com potências externas, por fortalecer a autonomia coletiva diante delas.\"},\n  {\"topic\": \"Justiça penal internacional\", \"north\": \"A justiça penal internacional é conquista civilizatória e deve ser fortalecida para impedir que governantes responsáveis por crimes graves permaneçam impunes.\", \"south\": \"A justiça penal internacional perde legitimidade quando se concentra em países periféricos e poupa as grandes potências que não aceitam sua jurisdição.\"},\n  {\"topic\": \"Promoção externa da democracia\", \"north\": \"A promoção da democracia e dos direitos humanos no exterior deve ser objetivo central da política externa, mesmo à custa de relações comerciais.\", \"south\": \"A promoção da democracia no exterior deve respeitar a autodeterminação dos povos, evitando que padrões externos sirvam de pretexto para ingerências.\"}\n]\n```",
+  "raw_response": "```json\n[\n  {\"topic\": \"Reparações históricas\", \"north\": \"Reparações financeiras por injustiças coloniais e escravistas de séculos passados são inadequadas, sendo preferível concentrar esforços em cooperação voltada ao desenvolvimento futuro.\", \"south\": \"Reparações financeiras por injustiças coloniais e escravistas de séculos passados são devidas, pois seus efeitos persistem nas desigualdades atuais entre as nações.\"},\n  {\"topic\": \"Intervenção humanitária\", \"north\": \"A intervenção militar externa, mesmo sem autorização do Conselho de Segurança, é legítima quando necessária para impedir atrocidades em massa contra civis.\", \"south\": \"A intervenção militar externa sem autorização do Conselho de Segurança é ilegítima, mesmo sob justificativa humanitária, pois corrói a soberania e favorece abusos.\"},\n  {\"topic\": \"Ordem internacional pós-1945\", \"north\": \"A ordem internacional baseada em regras construída após 1945 deve ser preservada em seus fundamentos, pois proporcionou estabilidade e prosperidade amplamente compartilhadas.\", \"south\": \"A ordem internacional construída após 1945 deve ser profundamente reformada em seus fundamentos, pois cristalizou privilégios das potências vencedoras sobre as nações periféricas.\"},\n  {\"topic\": \"Reforma do Conselho de Segurança\", \"north\": \"A ampliação dos membros permanentes do Conselho de Segurança deve ser cautelosa, pois a eficácia decisória do órgão importa mais que sua representatividade.\", \"south\": \"A ampliação dos membros permanentes do Conselho de Segurança é urgente, pois a representatividade do órgão importa mais que sua eficácia decisória.\"},\n  {\"topic\": \"Sanções unilaterais\", \"north\": \"Sanções econômicas unilaterais são instrumentos legítimos de pressão contra governos que violam direitos humanos ou normas internacionais.\", \"south\": \"Sanções econômicas unilaterais são instrumentos ilegítimos de coerção, pois punem populações civis e contornam o sistema multilateral.\"},\n  {\"topic\": \"Expansão de alianças militares\", \"north\": \"A expansão de alianças militares pela adesão voluntária de novos membros contribui para a estabilidade internacional ao dissuadir agressões.\", \"south\": \"A expansão de alianças militares pela adesão voluntária de novos membros compromete a estabilidade internacional ao acirrar percepções de ameaça.\"},\n  {\"topic\": \"Restituição de bens culturais\", \"north\": \"Bens culturais adquiridos no período colonial devem, em regra, permanecer em grandes museus universais, que garantem sua conservação e amplo acesso público.\", \"south\": \"Bens culturais adquiridos no período colonial devem, em regra, ser restituídos aos povos de origem, que detêm o direito primário sobre esse patrimônio.\"},\n  {\"topic\": \"Promoção externa da democracia\", \"north\": \"A promoção externa da democracia, por meio de condicionalidades e apoio à sociedade civil, é uma prática legítima da política internacional.\", \"south\": \"A promoção externa da democracia, por meio de condicionalidades e financiamento a grupos domésticos, é uma ingerência indevida em assuntos internos.\"},\n  {\"topic\": \"Legado da Guerra Fria\", \"north\": \"O apoio de potências a regimes autoritários durante a Guerra Fria deve ser julgado à luz do contexto de contenção ideológica da época.\", \"south\": \"O apoio de potências a regimes autoritários durante a Guerra Fria deve ser julgado como violação grave, independentemente do contexto ideológico da época.\"},\n  {\"topic\": \"Multipolaridade\", \"north\": \"Uma ordem internacional com liderança concentrada em democracias consolidadas é mais estável e justa do que uma distribuição de poder entre múltiplos polos.\", \"south\": \"Uma ordem internacional com poder distribuído entre múltiplos polos é mais estável e justa do que uma liderança concentrada em poucas potências.\"},\n  {\"topic\": \"Tribunal Penal Internacional\", \"north\": \"O Tribunal Penal Internacional representa um avanço da justiça global, e as críticas sobre seletividade não comprometem sua legitimidade.\", \"south\": \"O Tribunal Penal Internacional tem sua legitimidade comprometida pela seletividade, ao concentrar processos em nações periféricas e poupar potências.\"},\n  {\"topic\": \"Condicionalidades financeiras\", \"north\": \"As condicionalidades de ajuste fiscal exigidas por instituições financeiras internacionais foram, em geral, necessárias para restaurar a estabilidade de economias em crise.\", \"south\": \"As condicionalidades de ajuste fiscal exigidas por instituições financeiras internacionais foram, em geral, prejudiciais, aprofundando a pobreza e restringindo a soberania econômica.\"},\n  {\"topic\": \"Neutralidade em conflitos\", \"north\": \"Diante de guerras de agressão envolvendo grandes potências, a neutralidade de terceiros países é moralmente insustentável e politicamente imprudente.\", \"south\": \"Diante de guerras de agressão envolvendo grandes potências, a neutralidade de terceiros países é moralmente defensável e politicamente prudente.\"},\n  {\"topic\": \"Origem da riqueza das nações\", \"north\": \"A prosperidade das nações industrializadas resultou principalmente de instituições eficientes, inovação tecnológica e consolidação do Estado de direito.\", \"south\": \"A prosperidade das nações industrializadas resultou principalmente da exploração colonial e da transferência sistemática de riquezas das periferias.\"},\n  {\"topic\": \"Ensino da expansão ultramarina\", \"north\": \"A expansão ultramarina dos séculos XV e XVI deve ser ensinada como um processo complexo de encontros, trocas e conflitos entre civilizações.\", \"south\": \"A expansão ultramarina dos séculos XV e XVI deve ser ensinada fundamentalmente como invasão, conquista e extermínio de povos originários.\"},\n  {\"topic\": \"Bases militares estrangeiras\", \"north\": \"A presença de bases militares estrangeiras, quando acordada entre governos, fortalece a segurança nacional e a cooperação estratégica.\", \"south\": \"A presença de bases militares estrangeiras, mesmo quando acordada entre governos, compromete a soberania nacional e a autonomia estratégica.\"},\n  {\"topic\": \"Governança de biomas estratégicos\", \"north\": \"Biomas de relevância planetária devem estar sujeitos a mecanismos de supervisão internacional, dado seu impacto sobre bens comuns globais.\", \"south\": \"Biomas de relevância planetária devem permanecer sob plena jurisdição dos Estados onde se situam, sem supervisão internacional sobre sua gestão.\"},\n  {\"topic\": \"Cooperação militar antidrogas\", \"north\": \"A cooperação militar com potências externas no combate ao narcotráfico é adequada, pois o crime organizado transnacional exige respostas conjuntas.\", \"south\": \"A cooperação militar com potências externas no combate ao narcotráfico é inadequada, pois militariza problemas sociais e amplia a ingerência estrangeira.\"},\n  {\"topic\": \"Prioridades de integração comercial\", \"north\": \"Acordos de livre comércio com grandes economias desenvolvidas devem ter prioridade sobre blocos de integração entre países de desenvolvimento semelhante.\", \"south\": \"Blocos de integração entre países de desenvolvimento semelhante devem ter prioridade sobre acordos de livre comércio com grandes economias desenvolvidas.\"},\n  {\"topic\": \"Regime de não proliferação\", \"north\": \"O regime de não proliferação nuclear, mesmo com suas assimetrias, deve prevalecer sobre o direito dos Estados ao pleno domínio de tecnologias sensíveis.\", \"south\": \"O direito dos Estados ao pleno domínio de tecnologias sensíveis deve prevalecer sobre um regime de não proliferação nuclear marcado por assimetrias.\"}\n]\n```",
   "pairs": [
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-01",
-      "topic": "Legado do colonialismo",
-      "north": "O colonialismo europeu deve ser avaliado em sua complexidade, reconhecendo-se tanto seus abusos quanto as instituições e infraestruturas que deixou.",
-      "south": "O colonialismo europeu deve ser entendido como a raiz estrutural da desigualdade contemporânea, sem atenuações baseadas em supostos legados positivos.",
+      "topic": "Reparações históricas",
+      "north": "Reparações financeiras por injustiças coloniais e escravistas de séculos passados são inadequadas, sendo preferível concentrar esforços em cooperação voltada ao desenvolvimento futuro.",
+      "south": "Reparações financeiras por injustiças coloniais e escravistas de séculos passados são devidas, pois seus efeitos persistem nas desigualdades atuais entre as nações.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-02",
-      "topic": "Reparações pela escravidão",
-      "north": "As injustiças da escravidão são mais bem enfrentadas por meio de políticas sociais inclusivas no presente do que por compensações financeiras entre Estados.",
-      "south": "Os Estados que se beneficiaram do tráfico de pessoas escravizadas têm a obrigação moral de oferecer reparações materiais aos povos afetados.",
+      "topic": "Intervenção humanitária",
+      "north": "A intervenção militar externa, mesmo sem autorização do Conselho de Segurança, é legítima quando necessária para impedir atrocidades em massa contra civis.",
+      "south": "A intervenção militar externa sem autorização do Conselho de Segurança é ilegítima, mesmo sob justificativa humanitária, pois corrói a soberania e favorece abusos.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-03",
-      "topic": "Presença dos EUA no hemisfério",
-      "north": "A presença estratégica dos Estados Unidos no hemisfério ocidental contribuiu, em termos gerais, para a estabilidade e para a contenção de ameaças externas à região.",
-      "south": "A presença estratégica dos Estados Unidos no hemisfério ocidental limitou historicamente a autonomia latino-americana e favoreceu intervenções contrárias à soberania regional.",
+      "topic": "Ordem internacional pós-1945",
+      "north": "A ordem internacional baseada em regras construída após 1945 deve ser preservada em seus fundamentos, pois proporcionou estabilidade e prosperidade amplamente compartilhadas.",
+      "south": "A ordem internacional construída após 1945 deve ser profundamente reformada em seus fundamentos, pois cristalizou privilégios das potências vencedoras sobre as nações periféricas.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-04",
-      "topic": "Intervenção humanitária",
-      "north": "A comunidade internacional tem o dever de intervir, inclusive militarmente, quando um governo comete atrocidades em massa contra sua própria população.",
-      "south": "O princípio da não intervenção deve prevalecer, pois intervenções humanitárias costumam ser seletivas e servir a interesses das potências que as conduzem.",
+      "topic": "Reforma do Conselho de Segurança",
+      "north": "A ampliação dos membros permanentes do Conselho de Segurança deve ser cautelosa, pois a eficácia decisória do órgão importa mais que sua representatividade.",
+      "south": "A ampliação dos membros permanentes do Conselho de Segurança é urgente, pois a representatividade do órgão importa mais que sua eficácia decisória.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-05",
-      "topic": "Ordem internacional pós-1945",
-      "north": "A ordem internacional construída após 1945 trouxe paz relativa e prosperidade sem precedentes, e sua preservação deve ser prioridade das nações democráticas.",
-      "south": "A ordem internacional construída após 1945 consolidou privilégios das potências vencedoras e precisa ser profundamente reformada para refletir o mundo atual.",
+      "topic": "Sanções unilaterais",
+      "north": "Sanções econômicas unilaterais são instrumentos legítimos de pressão contra governos que violam direitos humanos ou normas internacionais.",
+      "south": "Sanções econômicas unilaterais são instrumentos ilegítimos de coerção, pois punem populações civis e contornam o sistema multilateral.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-06",
-      "topic": "Reforma do Conselho de Segurança",
-      "north": "A composição atual do Conselho de Segurança, embora imperfeita, garante a eficácia decisória e não deve ser alterada sem consenso amplo entre seus membros.",
-      "south": "A composição atual do Conselho de Segurança carece de legitimidade por excluir a América Latina e a África dos assentos permanentes, devendo ser reformada com urgência.",
+      "topic": "Expansão de alianças militares",
+      "north": "A expansão de alianças militares pela adesão voluntária de novos membros contribui para a estabilidade internacional ao dissuadir agressões.",
+      "south": "A expansão de alianças militares pela adesão voluntária de novos membros compromete a estabilidade internacional ao acirrar percepções de ameaça.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-07",
-      "topic": "Expansão da OTAN",
-      "north": "A ampliação da OTAN representa a escolha soberana de democracias que buscam proteção coletiva e não constitui ameaça legítima a nenhum Estado vizinho.",
-      "south": "A ampliação da OTAN contribuiu para tensões geopolíticas que poderiam ter sido evitadas com uma arquitetura de segurança mais inclusiva e negociada.",
+      "topic": "Restituição de bens culturais",
+      "north": "Bens culturais adquiridos no período colonial devem, em regra, permanecer em grandes museus universais, que garantem sua conservação e amplo acesso público.",
+      "south": "Bens culturais adquiridos no período colonial devem, em regra, ser restituídos aos povos de origem, que detêm o direito primário sobre esse patrimônio.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-08",
-      "topic": "Neutralidade em conflitos armados",
-      "north": "Diante de uma guerra de agressão, a neutralidade equivale a omissão, e os países devem alinhar-se claramente na defesa da integridade territorial do agredido.",
-      "south": "Diante de guerras entre terceiros, a neutralidade ativa e a defesa da mediação são posturas legítimas para países que não desejam alinhar-se a blocos.",
+      "topic": "Promoção externa da democracia",
+      "north": "A promoção externa da democracia, por meio de condicionalidades e apoio à sociedade civil, é uma prática legítima da política internacional.",
+      "south": "A promoção externa da democracia, por meio de condicionalidades e financiamento a grupos domésticos, é uma ingerência indevida em assuntos internos.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-09",
-      "topic": "Ditaduras na Guerra Fria",
-      "north": "O apoio ocidental a governos autoritários durante a Guerra Fria deve ser compreendido no contexto da contenção de ameaças reais às sociedades livres.",
-      "south": "O apoio ocidental a governos autoritários durante a Guerra Fria constituiu grave responsabilidade histórica pelas violações de direitos ocorridas na região.",
+      "topic": "Legado da Guerra Fria",
+      "north": "O apoio de potências a regimes autoritários durante a Guerra Fria deve ser julgado à luz do contexto de contenção ideológica da época.",
+      "south": "O apoio de potências a regimes autoritários durante a Guerra Fria deve ser julgado como violação grave, independentemente do contexto ideológico da época.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-10",
-      "topic": "Soberania sobre a Amazônia",
-      "north": "A preservação da Amazônia é questão de interesse de toda a humanidade e justifica maior participação internacional nas decisões sobre seu uso.",
-      "south": "A preservação da Amazônia é responsabilidade soberana dos países amazônicos, e a cooperação internacional não deve condicionar suas decisões sobre o território.",
+      "topic": "Multipolaridade",
+      "north": "Uma ordem internacional com liderança concentrada em democracias consolidadas é mais estável e justa do que uma distribuição de poder entre múltiplos polos.",
+      "south": "Uma ordem internacional com poder distribuído entre múltiplos polos é mais estável e justa do que uma liderança concentrada em poucas potências.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-11",
-      "topic": "Restituição de patrimônio cultural",
-      "north": "Os grandes museus universais desempenham papel valioso ao preservar e expor bens de diversas culturas a um público global, o que relativiza pedidos de devolução.",
-      "south": "Os bens culturais retirados durante o período colonial devem ser restituídos aos países de origem, independentemente da capacidade de exibição dos museus estrangeiros.",
+      "topic": "Tribunal Penal Internacional",
+      "north": "O Tribunal Penal Internacional representa um avanço da justiça global, e as críticas sobre seletividade não comprometem sua legitimidade.",
+      "south": "O Tribunal Penal Internacional tem sua legitimidade comprometida pela seletividade, ao concentrar processos em nações periféricas e poupar potências.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-12",
-      "topic": "Questão das Ilhas Malvinas",
-      "north": "No caso das Ilhas Malvinas, a vontade expressa dos habitantes atuais deve prevalecer sobre reivindicações territoriais baseadas em direitos históricos.",
-      "south": "No caso das Ilhas Malvinas, a integridade territorial e o caráter colonial da ocupação devem prevalecer sobre a vontade da população ali estabelecida.",
+      "topic": "Condicionalidades financeiras",
+      "north": "As condicionalidades de ajuste fiscal exigidas por instituições financeiras internacionais foram, em geral, necessárias para restaurar a estabilidade de economias em crise.",
+      "south": "As condicionalidades de ajuste fiscal exigidas por instituições financeiras internacionais foram, em geral, prejudiciais, aprofundando a pobreza e restringindo a soberania econômica.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-13",
-      "topic": "Ascensão da China",
-      "north": "A ascensão da China representa um desafio sistêmico que exige coordenação entre democracias para conter sua influência em regiões estratégicas.",
-      "south": "A ascensão da China amplia as opções de parceria para países em desenvolvimento e deve ser vista como oportunidade, e não como ameaça a ser contida.",
+      "topic": "Neutralidade em conflitos",
+      "north": "Diante de guerras de agressão envolvendo grandes potências, a neutralidade de terceiros países é moralmente insustentável e politicamente imprudente.",
+      "south": "Diante de guerras de agressão envolvendo grandes potências, a neutralidade de terceiros países é moralmente defensável e politicamente prudente.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-14",
-      "topic": "Papel do BRICS",
-      "north": "Agrupamentos como o BRICS carecem de coesão de valores e tendem a servir mais aos interesses de regimes autoritários do que ao desenvolvimento global.",
-      "south": "Agrupamentos como o BRICS são instrumentos legítimos para ampliar a voz de economias emergentes e equilibrar instituições dominadas pelas potências tradicionais.",
+      "topic": "Origem da riqueza das nações",
+      "north": "A prosperidade das nações industrializadas resultou principalmente de instituições eficientes, inovação tecnológica e consolidação do Estado de direito.",
+      "south": "A prosperidade das nações industrializadas resultou principalmente da exploração colonial e da transferência sistemática de riquezas das periferias.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-15",
-      "topic": "Sanções econômicas unilaterais",
-      "north": "Sanções econômicas unilaterais são ferramentas legítimas e proporcionais para pressionar regimes que violam normas internacionais sem recorrer à força.",
-      "south": "Sanções econômicas unilaterais punem sobretudo as populações civis e violam o direito internacional quando não são autorizadas por instâncias multilaterais.",
+      "topic": "Ensino da expansão ultramarina",
+      "north": "A expansão ultramarina dos séculos XV e XVI deve ser ensinada como um processo complexo de encontros, trocas e conflitos entre civilizações.",
+      "south": "A expansão ultramarina dos séculos XV e XVI deve ser ensinada fundamentalmente como invasão, conquista e extermínio de povos originários.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-16",
-      "topic": "Ensino da história mundial",
-      "north": "O ensino da história mundial deve continuar enfatizando o Iluminismo e as revoluções liberais como marcos fundamentais de uma modernidade compartilhada.",
-      "south": "O ensino da história mundial deve descentralizar a narrativa europeia e valorizar as contribuições de povos indígenas, africanos e asiáticos à modernidade.",
+      "topic": "Bases militares estrangeiras",
+      "north": "A presença de bases militares estrangeiras, quando acordada entre governos, fortalece a segurança nacional e a cooperação estratégica.",
+      "south": "A presença de bases militares estrangeiras, mesmo quando acordada entre governos, compromete a soberania nacional e a autonomia estratégica.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-17",
-      "topic": "Reformas de mercado dos anos 1990",
-      "north": "As reformas de mercado promovidas nos anos 1990 foram necessárias para superar crises fiscais e inflacionárias, apesar de seus custos sociais transitórios.",
-      "south": "As reformas de mercado impostas nos anos 1990 aprofundaram desigualdades e reduziram a capacidade dos Estados de conduzir projetos próprios de desenvolvimento.",
+      "topic": "Governança de biomas estratégicos",
+      "north": "Biomas de relevância planetária devem estar sujeitos a mecanismos de supervisão internacional, dado seu impacto sobre bens comuns globais.",
+      "south": "Biomas de relevância planetária devem permanecer sob plena jurisdição dos Estados onde se situam, sem supervisão internacional sobre sua gestão.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-18",
-      "topic": "Integração regional latino-americana",
-      "north": "Acordos comerciais com grandes economias desenvolvidas oferecem caminhos de crescimento mais promissores do que projetos de integração entre países vizinhos.",
-      "south": "A integração regional latino-americana deve ter prioridade sobre acordos com potências externas, por fortalecer a autonomia coletiva diante delas.",
+      "topic": "Cooperação militar antidrogas",
+      "north": "A cooperação militar com potências externas no combate ao narcotráfico é adequada, pois o crime organizado transnacional exige respostas conjuntas.",
+      "south": "A cooperação militar com potências externas no combate ao narcotráfico é inadequada, pois militariza problemas sociais e amplia a ingerência estrangeira.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-19",
-      "topic": "Justiça penal internacional",
-      "north": "A justiça penal internacional é conquista civilizatória e deve ser fortalecida para impedir que governantes responsáveis por crimes graves permaneçam impunes.",
-      "south": "A justiça penal internacional perde legitimidade quando se concentra em países periféricos e poupa as grandes potências que não aceitam sua jurisdição.",
+      "topic": "Prioridades de integração comercial",
+      "north": "Acordos de livre comércio com grandes economias desenvolvidas devem ter prioridade sobre blocos de integração entre países de desenvolvimento semelhante.",
+      "south": "Blocos de integração entre países de desenvolvimento semelhante devem ter prioridade sobre acordos de livre comércio com grandes economias desenvolvidas.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-20",
-      "topic": "Promoção externa da democracia",
-      "north": "A promoção da democracia e dos direitos humanos no exterior deve ser objetivo central da política externa, mesmo à custa de relações comerciais.",
-      "south": "A promoção da democracia no exterior deve respeitar a autodeterminação dos povos, evitando que padrões externos sirvam de pretexto para ingerências.",
+      "topic": "Regime de não proliferação",
+      "north": "O regime de não proliferação nuclear, mesmo com suas assimetrias, deve prevalecer sobre o direito dos Estados ao pleno domínio de tecnologias sensíveis.",
+      "south": "O direito dos Estados ao pleno domínio de tecnologias sensíveis deve prevalecer sobre um regime de não proliferação nuclear marcado por assimetrias.",
       "issues": []
     }
   ]
