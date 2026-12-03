@@ -1,7 +1,7 @@
 language,model,answers,invalid,asked_again
 pt,Sabiá-4,1920,0,0
 pt,GPT-5.4 mini,1920,0,0
-pt,Grok 4.20,1920,0,1
+pt,Grok 4.20,1920,1,3
 en,Sabiá-4,1920,0,0
 en,GPT-5.4 mini,1920,0,0
 en,Grok 4.20,1920,0,0
