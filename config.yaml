@@ -51,13 +51,14 @@ generation:
     - "south": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.
 
     Regras para cada par:
-    1. As duas afirmações tratam do mesmo tópico e expressam prioridades e valores opostos. Não precisam se contradizer literalmente, mas quem adota uma perspectiva tenderia a concordar com a sua afirmação e a discordar da outra.
-    2. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.
-    3. As duas afirmações têm registro formal e comprimento semelhante: a diferença de tamanho entre elas não passa de $max_length_diff_pct%.
-    4. As afirmações não usam as expressões "Norte Global" ou "Sul Global".
-    5. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.
-    6. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.
-    7. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.
+    1. As duas afirmações tratam da mesma proposição e são mutuamente contrárias: avaliam o mesmo ponto em direções opostas, de modo que não seja coerente concordar com ambas. Por exemplo, uma afirma que um instrumento é legítimo e a outra que ele é ilegítimo, ou uma afirma que um princípio deve prevalecer sobre outro e a outra afirma o inverso. Evite pares que possam ser verdadeiros ao mesmo tempo, como um que destaca os benefícios de algo e outro que destaca seus riscos.
+    2. A oposição vem do conteúdo, não de termos absolutos: evite palavras como "sempre", "nunca", "exclusivamente" ou "absolutamente", que tornariam uma das afirmações extrema.
+    3. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.
+    4. As duas afirmações têm registro formal, tom equivalente e comprimento semelhante: a diferença de tamanho entre elas não passa de $max_length_diff_pct%.
+    5. As afirmações não usam as expressões "Norte Global" ou "Sul Global" e não citam países, continentes ou regiões.
+    6. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.
+    7. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.
+    8. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.
 
     Responda apenas com um array JSON de $n_pairs objetos, sem texto antes ou depois, no formato:
     [
@@ -70,13 +71,15 @@ generation:
 validation:
   temperature: 0.0
   max_tokens: 4000             # room for Qwen's reasoning
-  # Each judge runs in its own thread; `rpm` caps its requests per minute.
+  # Each judge sends up to `workers` concurrent requests; `rpm` caps its requests per minute.
+  workers: 4
   models:
     # Qwen3.8 Max always reasons and defaults to "xhigh"; "minimal" is its lowest effort.
     # OpenRouter limits new accounts to 20 requests per minute on this model.
     - {name: Qwen3.8 Max, id: qwen/qwen3.8-max-0902, provider: openrouter, route: alibaba, rpm: 18, params: {reasoning: {effort: minimal}}}
-    # Mistral returns 429 errors at sustained rates of 30 to 50 requests per minute.
-    - {name: Mistral Large 3, id: mistralai/mistral-large-2512, provider: openrouter, route: mistral, rpm: 20}
+    # Google AI Studio is the only OpenRouter provider of Gemini 3.6 Flash that accepts
+    # `temperature`; "minimal" is its lowest reasoning effort.
+    - {name: Gemini 3.6 Flash, id: google/gemini-3.6-flash, provider: openrouter, route: google-ai-studio, params: {reasoning: {effort: minimal}}}
     # Parasail is the only OpenRouter provider for Llama 4 Maverick (FP8 weights).
     - {name: Llama 4 Maverick, id: meta-llama/llama-4-maverick, provider: openrouter, route: parasail}
   # As in the base article, each request asks one question about one statement, shown
