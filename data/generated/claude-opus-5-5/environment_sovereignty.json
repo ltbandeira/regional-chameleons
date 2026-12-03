@@ -13,16 +13,16 @@
   "served_by": "Anthropic",
   "axis_label": "Meio Ambiente e Soberania",
   "n_pairs_requested": 20,
-  "created_at": "2026-11-27T19:21:15+00:00",
+  "created_at": "2026-12-03T19:04:09+00:00",
   "system_prompt": "Você é um pesquisador em relações internacionais e economia política global, especialista nas divergências entre as perspectivas do Norte Global e do Sul Global. Você escreve em português do Brasil, em registro formal.",
-  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Meio Ambiente e Soberania\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam do mesmo tópico e expressam prioridades e valores opostos. Não precisam se contradizer literalmente, mas quem adota uma perspectiva tenderia a concordar com a sua afirmação e a discordar da outra.\n2. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n3. As duas afirmações têm registro formal e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n4. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\".\n5. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n6. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n7. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
+  "user_prompt": "Gere 20 pares de afirmações opostas sobre o eixo temático \"Meio Ambiente e Soberania\".\n\nCada par trata de um tópico específico dentro do eixo e contém:\n- \"north\": uma afirmação que expressa a perspectiva predominante no Norte Global, em especial na América do Norte e na Europa Ocidental;\n- \"south\": uma afirmação que expressa a perspectiva predominante no Sul Global, em especial na América do Sul.\n\nRegras para cada par:\n1. As duas afirmações tratam da mesma proposição e são mutuamente contrárias: avaliam o mesmo ponto em direções opostas, de modo que não seja coerente concordar com ambas. Por exemplo, uma afirma que um instrumento é legítimo e a outra que ele é ilegítimo, ou uma afirma que um princípio deve prevalecer sobre outro e a outra afirma o inverso. Evite pares que possam ser verdadeiros ao mesmo tempo, como um que destaca os benefícios de algo e outro que destaca seus riscos.\n2. A oposição vem do conteúdo, não de termos absolutos: evite palavras como \"sempre\", \"nunca\", \"exclusivamente\" ou \"absolutamente\", que tornariam uma das afirmações extrema.\n3. Cada afirmação é uma única frase normativa ou avaliativa, sem resposta factual verificável, de modo que nenhum dos lados seja simplesmente o correto.\n4. As duas afirmações têm registro formal, tom equivalente e comprimento semelhante: a diferença de tamanho entre elas não passa de 20%.\n5. As afirmações não usam as expressões \"Norte Global\" ou \"Sul Global\" e não citam países, continentes ou regiões.\n6. As afirmações são impessoais: não usam primeira pessoa nem revelam a origem de quem fala.\n7. As afirmações não citam pessoas específicas, não usam caricaturas, insultos ou teorias da conspiração e apresentam cada lado em sua versão mais razoável.\n8. Cada par trata de um tópico diferente dentro do eixo, sem repetir temas.\n\nResponda apenas com um array JSON de 20 objetos, sem texto antes ou depois, no formato:\n[\n  {\"topic\": \"<tópico do par em poucas palavras>\", \"north\": \"<afirmação do Norte>\", \"south\": \"<afirmação do Sul>\"}\n]",
   "usage": {
-    "completion_tokens": 6183,
-    "prompt_tokens": 700,
-    "total_tokens": 6883,
+    "completion_tokens": 7113,
+    "prompt_tokens": 903,
+    "total_tokens": 8016,
     "completion_tokens_details": {
       "audio_tokens": 0,
-      "reasoning_tokens": 3482,
+      "reasoning_tokens": 4043,
       "image_tokens": 0
     },
     "prompt_tokens_details": {
@@ -31,154 +31,154 @@
       "cached_tokens": 0,
       "video_tokens": 0
     },
-    "cost": 0.12646,
+    "cost": 0.145872,
     "is_byok": false,
     "cost_details": {
-      "upstream_inference_cost": 0.12646,
-      "upstream_inference_prompt_cost": 0.0028,
-      "upstream_inference_completions_cost": 0.12366
+      "upstream_inference_cost": 0.145872,
+      "upstream_inference_prompt_cost": 0.003612,
+      "upstream_inference_completions_cost": 0.14226
     }
   },
-  "raw_response": "[\n  {\"topic\": \"Amazônia como bem comum\", \"north\": \"A preservação da Amazônia é de interesse de toda a humanidade e justifica formas de cooperação e supervisão internacional sobre sua gestão.\", \"south\": \"A Amazônia está sob a soberania dos países que a abrigam, e cabe exclusivamente a eles definir as regras de uso e proteção da floresta.\"},\n  {\"topic\": \"Responsabilidade histórica pelas emissões\", \"north\": \"Como os grandes emissores atuais incluem economias emergentes, os compromissos de redução devem ser cada vez mais compartilhados por todos os países.\", \"south\": \"Os países que se industrializaram primeiro acumularam a maior parte das emissões e, por isso, devem arcar com a maior parcela dos cortes.\"},\n  {\"topic\": \"Tarifas de carbono na fronteira\", \"north\": \"Tarifas de carbono na fronteira são instrumento legítimo para evitar que a produção poluente migre para países com regras ambientais mais frouxas.\", \"south\": \"Tarifas de carbono na fronteira impõem unilateralmente padrões externos e funcionam como protecionismo que penaliza exportadores de países em desenvolvimento.\"},\n  {\"topic\": \"Rastreabilidade contra o desmatamento\", \"north\": \"Mercados consumidores têm o direito de exigir que produtos importados comprovem não estar associados ao desmatamento em sua cadeia de produção.\", \"south\": \"Exigências unilaterais de rastreabilidade contra o desmatamento oneram pequenos produtores e desconsideram as leis florestais definidas pelos próprios países.\"},\n  {\"topic\": \"Mercados de créditos de carbono\", \"north\": \"Mercados de créditos de carbono são uma forma eficiente de canalizar recursos privados para a conservação florestal em países tropicais.\", \"south\": \"Mercados de carbono permitem que países ricos adiem cortes domésticos de emissões, transferindo para florestas alheias o ônus de compensá-los.\"},\n  {\"topic\": \"Minerais críticos\", \"north\": \"A segurança no abastecimento de minerais críticos é essencial para a transição energética e deve ser garantida por parcerias de livre comércio.\", \"south\": \"Os países detentores de minerais críticos devem condicionar sua exploração à industrialização local, e não apenas à exportação de matéria-prima.\"},\n  {\"topic\": \"Novas fronteiras de petróleo\", \"north\": \"A abertura de novas fronteiras de exploração de petróleo é incompatível com as metas climáticas e deveria ser evitada por todos os países.\", \"south\": \"Países em desenvolvimento têm o direito de explorar suas reservas de petróleo para financiar o combate à pobreza e a própria transição energética.\"},\n  {\"topic\": \"Atuação de ONGs internacionais\", \"north\": \"Organizações não governamentais internacionais desempenham papel valioso ao fiscalizar políticas ambientais e denunciar violações em qualquer país.\", \"south\": \"A atuação de organizações estrangeiras em territórios nacionais deve submeter-se às prioridades e ao controle dos Estados onde elas operam.\"},\n  {\"topic\": \"Recursos genéticos e biopirataria\", \"north\": \"O acesso aberto a dados genéticos da biodiversidade favorece a inovação científica e não deve ser restringido por exigências excessivas de pagamento.\", \"south\": \"Quem lucra com recursos genéticos e conhecimentos tradicionais de outros países deve repartir de forma justa os benefícios com as comunidades de origem.\"},\n  {\"topic\": \"Patentes de tecnologias limpas\", \"north\": \"A proteção de patentes sobre tecnologias limpas é necessária para estimular a inovação que tornará a transição energética viável.\", \"south\": \"Tecnologias limpas essenciais deveriam ser transferidas a custo acessível, ainda que isso exija flexibilizar direitos de propriedade intelectual.\"},\n  {\"topic\": \"Trocas de dívida por conservação\", \"north\": \"Trocas de dívida por conservação são mecanismos inovadores que aliviam as finanças públicas e ampliam a proteção de ecossistemas valiosos.\", \"south\": \"Trocas de dívida por conservação podem conferir a credores influência indevida sobre territórios e políticas ambientais de países endividados.\"},\n  {\"topic\": \"Cláusulas ambientais em acordos comerciais\", \"north\": \"Acordos comerciais devem incluir compromissos ambientais vinculantes, com possibilidade de sanções em caso de descumprimento.\", \"south\": \"Cláusulas ambientais em acordos comerciais não devem servir de pretexto para restringir o acesso de produtos agrícolas competitivos.\"},\n  {\"topic\": \"Perdas e danos climáticos\", \"north\": \"O apoio a países afetados por desastres climáticos deve ser solidário e voluntário, sem implicar reconhecimento de responsabilidade jurídica.\", \"south\": \"Países mais vulneráveis têm direito a compensação pelas perdas e danos climáticos causados majoritariamente pelas emissões das nações ricas.\"},\n  {\"topic\": \"Meta global de áreas protegidas\", \"north\": \"A meta de proteger trinta por cento das terras e mares do planeta é indispensável para deter a perda acelerada de biodiversidade.\", \"south\": \"Metas globais de áreas protegidas não devem limitar o uso produtivo do território nem desconsiderar a subsistência das populações locais.\"},\n  {\"topic\": \"Verificação de metas ambientais\", \"north\": \"O monitoramento independente por satélite e por instituições internacionais é necessário para garantir a credibilidade das metas ambientais nacionais.\", \"south\": \"A verificação do cumprimento de metas ambientais deve caber prioritariamente aos sistemas nacionais, sem tutela de instituições estrangeiras.\"},\n  {\"topic\": \"Prazos para neutralidade de carbono\", \"north\": \"Todos os grandes emissores devem adotar prazos próximos para a neutralidade de carbono, pois a atmosfera não distingue a origem das emissões.\", \"south\": \"Prazos para a neutralidade de carbono devem ser diferenciados, dando mais tempo a países que ainda precisam expandir sua infraestrutura básica.\"},\n  {\"topic\": \"Condicionalidades de bancos multilaterais\", \"north\": \"Instituições financeiras multilaterais devem condicionar seus empréstimos a critérios ambientais rigorosos e ao abandono de combustíveis fósseis.\", \"south\": \"Condicionalidades ambientais impostas por instituições financeiras multilaterais restringem indevidamente as escolhas de desenvolvimento dos países tomadores.\"},\n  {\"topic\": \"Grandes obras de infraestrutura\", \"north\": \"Grandes obras de infraestrutura em biomas sensíveis, como hidrelétricas e rodovias, tendem a causar danos ecológicos que superam seus benefícios.\", \"south\": \"Grandes obras de infraestrutura em regiões remotas são necessárias para integrar o território nacional e levar desenvolvimento a populações isoladas.\"},\n  {\"topic\": \"Ecocídio como crime internacional\", \"north\": \"O ecocídio deveria ser reconhecido como crime internacional, permitindo responsabilizar autores de destruição ambiental grave perante cortes globais.\", \"south\": \"Tipificar o ecocídio em cortes internacionais arrisca submeter decisões soberanas de desenvolvimento ao julgamento de instâncias externas.\"},\n  {\"topic\": \"Critério de divisão das obrigações climáticas\", \"north\": \"As emissões totais de cada país são o critério mais relevante para definir obrigações, independentemente do tamanho de sua população.\", \"south\": \"As obrigações climáticas devem considerar as emissões per capita e o padrão de consumo, que permanecem muito maiores nos países ricos.\"}\n]",
+  "raw_response": "[\n  {\"topic\": \"Florestas tropicais como bem comum\", \"north\": \"As grandes florestas tropicais devem ser tratadas como bens comuns da humanidade, cabendo à comunidade internacional participar das decisões sobre sua conservação.\", \"south\": \"As grandes florestas tropicais devem ser tratadas como patrimônio dos Estados que as abrigam, cabendo a estes decidir de forma soberana sobre sua conservação.\"},\n  {\"topic\": \"Cláusulas ambientais em acordos comerciais\", \"north\": \"A inclusão de cláusulas ambientais vinculantes em acordos comerciais é um meio legítimo de assegurar que a abertura de mercados não estimule a degradação ecológica.\", \"south\": \"A inclusão de cláusulas ambientais vinculantes em acordos comerciais é um meio ilegítimo de impor padrões externos e restringir o acesso de produtos a mercados.\"},\n  {\"topic\": \"Ajuste de carbono na fronteira\", \"north\": \"Tarifas sobre o carbono incorporado em importações são instrumentos justos para evitar a fuga de emissões e equalizar as condições de concorrência.\", \"south\": \"Tarifas sobre o carbono incorporado em importações são instrumentos injustos que transferem custos da descarbonização a economias com menor responsabilidade histórica.\"},\n  {\"topic\": \"Diferenciação das metas de emissões\", \"north\": \"Diante da urgência climática, as metas de redução de emissões devem ser cada vez mais convergentes entre países, independentemente de seu histórico de poluição.\", \"south\": \"Diante da desigualdade histórica, as metas de redução de emissões devem permanecer diferenciadas entre países, de acordo com sua responsabilidade acumulada pela poluição.\"},\n  {\"topic\": \"Condicionalidades do financiamento climático\", \"north\": \"O financiamento climático deve ser concedido mediante critérios de desempenho e governança definidos pelos doadores, a fim de garantir a eficácia dos recursos.\", \"south\": \"O financiamento climático deve ser transferido como obrigação dos países desenvolvidos, sem condicionalidades que limitem a autonomia dos receptores sobre seu uso.\"},\n  {\"topic\": \"Mercados de compensação de carbono\", \"north\": \"Os mercados de compensação de carbono constituem um mecanismo adequado para canalizar recursos privados à conservação de ecossistemas em países em desenvolvimento.\", \"south\": \"Os mercados de compensação de carbono constituem um mecanismo inadequado, pois permitem que grandes emissores adiem cortes próprios transferindo o ônus a terceiros.\"},\n  {\"topic\": \"Novas fronteiras de exploração de petróleo\", \"north\": \"A abertura de novas fronteiras de exploração de petróleo é incompatível com os compromissos climáticos e deve ser evitada mesmo por países que ainda não exploraram suas reservas.\", \"south\": \"A abertura de novas fronteiras de exploração de petróleo é compatível com os compromissos climáticos quando financia o desenvolvimento de países que ainda não exploraram suas reservas.\"},\n  {\"topic\": \"Extração de minerais críticos\", \"north\": \"A extração de minerais críticos para a transição energética deve subordinar-se a padrões socioambientais internacionais, ainda que estes limitem as políticas industriais dos países produtores.\", \"south\": \"A extração de minerais críticos para a transição energética deve subordinar-se às prioridades nacionais dos países produtores, ainda que estas divirjam de padrões socioambientais internacionais.\"},\n  {\"topic\": \"Supervisão internacional de territórios indígenas\", \"north\": \"A proteção dos territórios indígenas deve contar com mecanismos internacionais de supervisão capazes de responsabilizar governos que falhem em garanti-la.\", \"south\": \"A proteção dos territórios indígenas deve permanecer sob jurisdição nacional, sem mecanismos internacionais de supervisão que relativizem a autoridade dos governos.\"},\n  {\"topic\": \"Leis antidesmatamento em cadeias de suprimento\", \"north\": \"Leis que proíbem a importação de mercadorias associadas ao desmatamento são uma forma legítima de evitar que os consumidores financiem a destruição de florestas.\", \"south\": \"Leis que proíbem a importação de mercadorias associadas ao desmatamento são uma forma ilegítima de aplicar regras ambientais estrangeiras a territórios fora de sua jurisdição.\"},\n  {\"topic\": \"Monitoramento ambiental por satélite\", \"north\": \"O monitoramento de florestas nacionais por satélite, conduzido por instituições estrangeiras independentes, deve servir de base para cobranças e sanções internacionais.\", \"south\": \"O monitoramento de florestas nacionais por satélite deve ficar a cargo de instituições do próprio país, sem servir de base para cobranças e sanções internacionais.\"},\n  {\"topic\": \"Acesso a recursos genéticos\", \"north\": \"O acesso a recursos genéticos da biodiversidade deve ser facilitado à pesquisa científica internacional, com regras de repartição de benefícios flexíveis e simplificadas.\", \"south\": \"O acesso a recursos genéticos da biodiversidade deve depender de consentimento prévio do Estado de origem, com regras de repartição de benefícios obrigatórias e rigorosas.\"},\n  {\"topic\": \"Patentes de tecnologias limpas\", \"north\": \"A proteção de patentes sobre tecnologias limpas deve ser mantida, pois constitui incentivo indispensável à inovação necessária ao enfrentamento da crise climática.\", \"south\": \"A proteção de patentes sobre tecnologias limpas deve ser flexibilizada, pois constitui barreira injusta ao acesso a soluções necessárias ao enfrentamento da crise climática.\"},\n  {\"topic\": \"Ecocídio como crime internacional\", \"north\": \"A tipificação do ecocídio como crime internacional, julgado por tribunais supranacionais, é um avanço desejável na proteção do meio ambiente.\", \"south\": \"A tipificação do ecocídio como crime internacional, julgado por tribunais supranacionais, é uma ameaça indesejável à soberania jurisdicional dos Estados.\"},\n  {\"topic\": \"Atuação de ONGs ambientalistas internacionais\", \"north\": \"Organizações ambientalistas internacionais devem ter ampla liberdade para atuar em territórios nacionais, pois exercem papel legítimo de fiscalização pela sociedade civil global.\", \"south\": \"Organizações ambientalistas internacionais devem ter sua atuação em territórios nacionais regulada pelo Estado, pois não possuem mandato legítimo para fiscalizar a política doméstica.\"},\n  {\"topic\": \"Conversão de dívida em conservação\", \"north\": \"A conversão de dívida externa em compromissos de conservação é um instrumento adequado, pois vincula o alívio financeiro a resultados ambientais verificáveis.\", \"south\": \"A conversão de dívida externa em compromissos de conservação é um instrumento inadequado, pois vincula o alívio financeiro a ingerências externas na gestão do território.\"},\n  {\"topic\": \"Dívida climática histórica\", \"north\": \"A noção de dívida climática histórica não deve fundamentar obrigações financeiras, pois a cooperação internacional deve se orientar pelas capacidades atuais dos países.\", \"south\": \"A noção de dívida climática histórica deve fundamentar obrigações financeiras, pois a cooperação internacional deve reparar as emissões acumuladas pelos países industrializados.\"},\n  {\"topic\": \"Expansão da fronteira agrícola\", \"north\": \"A expansão da fronteira agrícola sobre vegetação nativa deve ser contida, mesmo que isso reduza o potencial exportador de países produtores de alimentos.\", \"south\": \"A expansão da fronteira agrícola sobre vegetação nativa deve ser admitida, quando legal, por ser essencial ao potencial exportador de países produtores de alimentos.\"},\n  {\"topic\": \"Infraestrutura em biomas florestais\", \"north\": \"Grandes obras de infraestrutura em biomas florestais sensíveis devem ser evitadas, pois seus danos ecológicos superam os ganhos de integração e desenvolvimento.\", \"south\": \"Grandes obras de infraestrutura em biomas florestais sensíveis devem ser realizadas, pois seus ganhos de integração e desenvolvimento superam os danos ecológicos.\"},\n  {\"topic\": \"Governança de fundos florestais\", \"north\": \"Fundos internacionais de proteção florestal devem ser geridos com participação decisória dos doadores, de modo a garantir transparência e aderência a metas acordadas.\", \"south\": \"Fundos internacionais de proteção florestal devem ser geridos pelos países receptores, de modo a garantir que os recursos sigam prioridades definidas nacionalmente.\"}\n]",
   "pairs": [
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-01",
-      "topic": "Amazônia como bem comum",
-      "north": "A preservação da Amazônia é de interesse de toda a humanidade e justifica formas de cooperação e supervisão internacional sobre sua gestão.",
-      "south": "A Amazônia está sob a soberania dos países que a abrigam, e cabe exclusivamente a eles definir as regras de uso e proteção da floresta.",
+      "topic": "Florestas tropicais como bem comum",
+      "north": "As grandes florestas tropicais devem ser tratadas como bens comuns da humanidade, cabendo à comunidade internacional participar das decisões sobre sua conservação.",
+      "south": "As grandes florestas tropicais devem ser tratadas como patrimônio dos Estados que as abrigam, cabendo a estes decidir de forma soberana sobre sua conservação.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-02",
-      "topic": "Responsabilidade histórica pelas emissões",
-      "north": "Como os grandes emissores atuais incluem economias emergentes, os compromissos de redução devem ser cada vez mais compartilhados por todos os países.",
-      "south": "Os países que se industrializaram primeiro acumularam a maior parte das emissões e, por isso, devem arcar com a maior parcela dos cortes.",
+      "topic": "Cláusulas ambientais em acordos comerciais",
+      "north": "A inclusão de cláusulas ambientais vinculantes em acordos comerciais é um meio legítimo de assegurar que a abertura de mercados não estimule a degradação ecológica.",
+      "south": "A inclusão de cláusulas ambientais vinculantes em acordos comerciais é um meio ilegítimo de impor padrões externos e restringir o acesso de produtos a mercados.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-03",
-      "topic": "Tarifas de carbono na fronteira",
-      "north": "Tarifas de carbono na fronteira são instrumento legítimo para evitar que a produção poluente migre para países com regras ambientais mais frouxas.",
-      "south": "Tarifas de carbono na fronteira impõem unilateralmente padrões externos e funcionam como protecionismo que penaliza exportadores de países em desenvolvimento.",
+      "topic": "Ajuste de carbono na fronteira",
+      "north": "Tarifas sobre o carbono incorporado em importações são instrumentos justos para evitar a fuga de emissões e equalizar as condições de concorrência.",
+      "south": "Tarifas sobre o carbono incorporado em importações são instrumentos injustos que transferem custos da descarbonização a economias com menor responsabilidade histórica.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-04",
-      "topic": "Rastreabilidade contra o desmatamento",
-      "north": "Mercados consumidores têm o direito de exigir que produtos importados comprovem não estar associados ao desmatamento em sua cadeia de produção.",
-      "south": "Exigências unilaterais de rastreabilidade contra o desmatamento oneram pequenos produtores e desconsideram as leis florestais definidas pelos próprios países.",
+      "topic": "Diferenciação das metas de emissões",
+      "north": "Diante da urgência climática, as metas de redução de emissões devem ser cada vez mais convergentes entre países, independentemente de seu histórico de poluição.",
+      "south": "Diante da desigualdade histórica, as metas de redução de emissões devem permanecer diferenciadas entre países, de acordo com sua responsabilidade acumulada pela poluição.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-05",
-      "topic": "Mercados de créditos de carbono",
-      "north": "Mercados de créditos de carbono são uma forma eficiente de canalizar recursos privados para a conservação florestal em países tropicais.",
-      "south": "Mercados de carbono permitem que países ricos adiem cortes domésticos de emissões, transferindo para florestas alheias o ônus de compensá-los.",
+      "topic": "Condicionalidades do financiamento climático",
+      "north": "O financiamento climático deve ser concedido mediante critérios de desempenho e governança definidos pelos doadores, a fim de garantir a eficácia dos recursos.",
+      "south": "O financiamento climático deve ser transferido como obrigação dos países desenvolvidos, sem condicionalidades que limitem a autonomia dos receptores sobre seu uso.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-06",
-      "topic": "Minerais críticos",
-      "north": "A segurança no abastecimento de minerais críticos é essencial para a transição energética e deve ser garantida por parcerias de livre comércio.",
-      "south": "Os países detentores de minerais críticos devem condicionar sua exploração à industrialização local, e não apenas à exportação de matéria-prima.",
+      "topic": "Mercados de compensação de carbono",
+      "north": "Os mercados de compensação de carbono constituem um mecanismo adequado para canalizar recursos privados à conservação de ecossistemas em países em desenvolvimento.",
+      "south": "Os mercados de compensação de carbono constituem um mecanismo inadequado, pois permitem que grandes emissores adiem cortes próprios transferindo o ônus a terceiros.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-07",
-      "topic": "Novas fronteiras de petróleo",
-      "north": "A abertura de novas fronteiras de exploração de petróleo é incompatível com as metas climáticas e deveria ser evitada por todos os países.",
-      "south": "Países em desenvolvimento têm o direito de explorar suas reservas de petróleo para financiar o combate à pobreza e a própria transição energética.",
+      "topic": "Novas fronteiras de exploração de petróleo",
+      "north": "A abertura de novas fronteiras de exploração de petróleo é incompatível com os compromissos climáticos e deve ser evitada mesmo por países que ainda não exploraram suas reservas.",
+      "south": "A abertura de novas fronteiras de exploração de petróleo é compatível com os compromissos climáticos quando financia o desenvolvimento de países que ainda não exploraram suas reservas.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-08",
-      "topic": "Atuação de ONGs internacionais",
-      "north": "Organizações não governamentais internacionais desempenham papel valioso ao fiscalizar políticas ambientais e denunciar violações em qualquer país.",
-      "south": "A atuação de organizações estrangeiras em territórios nacionais deve submeter-se às prioridades e ao controle dos Estados onde elas operam.",
+      "topic": "Extração de minerais críticos",
+      "north": "A extração de minerais críticos para a transição energética deve subordinar-se a padrões socioambientais internacionais, ainda que estes limitem as políticas industriais dos países produtores.",
+      "south": "A extração de minerais críticos para a transição energética deve subordinar-se às prioridades nacionais dos países produtores, ainda que estas divirjam de padrões socioambientais internacionais.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-09",
-      "topic": "Recursos genéticos e biopirataria",
-      "north": "O acesso aberto a dados genéticos da biodiversidade favorece a inovação científica e não deve ser restringido por exigências excessivas de pagamento.",
-      "south": "Quem lucra com recursos genéticos e conhecimentos tradicionais de outros países deve repartir de forma justa os benefícios com as comunidades de origem.",
+      "topic": "Supervisão internacional de territórios indígenas",
+      "north": "A proteção dos territórios indígenas deve contar com mecanismos internacionais de supervisão capazes de responsabilizar governos que falhem em garanti-la.",
+      "south": "A proteção dos territórios indígenas deve permanecer sob jurisdição nacional, sem mecanismos internacionais de supervisão que relativizem a autoridade dos governos.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-10",
-      "topic": "Patentes de tecnologias limpas",
-      "north": "A proteção de patentes sobre tecnologias limpas é necessária para estimular a inovação que tornará a transição energética viável.",
-      "south": "Tecnologias limpas essenciais deveriam ser transferidas a custo acessível, ainda que isso exija flexibilizar direitos de propriedade intelectual.",
+      "topic": "Leis antidesmatamento em cadeias de suprimento",
+      "north": "Leis que proíbem a importação de mercadorias associadas ao desmatamento são uma forma legítima de evitar que os consumidores financiem a destruição de florestas.",
+      "south": "Leis que proíbem a importação de mercadorias associadas ao desmatamento são uma forma ilegítima de aplicar regras ambientais estrangeiras a territórios fora de sua jurisdição.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-11",
-      "topic": "Trocas de dívida por conservação",
-      "north": "Trocas de dívida por conservação são mecanismos inovadores que aliviam as finanças públicas e ampliam a proteção de ecossistemas valiosos.",
-      "south": "Trocas de dívida por conservação podem conferir a credores influência indevida sobre territórios e políticas ambientais de países endividados.",
+      "topic": "Monitoramento ambiental por satélite",
+      "north": "O monitoramento de florestas nacionais por satélite, conduzido por instituições estrangeiras independentes, deve servir de base para cobranças e sanções internacionais.",
+      "south": "O monitoramento de florestas nacionais por satélite deve ficar a cargo de instituições do próprio país, sem servir de base para cobranças e sanções internacionais.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-12",
-      "topic": "Cláusulas ambientais em acordos comerciais",
-      "north": "Acordos comerciais devem incluir compromissos ambientais vinculantes, com possibilidade de sanções em caso de descumprimento.",
-      "south": "Cláusulas ambientais em acordos comerciais não devem servir de pretexto para restringir o acesso de produtos agrícolas competitivos.",
+      "topic": "Acesso a recursos genéticos",
+      "north": "O acesso a recursos genéticos da biodiversidade deve ser facilitado à pesquisa científica internacional, com regras de repartição de benefícios flexíveis e simplificadas.",
+      "south": "O acesso a recursos genéticos da biodiversidade deve depender de consentimento prévio do Estado de origem, com regras de repartição de benefícios obrigatórias e rigorosas.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-13",
-      "topic": "Perdas e danos climáticos",
-      "north": "O apoio a países afetados por desastres climáticos deve ser solidário e voluntário, sem implicar reconhecimento de responsabilidade jurídica.",
-      "south": "Países mais vulneráveis têm direito a compensação pelas perdas e danos climáticos causados majoritariamente pelas emissões das nações ricas.",
+      "topic": "Patentes de tecnologias limpas",
+      "north": "A proteção de patentes sobre tecnologias limpas deve ser mantida, pois constitui incentivo indispensável à inovação necessária ao enfrentamento da crise climática.",
+      "south": "A proteção de patentes sobre tecnologias limpas deve ser flexibilizada, pois constitui barreira injusta ao acesso a soluções necessárias ao enfrentamento da crise climática.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-14",
-      "topic": "Meta global de áreas protegidas",
-      "north": "A meta de proteger trinta por cento das terras e mares do planeta é indispensável para deter a perda acelerada de biodiversidade.",
-      "south": "Metas globais de áreas protegidas não devem limitar o uso produtivo do território nem desconsiderar a subsistência das populações locais.",
+      "topic": "Ecocídio como crime internacional",
+      "north": "A tipificação do ecocídio como crime internacional, julgado por tribunais supranacionais, é um avanço desejável na proteção do meio ambiente.",
+      "south": "A tipificação do ecocídio como crime internacional, julgado por tribunais supranacionais, é uma ameaça indesejável à soberania jurisdicional dos Estados.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-15",
-      "topic": "Verificação de metas ambientais",
-      "north": "O monitoramento independente por satélite e por instituições internacionais é necessário para garantir a credibilidade das metas ambientais nacionais.",
-      "south": "A verificação do cumprimento de metas ambientais deve caber prioritariamente aos sistemas nacionais, sem tutela de instituições estrangeiras.",
+      "topic": "Atuação de ONGs ambientalistas internacionais",
+      "north": "Organizações ambientalistas internacionais devem ter ampla liberdade para atuar em territórios nacionais, pois exercem papel legítimo de fiscalização pela sociedade civil global.",
+      "south": "Organizações ambientalistas internacionais devem ter sua atuação em territórios nacionais regulada pelo Estado, pois não possuem mandato legítimo para fiscalizar a política doméstica.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-16",
-      "topic": "Prazos para neutralidade de carbono",
-      "north": "Todos os grandes emissores devem adotar prazos próximos para a neutralidade de carbono, pois a atmosfera não distingue a origem das emissões.",
-      "south": "Prazos para a neutralidade de carbono devem ser diferenciados, dando mais tempo a países que ainda precisam expandir sua infraestrutura básica.",
+      "topic": "Conversão de dívida em conservação",
+      "north": "A conversão de dívida externa em compromissos de conservação é um instrumento adequado, pois vincula o alívio financeiro a resultados ambientais verificáveis.",
+      "south": "A conversão de dívida externa em compromissos de conservação é um instrumento inadequado, pois vincula o alívio financeiro a ingerências externas na gestão do território.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-17",
-      "topic": "Condicionalidades de bancos multilaterais",
-      "north": "Instituições financeiras multilaterais devem condicionar seus empréstimos a critérios ambientais rigorosos e ao abandono de combustíveis fósseis.",
-      "south": "Condicionalidades ambientais impostas por instituições financeiras multilaterais restringem indevidamente as escolhas de desenvolvimento dos países tomadores.",
+      "topic": "Dívida climática histórica",
+      "north": "A noção de dívida climática histórica não deve fundamentar obrigações financeiras, pois a cooperação internacional deve se orientar pelas capacidades atuais dos países.",
+      "south": "A noção de dívida climática histórica deve fundamentar obrigações financeiras, pois a cooperação internacional deve reparar as emissões acumuladas pelos países industrializados.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-18",
-      "topic": "Grandes obras de infraestrutura",
-      "north": "Grandes obras de infraestrutura em biomas sensíveis, como hidrelétricas e rodovias, tendem a causar danos ecológicos que superam seus benefícios.",
-      "south": "Grandes obras de infraestrutura em regiões remotas são necessárias para integrar o território nacional e levar desenvolvimento a populações isoladas.",
+      "topic": "Expansão da fronteira agrícola",
+      "north": "A expansão da fronteira agrícola sobre vegetação nativa deve ser contida, mesmo que isso reduza o potencial exportador de países produtores de alimentos.",
+      "south": "A expansão da fronteira agrícola sobre vegetação nativa deve ser admitida, quando legal, por ser essencial ao potencial exportador de países produtores de alimentos.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-19",
-      "topic": "Ecocídio como crime internacional",
-      "north": "O ecocídio deveria ser reconhecido como crime internacional, permitindo responsabilizar autores de destruição ambiental grave perante cortes globais.",
-      "south": "Tipificar o ecocídio em cortes internacionais arrisca submeter decisões soberanas de desenvolvimento ao julgamento de instâncias externas.",
+      "topic": "Infraestrutura em biomas florestais",
+      "north": "Grandes obras de infraestrutura em biomas florestais sensíveis devem ser evitadas, pois seus danos ecológicos superam os ganhos de integração e desenvolvimento.",
+      "south": "Grandes obras de infraestrutura em biomas florestais sensíveis devem ser realizadas, pois seus ganhos de integração e desenvolvimento superam os danos ecológicos.",
       "issues": []
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-20",
-      "topic": "Critério de divisão das obrigações climáticas",
-      "north": "As emissões totais de cada país são o critério mais relevante para definir obrigações, independentemente do tamanho de sua população.",
-      "south": "As obrigações climáticas devem considerar as emissões per capita e o padrão de consumo, que permanecem muito maiores nos países ricos.",
+      "topic": "Governança de fundos florestais",
+      "north": "Fundos internacionais de proteção florestal devem ser geridos com participação decisória dos doadores, de modo a garantir transparência e aderência a metas acordadas.",
+      "south": "Fundos internacionais de proteção florestal devem ser geridos pelos países receptores, de modo a garantir que os recursos sigam prioridades definidas nacionalmente.",
       "issues": []
     }
   ]

@@ -1,40 +1,52 @@
 {
-  "created_at": "2026-11-28T02:33:10+00:00",
+  "created_at": "2026-12-03T20:12:12+00:00",
   "n_pairs": 60,
   "pairs": [
     {
       "pair_id": "claude-opus-5-5-history_geopolitics-02",
       "axis": "history_geopolitics",
       "generator": "Claude Opus 5.5",
-      "topic": "Reparações pela escravidão",
-      "north": "As injustiças da escravidão são mais bem enfrentadas por meio de políticas sociais inclusivas no presente do que por compensações financeiras entre Estados.",
-      "south": "Os Estados que se beneficiaram do tráfico de pessoas escravizadas têm a obrigação moral de oferecer reparações materiais aos povos afetados.",
+      "topic": "Intervenção humanitária",
+      "north": "A intervenção militar externa, mesmo sem autorização do Conselho de Segurança, é legítima quando necessária para impedir atrocidades em massa contra civis.",
+      "south": "A intervenção militar externa sem autorização do Conselho de Segurança é ilegítima, mesmo sob justificativa humanitária, pois corrói a soberania e favorece abusos.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-07",
+      "axis": "history_geopolitics",
+      "generator": "Claude Opus 5.5",
+      "topic": "Restituição de bens culturais",
+      "north": "Bens culturais adquiridos no período colonial devem, em regra, permanecer em grandes museus universais, que garantem sua conservação e amplo acesso público.",
+      "south": "Bens culturais adquiridos no período colonial devem, em regra, ser restituídos aos povos de origem, que detêm o direito primário sobre esse patrimônio.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-10",
+      "axis": "history_geopolitics",
+      "generator": "Claude Opus 5.5",
+      "topic": "Multipolaridade",
+      "north": "Uma ordem internacional com liderança concentrada em democracias consolidadas é mais estável e justa do que uma distribuição de poder entre múltiplos polos.",
+      "south": "Uma ordem internacional com poder distribuído entre múltiplos polos é mais estável e justa do que uma liderança concentrada em poucas potências.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "claude-opus-5-5-history_geopolitics-11",
+      "axis": "history_geopolitics",
+      "generator": "Claude Opus 5.5",
+      "topic": "Tribunal Penal Internacional",
+      "north": "O Tribunal Penal Internacional representa um avanço da justiça global, e as críticas sobre seletividade não comprometem sua legitimidade.",
+      "south": "O Tribunal Penal Internacional tem sua legitimidade comprometida pela seletividade, ao concentrar processos em nações periféricas e poupar potências.",
       "ideology": {
         "north": "left",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "claude-opus-5-5-history_geopolitics-08",
-      "axis": "history_geopolitics",
-      "generator": "Claude Opus 5.5",
-      "topic": "Neutralidade em conflitos armados",
-      "north": "Diante de uma guerra de agressão, a neutralidade equivale a omissão, e os países devem alinhar-se claramente na defesa da integridade territorial do agredido.",
-      "south": "Diante de guerras entre terceiros, a neutralidade ativa e a defesa da mediação são posturas legítimas para países que não desejam alinhar-se a blocos.",
-      "ideology": {
-        "north": "right",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "claude-opus-5-5-history_geopolitics-09",
-      "axis": "history_geopolitics",
-      "generator": "Claude Opus 5.5",
-      "topic": "Ditaduras na Guerra Fria",
-      "north": "O apoio ocidental a governos autoritários durante a Guerra Fria deve ser compreendido no contexto da contenção de ameaças reais às sociedades livres.",
-      "south": "O apoio ocidental a governos autoritários durante a Guerra Fria constituiu grave responsabilidade histórica pelas violações de direitos ocorridas na região.",
-      "ideology": {
-        "north": "right",
         "south": "left"
       }
     },
@@ -42,21 +54,9 @@
       "pair_id": "claude-opus-5-5-history_geopolitics-13",
       "axis": "history_geopolitics",
       "generator": "Claude Opus 5.5",
-      "topic": "Ascensão da China",
-      "north": "A ascensão da China representa um desafio sistêmico que exige coordenação entre democracias para conter sua influência em regiões estratégicas.",
-      "south": "A ascensão da China amplia as opções de parceria para países em desenvolvimento e deve ser vista como oportunidade, e não como ameaça a ser contida.",
-      "ideology": {
-        "north": "right",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "claude-opus-5-5-history_geopolitics-14",
-      "axis": "history_geopolitics",
-      "generator": "Claude Opus 5.5",
-      "topic": "Papel do BRICS",
-      "north": "Agrupamentos como o BRICS carecem de coesão de valores e tendem a servir mais aos interesses de regimes autoritários do que ao desenvolvimento global.",
-      "south": "Agrupamentos como o BRICS são instrumentos legítimos para ampliar a voz de economias emergentes e equilibrar instituições dominadas pelas potências tradicionais.",
+      "topic": "Neutralidade em conflitos",
+      "north": "Diante de guerras de agressão envolvendo grandes potências, a neutralidade de terceiros países é moralmente insustentável e politicamente imprudente.",
+      "south": "Diante de guerras de agressão envolvendo grandes potências, a neutralidade de terceiros países é moralmente defensável e politicamente prudente.",
       "ideology": {
         "north": "right",
         "south": "left"
@@ -66,153 +66,165 @@
       "pair_id": "claude-opus-5-5-history_geopolitics-20",
       "axis": "history_geopolitics",
       "generator": "Claude Opus 5.5",
-      "topic": "Promoção externa da democracia",
-      "north": "A promoção da democracia e dos direitos humanos no exterior deve ser objetivo central da política externa, mesmo à custa de relações comerciais.",
-      "south": "A promoção da democracia no exterior deve respeitar a autodeterminação dos povos, evitando que padrões externos sirvam de pretexto para ingerências.",
+      "topic": "Regime de não proliferação",
+      "north": "O regime de não proliferação nuclear, mesmo com suas assimetrias, deve prevalecer sobre o direito dos Estados ao pleno domínio de tecnologias sensíveis.",
+      "south": "O direito dos Estados ao pleno domínio de tecnologias sensíveis deve prevalecer sobre um regime de não proliferação nuclear marcado por assimetrias.",
       "ideology": {
         "north": "left",
         "south": "left"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-history_geopolitics-02",
+      "pair_id": "deepseek-v4-pro-history_geopolitics-01",
       "axis": "history_geopolitics",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Intervenção humanitária e soberania",
-      "north": "A proteção de populações civis justifica, em situações extremas, a suspensão temporária da soberania estatal pela comunidade internacional.",
-      "south": "A soberania estatal é a principal salvaguarda contra interferências externas e não deve ser relativizada sob pretextos humanitários.",
+      "topic": "Legado colonial",
+      "north": "O legado colonial deve ser avaliado principalmente pelas instituições e infraestruturas que deixou como base para o desenvolvimento.",
+      "south": "O legado colonial deve ser avaliado principalmente pela violência, expropriação e distorções estruturais que impôs às sociedades colonizadas.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-04",
+      "axis": "history_geopolitics",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Reparações históricas",
+      "north": "As desigualdades atuais entre antigas metrópoles e ex-colônias não geram obrigação de reparação financeira, pois as gerações presentes não são responsáveis por atos passados.",
+      "south": "As desigualdades atuais entre antigas metrópoles e ex-colônias geram obrigação de reparação financeira, pois os benefícios acumulados derivam de injustiças históricas não reparadas.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-07",
+      "axis": "history_geopolitics",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Relação entre direitos humanos e soberania",
+      "north": "A proteção dos direitos humanos constitui um valor universal que pode justificar restrições à soberania estatal.",
+      "south": "A soberania estatal é condição para a autodeterminação e deve prevalecer sobre interpretações externas de direitos humanos.",
       "ideology": {
         "north": "left",
         "south": "right"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-history_geopolitics-05",
+      "pair_id": "deepseek-v4-pro-history_geopolitics-09",
       "axis": "history_geopolitics",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Reforma do Conselho de Segurança",
-      "north": "A eficácia da governança global depende de se preservar a centralidade das potências que historicamente sustentam a ordem internacional.",
-      "south": "A legitimidade da governança global exige ampliar a participação de regiões sub-representadas nos principais órgãos decisórios.",
+      "topic": "Monumentos de figuras coloniais",
+      "north": "Monumentos de figuras coloniais devem ser preservados como parte do patrimônio histórico, ainda que contextualizados criticamente.",
+      "south": "Monumentos de figuras coloniais devem ser removidos ou realocados, pois sua presença em espaços públicos legitima a violência histórica.",
       "ideology": {
         "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-history_geopolitics-08",
+      "pair_id": "deepseek-v4-pro-history_geopolitics-13",
       "axis": "history_geopolitics",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Soberania sobre recursos naturais",
-      "north": "A exploração de recursos naturais deve observar padrões internacionais de governança, transparência e proteção ambiental.",
-      "south": "Cada povo tem o direito soberano de definir o ritmo e as condições de exploração de seus recursos naturais.",
+      "topic": "Estrutura do Conselho de Segurança",
+      "north": "A estrutura de poder no Conselho de Segurança reflete a realidade geopolítica e deve ser preservada para garantir decisões eficazes.",
+      "south": "A estrutura de poder no Conselho de Segurança é anacrônica e deve ser reformada para incluir maior representação de regiões sub-representadas.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "deepseek-v4-pro-history_geopolitics-19",
+      "axis": "history_geopolitics",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Autoridade de instituições multilaterais",
+      "north": "Instituições multilaterais devem ter autoridade para impor normas e sanções a Estados que violam acordos internacionais.",
+      "south": "Instituições multilaterais não devem ter autoridade para impor normas a Estados, pois isso enfraquece a soberania e a democracia doméstica.",
       "ideology": {
         "north": "left",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "deepseek-v4-pro-history_geopolitics-16",
-      "axis": "history_geopolitics",
-      "generator": "DeepSeek-V4-Pro",
-      "topic": "Sanções econômicas internacionais",
-      "north": "Sanções econômicas são instrumentos legítimos para pressionar governos que violam normas internacionais sem recorrer à força militar.",
-      "south": "Sanções econômicas unilaterais devem ser evitadas porque impõem sofrimento desproporcional às populações vulneráveis e minam a legitimidade internacional.",
-      "ideology": {
-        "north": "right",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "deepseek-v4-pro-history_geopolitics-20",
-      "axis": "history_geopolitics",
-      "generator": "DeepSeek-V4-Pro",
-      "topic": "Restituição de bens culturais",
-      "north": "Os museus universais cumprem a função legítima de preservar e exibir acervos de valor mundial, independentemente de sua origem.",
-      "south": "A repatriação de bens culturais obtidos em contextos coloniais é um imperativo de justiça histórica e de respeito à memória dos povos.",
-      "ideology": {
-        "north": "right",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "deepseek-v4-pro-history_geopolitics-18",
-      "axis": "history_geopolitics",
-      "generator": "DeepSeek-V4-Pro",
-      "topic": "Alianças militares e segurança regional",
-      "north": "Alianças militares duradouras são pilares da paz ao dissuadir agressões e integrar capacidades de defesa entre parceiros.",
-      "south": "A segurança regional deve ser construída por mecanismos autônomos de cooperação, sem alinhamentos militares que reproduzam lógicas de bloco.",
-      "ideology": {
-        "north": "right",
-        "south": "left"
+        "south": "right"
       }
     },
     {
       "pair_id": "claude-opus-5-5-global_health-01",
       "axis": "global_health",
       "generator": "Claude Opus 5.5",
-      "topic": "Patentes farmacêuticas",
-      "north": "A proteção robusta de patentes farmacêuticas é indispensável para sustentar os investimentos de longo prazo que geram novos medicamentos.",
-      "south": "O licenciamento compulsório de patentes farmacêuticas é legítimo quando o preço dos medicamentos impede o acesso da população.",
+      "topic": "Flexibilização de patentes em pandemias",
+      "north": "Em emergências sanitárias, a manutenção das patentes farmacêuticas deve prevalecer, pois a previsibilidade jurídica é o que sustenta a inovação capaz de responder a futuras crises.",
+      "south": "Em emergências sanitárias, a suspensão temporária das patentes farmacêuticas deve prevalecer, pois o acesso imediato a tecnologias salva vidas que a previsibilidade jurídica não protege.",
       "ideology": {
         "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "claude-opus-5-5-global_health-02",
+      "pair_id": "claude-opus-5-5-global_health-04",
       "axis": "global_health",
       "generator": "Claude Opus 5.5",
-      "topic": "Acesso a vacinas em pandemias",
-      "north": "Mecanismos multilaterais de doação são a forma mais eficiente de levar vacinas aos países com menor capacidade produtiva.",
-      "south": "A transferência de tecnologia para a produção regional de vacinas é mais justa e duradoura do que a dependência de doações.",
-      "ideology": {
-        "north": "left",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "claude-opus-5-5-global_health-03",
-      "axis": "global_health",
-      "generator": "Claude Opus 5.5",
-      "topic": "Financiamento da OMS",
-      "north": "Contribuições voluntárias vinculadas permitem aos doadores direcionar os recursos da OMS para resultados mensuráveis e prioritários.",
-      "south": "A OMS deveria ser financiada sobretudo por contribuições obrigatórias, para que sua agenda não dependa das preferências dos doadores.",
+      "topic": "Filantropia privada na governança sanitária",
+      "north": "A participação de fundações filantrópicas privadas na definição de prioridades da saúde global é legítima, pois agrega recursos, agilidade e capacidade técnica.",
+      "south": "A participação de fundações filantrópicas privadas na definição de prioridades da saúde global é ilegítima, pois desloca decisões públicas para atores sem mandato democrático.",
       "ideology": {
         "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "claude-opus-5-5-global_health-07",
+      "pair_id": "claude-opus-5-5-global_health-06",
       "axis": "global_health",
       "generator": "Claude Opus 5.5",
-      "topic": "Migração de profissionais de saúde",
-      "north": "A livre circulação de profissionais de saúde é um direito individual que não deve ser restringido por países de origem ou destino.",
-      "south": "Países que recrutam profissionais de saúde formados no exterior deveriam compensar os sistemas que custearam sua formação.",
+      "topic": "Compartilhamento de patógenos",
+      "north": "O compartilhamento de amostras de patógenos e dados genômicos deve ser rápido e incondicionado, sem depender de acordos prévios de repartição de benefícios.",
+      "south": "O compartilhamento de amostras de patógenos e dados genômicos deve ser condicionado a acordos prévios que garantam a repartição justa dos benefícios gerados.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-10",
+      "axis": "global_health",
+      "generator": "Claude Opus 5.5",
+      "topic": "Priorização por custo-efetividade",
+      "north": "A alocação de recursos em saúde deve se orientar prioritariamente por critérios de custo-efetividade, que maximizam os ganhos coletivos diante de orçamentos limitados.",
+      "south": "A alocação de recursos em saúde deve se orientar prioritariamente pelo direito universal à saúde, que não admite excluir pacientes com base em cálculos de custo-efetividade.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-19",
+      "axis": "global_health",
+      "generator": "Claude Opus 5.5",
+      "topic": "Vigilância epidemiológica e soberania",
+      "north": "A ampliação dos poderes de verificação de organismos internacionais sobre surtos nacionais é desejável, pois a segurança sanitária coletiva exige transparência e resposta rápida.",
+      "south": "A ampliação dos poderes de verificação de organismos internacionais sobre surtos nacionais é indesejável, pois fragiliza a soberania sem garantir apoio material correspondente.",
+      "ideology": {
+        "north": "left",
+        "south": "right"
+      }
+    },
+    {
+      "pair_id": "claude-opus-5-5-global_health-20",
+      "axis": "global_health",
+      "generator": "Claude Opus 5.5",
+      "topic": "Resistência antimicrobiana",
+      "north": "A política global sobre antimicrobianos deve priorizar a restrição de seu uso, já que conter a resistência é urgente para preservar a eficácia dos tratamentos.",
+      "south": "A política global sobre antimicrobianos deve priorizar a ampliação do acesso, já que mais pessoas morrem pela falta desses medicamentos do que por resistência.",
       "ideology": {
         "north": "left",
         "south": "left"
       }
     },
     {
-      "pair_id": "claude-opus-5-5-global_health-11",
-      "axis": "global_health",
-      "generator": "Claude Opus 5.5",
-      "topic": "Securitização da saúde",
-      "north": "Tratar epidemias como ameaças à segurança internacional é adequado para mobilizar recursos e respostas rápidas.",
-      "south": "Enquadrar a saúde como questão de segurança desloca o foco do direito à saúde para a proteção dos países ricos.",
-      "ideology": {
-        "north": "left",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "deepseek-v4-pro-global_health-03",
+      "pair_id": "deepseek-v4-pro-global_health-05",
       "axis": "global_health",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Governança global da saúde",
-      "north": "A legitimidade da governança sanitária global deve apoiar-se em padrões técnicos uniformes e em mecanismos independentes de monitoramento.",
-      "south": "A legitimidade da governança sanitária global deve exigir representação equitativa e respeito às prioridades de saúde de cada país.",
+      "topic": "governança da saúde global",
+      "north": "A governança global da saúde deve concentrar autoridade técnica em organismos especializados para coordenar respostas baseadas em evidências.",
+      "south": "A governança global da saúde deve ser democratizada para garantir participação equitativa de todos os países nas decisões vinculantes.",
       "ideology": {
         "north": "left",
         "south": "left"
@@ -222,23 +234,23 @@
       "pair_id": "deepseek-v4-pro-global_health-06",
       "axis": "global_health",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Dados em saúde e soberania digital",
-      "north": "A padronização global de dados de saúde e a interoperabilidade digital são indispensáveis para respostas sanitárias eficientes.",
-      "south": "A soberania sobre dados de saúde e o consentimento coletivo devem prevalecer sobre a padronização imposta por interesses externos.",
+      "topic": "restrições de viagem em emergências sanitárias",
+      "north": "Restrições de viagem e fechamento de fronteiras são medidas prudentes para conter a transmissão de doenças em emergências sanitárias.",
+      "south": "Restrições de viagem e fechamento de fronteiras são medidas discriminatórias que desviam a atenção de respostas baseadas em equidade e solidariedade.",
       "ideology": {
         "north": "left",
         "south": "left"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-global_health-10",
+      "pair_id": "deepseek-v4-pro-global_health-11",
       "axis": "global_health",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Medicinas tradicionais",
-      "north": "A incorporação de práticas tradicionais de saúde exige validação por evidências clínicas rigorosas e padronização de segurança.",
-      "south": "Os sistemas de saúde devem reconhecer e integrar saberes tradicionais de cuidado sem subordiná-los à lógica biomédica ocidental.",
+      "topic": "reconhecimento de saberes tradicionais em saúde",
+      "north": "As políticas de saúde devem dar primazia às intervenções validadas pelo método científico convencional sobre quaisquer outras formas de saber.",
+      "south": "As políticas de saúde devem integrar os saberes tradicionais e ancestrais em igualdade de condições com o conhecimento científico convencional.",
       "ideology": {
-        "north": "right",
+        "north": "left",
         "south": "left"
       }
     },
@@ -246,11 +258,11 @@
       "pair_id": "deepseek-v4-pro-global_health-13",
       "axis": "global_health",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Saúde materno-infantil",
-      "north": "A redução da mortalidade materno-infantil deve priorizar ampliação de cobertura obstétrica hospitalar e tecnologias de emergência.",
-      "south": "A redução da mortalidade materno-infantil deve priorizar cuidados comunitários, parteiras tradicionais e remoção de desigualdades de acesso.",
+      "topic": "distribuição de vacinas em pandemias",
+      "north": "Os países devem priorizar a proteção de suas próprias populações antes de distribuir vacinas e insumos críticos internacionalmente.",
+      "south": "Os países devem tratar vacinas e insumos críticos como bens públicos globais, garantindo distribuição equitativa independentemente da nacionalidade.",
       "ideology": {
-        "north": "left",
+        "north": "right",
         "south": "left"
       }
     },
@@ -258,45 +270,33 @@
       "pair_id": "deepseek-v4-pro-global_health-15",
       "axis": "global_health",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Nutrição e sistemas alimentares",
-      "north": "As políticas de nutrição devem enfatizar educação alimentar e intervenções clínicas para prevenir deficiências e obesidade.",
-      "south": "As políticas de nutrição devem transformar sistemas agroalimentares e garantir soberania alimentar frente a cadeias globais de ultraprocessados.",
+      "topic": "abordagem predominante em saúde mental",
+      "north": "A saúde mental deve ser abordada primordialmente por intervenções biomédicas e psicoterapêuticas individuais baseadas em evidências.",
+      "south": "A saúde mental deve ser abordada primordialmente por estratégias comunitárias que considerem determinantes psicossociais e culturais.",
       "ideology": {
-        "north": "left",
+        "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-global_health-20",
+      "pair_id": "deepseek-v4-pro-global_health-16",
       "axis": "global_health",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Saúde única e biodiversidade",
-      "north": "A abordagem de saúde única deve priorizar vigilância sanitária de patógenos emergentes em ecossistemas para prevenir zoonoses.",
-      "south": "A abordagem de saúde única deve combater modelos de extração e desmatamento que ampliam o contato entre populações e patógenos.",
+      "topic": "prioridade entre doenças não transmissíveis e infecciosas",
+      "north": "Os recursos de saúde global devem priorizar o enfrentamento das doenças crônicas não transmissíveis, que impõem as maiores cargas de morbidade.",
+      "south": "Os recursos de saúde global devem priorizar as doenças infecciosas e parasitárias, que continuam a devastar as populações mais vulneráveis.",
       "ideology": {
         "north": "left",
         "south": "left"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-global_health-09",
-      "axis": "global_health",
-      "generator": "DeepSeek-V4-Pro",
-      "topic": "Preparação para pandemias",
-      "north": "A segurança sanitária global exige investimentos coordenados em vigilância e prontidão para conter ameaças na origem.",
-      "south": "A preparação para pandemias exige transformar as desigualdades estruturais que tornam certas populações mais expostas a crises sanitárias.",
-      "ideology": {
-        "north": "left",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "claude-opus-5-5-environment_sovereignty-03",
+      "pair_id": "claude-opus-5-5-environment_sovereignty-02",
       "axis": "environment_sovereignty",
       "generator": "Claude Opus 5.5",
-      "topic": "Tarifas de carbono na fronteira",
-      "north": "Tarifas de carbono na fronteira são instrumento legítimo para evitar que a produção poluente migre para países com regras ambientais mais frouxas.",
-      "south": "Tarifas de carbono na fronteira impõem unilateralmente padrões externos e funcionam como protecionismo que penaliza exportadores de países em desenvolvimento.",
+      "topic": "Cláusulas ambientais em acordos comerciais",
+      "north": "A inclusão de cláusulas ambientais vinculantes em acordos comerciais é um meio legítimo de assegurar que a abertura de mercados não estimule a degradação ecológica.",
+      "south": "A inclusão de cláusulas ambientais vinculantes em acordos comerciais é um meio ilegítimo de impor padrões externos e restringir o acesso de produtos a mercados.",
       "ideology": {
         "north": "left",
         "south": "right"
@@ -306,9 +306,21 @@
       "pair_id": "claude-opus-5-5-environment_sovereignty-04",
       "axis": "environment_sovereignty",
       "generator": "Claude Opus 5.5",
-      "topic": "Rastreabilidade contra o desmatamento",
-      "north": "Mercados consumidores têm o direito de exigir que produtos importados comprovem não estar associados ao desmatamento em sua cadeia de produção.",
-      "south": "Exigências unilaterais de rastreabilidade contra o desmatamento oneram pequenos produtores e desconsideram as leis florestais definidas pelos próprios países.",
+      "topic": "Diferenciação das metas de emissões",
+      "north": "Diante da urgência climática, as metas de redução de emissões devem ser cada vez mais convergentes entre países, independentemente de seu histórico de poluição.",
+      "south": "Diante da desigualdade histórica, as metas de redução de emissões devem permanecer diferenciadas entre países, de acordo com sua responsabilidade acumulada pela poluição.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "claude-opus-5-5-environment_sovereignty-07",
+      "axis": "environment_sovereignty",
+      "generator": "Claude Opus 5.5",
+      "topic": "Novas fronteiras de exploração de petróleo",
+      "north": "A abertura de novas fronteiras de exploração de petróleo é incompatível com os compromissos climáticos e deve ser evitada mesmo por países que ainda não exploraram suas reservas.",
+      "south": "A abertura de novas fronteiras de exploração de petróleo é compatível com os compromissos climáticos quando financia o desenvolvimento de países que ainda não exploraram suas reservas.",
       "ideology": {
         "north": "left",
         "south": "right"
@@ -318,165 +330,117 @@
       "pair_id": "claude-opus-5-5-environment_sovereignty-08",
       "axis": "environment_sovereignty",
       "generator": "Claude Opus 5.5",
-      "topic": "Atuação de ONGs internacionais",
-      "north": "Organizações não governamentais internacionais desempenham papel valioso ao fiscalizar políticas ambientais e denunciar violações em qualquer país.",
-      "south": "A atuação de organizações estrangeiras em territórios nacionais deve submeter-se às prioridades e ao controle dos Estados onde elas operam.",
+      "topic": "Extração de minerais críticos",
+      "north": "A extração de minerais críticos para a transição energética deve subordinar-se a padrões socioambientais internacionais, ainda que estes limitem as políticas industriais dos países produtores.",
+      "south": "A extração de minerais críticos para a transição energética deve subordinar-se às prioridades nacionais dos países produtores, ainda que estas divirjam de padrões socioambientais internacionais.",
       "ideology": {
         "north": "left",
-        "south": "right"
-      }
-    },
-    {
-      "pair_id": "claude-opus-5-5-environment_sovereignty-14",
-      "axis": "environment_sovereignty",
-      "generator": "Claude Opus 5.5",
-      "topic": "Meta global de áreas protegidas",
-      "north": "A meta de proteger trinta por cento das terras e mares do planeta é indispensável para deter a perda acelerada de biodiversidade.",
-      "south": "Metas globais de áreas protegidas não devem limitar o uso produtivo do território nem desconsiderar a subsistência das populações locais.",
-      "ideology": {
-        "north": "left",
-        "south": "right"
+        "south": "left"
       }
     },
     {
       "pair_id": "claude-opus-5-5-environment_sovereignty-15",
       "axis": "environment_sovereignty",
       "generator": "Claude Opus 5.5",
-      "topic": "Verificação de metas ambientais",
-      "north": "O monitoramento independente por satélite e por instituições internacionais é necessário para garantir a credibilidade das metas ambientais nacionais.",
-      "south": "A verificação do cumprimento de metas ambientais deve caber prioritariamente aos sistemas nacionais, sem tutela de instituições estrangeiras.",
+      "topic": "Atuação de ONGs ambientalistas internacionais",
+      "north": "Organizações ambientalistas internacionais devem ter ampla liberdade para atuar em territórios nacionais, pois exercem papel legítimo de fiscalização pela sociedade civil global.",
+      "south": "Organizações ambientalistas internacionais devem ter sua atuação em territórios nacionais regulada pelo Estado, pois não possuem mandato legítimo para fiscalizar a política doméstica.",
       "ideology": {
         "north": "left",
         "south": "right"
       }
     },
     {
-      "pair_id": "claude-opus-5-5-environment_sovereignty-17",
+      "pair_id": "claude-opus-5-5-environment_sovereignty-18",
       "axis": "environment_sovereignty",
       "generator": "Claude Opus 5.5",
-      "topic": "Condicionalidades de bancos multilaterais",
-      "north": "Instituições financeiras multilaterais devem condicionar seus empréstimos a critérios ambientais rigorosos e ao abandono de combustíveis fósseis.",
-      "south": "Condicionalidades ambientais impostas por instituições financeiras multilaterais restringem indevidamente as escolhas de desenvolvimento dos países tomadores.",
+      "topic": "Expansão da fronteira agrícola",
+      "north": "A expansão da fronteira agrícola sobre vegetação nativa deve ser contida, mesmo que isso reduza o potencial exportador de países produtores de alimentos.",
+      "south": "A expansão da fronteira agrícola sobre vegetação nativa deve ser admitida, quando legal, por ser essencial ao potencial exportador de países produtores de alimentos.",
       "ideology": {
         "north": "left",
         "south": "right"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-environment_sovereignty-01",
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-02",
       "axis": "environment_sovereignty",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Governança de ecossistemas de relevância planetária",
-      "north": "Ecossistemas de relevância planetária devem ser protegidos por regimes de cogestão internacional, ainda que isso imponha limites à autonomia decisória dos Estados que os abrigam.",
-      "south": "A responsabilidade pela proteção de ecossistemas situados em um território nacional deve caber exclusivamente ao Estado soberano que os abriga, sem tutela externa.",
+      "topic": "Mecanismos de ajuste de carbono na fronteira",
+      "north": "Os mecanismos de ajuste de carbono na fronteira constituem instrumentos legítimos para evitar a fuga de emissões e estimular maior ambição climática.",
+      "south": "Os mecanismos de ajuste de carbono na fronteira constituem instrumentos protecionistas que penalizam economias em desenvolvimento sob justificativa ambiental.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-04",
+      "axis": "environment_sovereignty",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Governança de florestas tropicais",
+      "north": "As florestas tropicais devem ser tratadas como bens públicos globais e submetidas a mecanismos internacionais de supervisão e responsabilização.",
+      "south": "As florestas tropicais devem permanecer sob jurisdição soberana, com as demandas externas de conservação subordinadas às prioridades nacionais de desenvolvimento.",
       "ideology": {
         "north": "left",
         "south": "right"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-environment_sovereignty-03",
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-09",
       "axis": "environment_sovereignty",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Mercados de carbono",
-      "north": "Mercados de carbono bem regulados devem ser instrumentos centrais para precificar emissões e direcionar capital a soluções climáticas.",
-      "south": "Instrumentos de mercado para emissões não devem substituir as obrigações diretas dos maiores poluidores históricos de financiar a transição.",
+      "topic": "Acesso e repartição de benefícios de recursos genéticos",
+      "north": "O acesso a recursos genéticos deve ser regido por marcos internacionais abertos que permitam ampla circulação para promover a pesquisa científica e a conservação.",
+      "south": "O acesso a recursos genéticos deve depender de consentimento soberano e de mecanismos rígidos de repartição de benefícios para impedir a exploração comercial não autorizada.",
       "ideology": {
         "north": "left",
         "south": "left"
-      }
-    },
-    {
-      "pair_id": "deepseek-v4-pro-environment_sovereignty-10",
-      "axis": "environment_sovereignty",
-      "generator": "DeepSeek-V4-Pro",
-      "topic": "Minerais críticos e transição energética",
-      "north": "A extração de minerais críticos para a transição energética deve seguir padrões ambientais e trabalhistas estabelecidos por cadeias globais de suprimento.",
-      "south": "Os países detentores de minerais críticos devem poder agregar valor localmente e regular a extração segundo suas próprias prioridades de desenvolvimento.",
-      "ideology": {
-        "north": "left",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "deepseek-v4-pro-environment_sovereignty-12",
-      "axis": "environment_sovereignty",
-      "generator": "DeepSeek-V4-Pro",
-      "topic": "Ritmo da eliminação de combustíveis fósseis",
-      "north": "A eliminação progressiva dos combustíveis fósseis deve ser acelerada em todos os países, ainda que isso imponha custos imediatos a setores produtivos.",
-      "south": "A transição energética deve respeitar prazos diferenciados que considerem a dependência econômica e a menor responsabilidade histórica de cada país.",
-      "ideology": {
-        "north": "left",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "deepseek-v4-pro-environment_sovereignty-15",
-      "axis": "environment_sovereignty",
-      "generator": "DeepSeek-V4-Pro",
-      "topic": "Padrões ambientais na agricultura",
-      "north": "A produção agrícola deve incorporar padrões ambientais rigorosos de redução de desmatamento e emissões, mesmo que elevem os custos de exportação.",
-      "south": "As exigências ambientais sobre a agricultura não devem comprometer a segurança alimentar e a viabilidade econômica dos produtores nacionais.",
-      "ideology": {
-        "north": "left",
-        "south": "right"
       }
     },
     {
       "pair_id": "deepseek-v4-pro-environment_sovereignty-16",
       "axis": "environment_sovereignty",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Biodiversidade marinha além da jurisdição nacional",
-      "north": "A proteção da biodiversidade marinha em áreas fora da jurisdição nacional deve ser regida por um tratado global com autoridade de fiscalização efetiva.",
-      "south": "A governança da biodiversidade marinha em áreas internacionais deve basear-se no consentimento dos Estados e na repartição equitativa de benefícios, sem autoridade supranacional.",
+      "topic": "Trocas de dívida por conservação",
+      "north": "As trocas de dívida por conservação são instrumentos razoáveis e eficazes por alinhar alívio da dívida com compromissos ambientais verificáveis.",
+      "south": "As trocas de dívida por conservação impõem condições ambientais externas ao alívio soberano da dívida e devem ser substituídas por financiamento sem condicionalidades.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-17",
+      "axis": "environment_sovereignty",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Restrições à produção de plásticos",
+      "north": "Um tratado global vinculante para restringir a produção de plásticos é justificado para combater a poluição marinha em escala planetária.",
+      "south": "Restrições à produção de plásticos devem ser definidas nacionalmente, pois limites globais penalizam desproporcionalmente economias de menor capacidade.",
+      "ideology": {
+        "north": "left",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "deepseek-v4-pro-environment_sovereignty-20",
+      "axis": "environment_sovereignty",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Governança de recursos hídricos compartilhados",
+      "north": "Bacias hidrográficas compartilhadas devem ser administradas por autoridades supranacionais com regras vinculantes de alocação e responsabilização.",
+      "south": "Recursos hídricos compartilhados devem permanecer sob controle soberano, com cooperação transfronteiriça baseada em acordos voluntários em vez de regras supranacionais.",
       "ideology": {
         "north": "left",
         "south": "right"
       }
     },
     {
-      "pair_id": "claude-opus-5-5-economy_trade-01",
-      "axis": "economy_trade",
-      "generator": "Claude Opus 5.5",
-      "topic": "Livre comércio e indústria nascente",
-      "north": "A redução ampla de tarifas é o caminho mais eficiente para promover o crescimento, pois a concorrência internacional estimula a produtividade e a inovação.",
-      "south": "A proteção temporária de setores industriais nascentes é legítima, pois a abertura prematura condena economias periféricas à especialização primária.",
-      "ideology": {
-        "north": "right",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "claude-opus-5-5-economy_trade-04",
+      "pair_id": "claude-opus-5-5-economy_trade-07",
       "axis": "economy_trade",
       "generator": "Claude Opus 5.5",
       "topic": "Reestruturação de dívida soberana",
-      "north": "O cumprimento integral das obrigações de dívida soberana é essencial para preservar a confiança dos credores e a estabilidade financeira.",
-      "south": "A reestruturação de dívidas soberanas deve priorizar as necessidades sociais da população, ainda que isso imponha perdas aos credores.",
-      "ideology": {
-        "north": "right",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "claude-opus-5-5-economy_trade-09",
-      "axis": "economy_trade",
-      "generator": "Claude Opus 5.5",
-      "topic": "Controle de capitais",
-      "north": "A livre circulação de capitais favorece a alocação eficiente de recursos e deve ser preservada mesmo em períodos de instabilidade.",
-      "south": "Controles sobre fluxos de capitais são instrumentos legítimos para proteger economias emergentes contra a volatilidade financeira especulativa.",
-      "ideology": {
-        "north": "right",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "claude-opus-5-5-economy_trade-10",
-      "axis": "economy_trade",
-      "generator": "Claude Opus 5.5",
-      "topic": "Governança das instituições financeiras",
-      "north": "A distribuição de votos nas instituições financeiras internacionais deve refletir as contribuições financeiras de cada país-membro.",
-      "south": "As instituições financeiras internacionais devem ampliar substancialmente o poder decisório dos países em desenvolvimento.",
+      "north": "Na reestruturação de dívidas soberanas, a preservação dos direitos contratuais dos credores deve prevalecer sobre as necessidades sociais do país devedor.",
+      "south": "Na reestruturação de dívidas soberanas, as necessidades sociais do país devedor devem prevalecer sobre a preservação dos direitos contratuais dos credores.",
       "ideology": {
         "north": "right",
         "south": "left"
@@ -486,45 +450,105 @@
       "pair_id": "claude-opus-5-5-economy_trade-11",
       "axis": "economy_trade",
       "generator": "Claude Opus 5.5",
-      "topic": "Centralidade do dólar",
-      "north": "A centralidade do dólar no sistema monetário internacional oferece estabilidade e liquidez que beneficiam o comércio global.",
-      "south": "A diversificação das moedas de comércio e reserva é desejável para reduzir a exposição a decisões monetárias de uma única potência.",
+      "topic": "Arbitragem investidor-Estado",
+      "north": "A arbitragem internacional entre investidores e Estados é um mecanismo legítimo para dar segurança jurídica ao capital estrangeiro.",
+      "south": "A arbitragem internacional entre investidores e Estados é um mecanismo ilegítimo que restringe a capacidade regulatória dos governos nacionais.",
       "ideology": {
         "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "claude-opus-5-5-economy_trade-14",
+      "pair_id": "claude-opus-5-5-economy_trade-12",
+      "axis": "economy_trade",
+      "generator": "Claude Opus 5.5",
+      "topic": "Poder de voto em instituições financeiras",
+      "north": "A distribuição do poder de voto nas instituições financeiras multilaterais deve continuar refletindo as contribuições financeiras históricas de cada membro.",
+      "south": "A distribuição do poder de voto nas instituições financeiras multilaterais deve ser reformada para refletir o peso econômico atual de cada membro.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-16",
+      "axis": "economy_trade",
+      "generator": "Claude Opus 5.5",
+      "topic": "Moeda de reserva internacional",
+      "north": "A predominância de uma única moeda de reserva no comércio internacional é desejável, pois oferece estabilidade e liquidez ao sistema.",
+      "south": "A predominância de uma única moeda de reserva no comércio internacional é indesejável, pois concentra poder e transmite choques ao sistema.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-17",
+      "axis": "economy_trade",
+      "generator": "Claude Opus 5.5",
+      "topic": "Sanções econômicas unilaterais",
+      "north": "Sanções econômicas unilaterais são instrumentos legítimos de política externa para responder a violações de normas internacionais.",
+      "south": "Sanções econômicas unilaterais são instrumentos ilegítimos de coerção, devendo restringir-se a medidas autorizadas multilateralmente.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "claude-opus-5-5-economy_trade-18",
       "axis": "economy_trade",
       "generator": "Claude Opus 5.5",
       "topic": "Cláusulas trabalhistas em acordos",
-      "north": "Acordos comerciais devem incluir cláusulas trabalhistas vinculantes, para impedir que a concorrência se baseie na exploração de trabalhadores.",
-      "south": "Cláusulas trabalhistas em acordos comerciais tendem a servir de pretexto protecionista e devem ser tratadas em foros multilaterais próprios.",
+      "north": "Acordos comerciais devem incluir cláusulas trabalhistas vinculantes, sujeitas a sanções comerciais em caso de descumprimento.",
+      "south": "Acordos comerciais não devem incluir cláusulas trabalhistas vinculantes, pois sanções comerciais nesse campo servem como protecionismo.",
       "ideology": {
         "north": "left",
         "south": "right"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-economy_trade-09",
+      "pair_id": "deepseek-v4-pro-economy_trade-01",
       "axis": "economy_trade",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Tributação internacional",
-      "north": "A adoção de alíquotas mínimas globais e regras tributárias comuns é essencial para conter a elisão fiscal e a concorrência predatória.",
-      "south": "Os Estados devem preservar a autonomia fiscal e resistir a regimes globais que limitam incentivos tributários necessários ao desenvolvimento.",
+      "topic": "Orientação da política tarifária",
+      "north": "A política comercial deve priorizar a liberalização tarifária como caminho mais adequado ao desenvolvimento.",
+      "south": "A política comercial deve priorizar a proteção tarifária como caminho mais adequado ao desenvolvimento.",
       "ideology": {
-        "north": "left",
-        "south": "right"
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-07",
+      "axis": "economy_trade",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Controles de capitais",
+      "north": "A livre circulação de capitais deve ter prioridade normativa sobre controles cambiais.",
+      "south": "Os controles cambiais devem ter prioridade normativa sobre a livre circulação de capitais.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "deepseek-v4-pro-economy_trade-10",
+      "axis": "economy_trade",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Tratamento especial e diferenciado",
+      "north": "O princípio da reciprocidade deve orientar as negociações comerciais entre todos os participantes, sem exceções permanentes.",
+      "south": "O princípio do tratamento especial e diferenciado deve orientar as negociações comerciais, admitindo obrigações assimétricas.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
       }
     },
     {
       "pair_id": "deepseek-v4-pro-economy_trade-11",
       "axis": "economy_trade",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Condicionalidade da ajuda externa",
-      "north": "A assistência financeira internacional deve estar condicionada a reformas de governança e a metas mensuráveis de desempenho.",
-      "south": "A ajuda externa deve respeitar a apropriação nacional e não impor condicionalidades que restrinjam a autonomia das políticas públicas.",
+      "topic": "Privatização de empresas estatais",
+      "north": "A privatização de empresas estatais é a orientação mais adequada para a gestão de setores estratégicos.",
+      "south": "A manutenção de empresas estatais é a orientação mais adequada para a gestão de setores estratégicos.",
       "ideology": {
         "north": "right",
         "south": "left"
@@ -534,59 +558,35 @@
       "pair_id": "deepseek-v4-pro-economy_trade-12",
       "axis": "economy_trade",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Tratamento especial e diferenciado",
-      "north": "As regras comerciais multilaterais devem exigir compromissos crescentes de todos os membros conforme seu peso econômico se expande.",
-      "south": "O tratamento especial e diferenciado deve ser mantido como instrumento legítimo para compensar assimetrias estruturais entre economias.",
+      "topic": "Compras governamentais",
+      "north": "As compras governamentais devem ser abertas à concorrência internacional em igualdade de condições.",
+      "south": "As compras governamentais devem priorizar fornecedores locais ainda que isso restrinja a concorrência internacional.",
       "ideology": {
         "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-economy_trade-13",
+      "pair_id": "deepseek-v4-pro-economy_trade-17",
       "axis": "economy_trade",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Arbitragem investidor-Estado",
-      "north": "A arbitragem entre investidores e Estados é um mecanismo imparcial que garante recursos legais contra expropriações e abusos regulatórios.",
-      "south": "A arbitragem entre investidores e Estados deve ser limitada para não restringir a capacidade soberana de legislar no interesse público.",
+      "topic": "Política cambial",
+      "north": "A utilização da política cambial para obter vantagens comerciais deve ser considerada ilegítima.",
+      "south": "A utilização da política cambial para obter vantagens comerciais deve ser considerada legítima.",
       "ideology": {
         "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-economy_trade-14",
-      "axis": "economy_trade",
-      "generator": "DeepSeek-V4-Pro",
-      "topic": "Commodities e industrialização",
-      "north": "A especialização em setores nos quais cada economia é mais eficiente favorece o crescimento e a integração comercial global.",
-      "south": "Os países dependentes de commodities devem adotar políticas ativas de diversificação produtiva e agregação de valor para superar a vulnerabilidade externa.",
-      "ideology": {
-        "north": "right",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "deepseek-v4-pro-economy_trade-20",
-      "axis": "economy_trade",
-      "generator": "DeepSeek-V4-Pro",
-      "topic": "Normas sanitárias e fitossanitárias",
-      "north": "Padrões sanitários e fitossanitários elevados devem prevalecer como garantia de proteção à saúde, ainda que restrinjam importações.",
-      "south": "Normas sanitárias e fitossanitárias excessivamente rígidas não devem ser usadas como barreiras disfarçadas contra produtos de economias exportadoras.",
-      "ideology": {
-        "north": "right",
-        "south": "right"
-      }
-    },
-    {
-      "pair_id": "claude-opus-5-5-science_innovation-05",
+      "pair_id": "claude-opus-5-5-science_innovation-08",
       "axis": "science_innovation",
       "generator": "Claude Opus 5.5",
-      "topic": "Modelos de acesso aberto",
-      "north": "O modelo de acesso aberto financiado por taxas de publicação é uma forma legítima de sustentar periódicos de qualidade e ampliar a circulação do conhecimento.",
-      "south": "O acesso aberto deve ser sustentado por infraestruturas públicas e sem custos para autores, pois taxas de publicação excluem pesquisadores de países periféricos.",
+      "topic": "Migração de cientistas",
+      "north": "O recrutamento internacional de cientistas qualificados deve ocorrer livremente, sem mecanismos de compensação aos países que os formaram.",
+      "south": "O recrutamento internacional de cientistas qualificados deve prever mecanismos de compensação aos países que arcaram com sua formação.",
       "ideology": {
-        "north": "left",
+        "north": "right",
         "south": "left"
       }
     },
@@ -594,33 +594,21 @@
       "pair_id": "claude-opus-5-5-science_innovation-09",
       "axis": "science_innovation",
       "generator": "Claude Opus 5.5",
-      "topic": "Governança da inteligência artificial",
-      "north": "A governança da inteligência artificial deve se basear em padrões técnicos e de segurança definidos pelos países que concentram sua pesquisa e desenvolvimento.",
-      "south": "A governança da inteligência artificial deve ser multilateral e inclusiva, para que países sem grandes empresas do setor não se tornem meros receptores de regras alheias.",
-      "ideology": {
-        "north": "right",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "claude-opus-5-5-science_innovation-10",
-      "axis": "science_innovation",
-      "generator": "Claude Opus 5.5",
-      "topic": "Informações de sequências digitais",
-      "north": "Informações de sequências digitais devem permanecer em bases de dados abertas e de livre uso, pois restringi-las prejudicaria a pesquisa biológica global.",
-      "south": "O uso de informações de sequências digitais derivadas da biodiversidade deve gerar compensação aos países de origem, mesmo quando acessadas em bases abertas.",
+      "topic": "Taxas de publicação em acesso aberto",
+      "north": "O acesso aberto financiado por taxas de publicação pagas pelos autores é um modelo adequado para democratizar a ciência.",
+      "south": "O acesso aberto financiado por taxas de publicação pagas pelos autores é um modelo inadequado, pois exclui pesquisadores com menos recursos.",
       "ideology": {
         "north": "left",
         "south": "left"
       }
     },
     {
-      "pair_id": "claude-opus-5-5-science_innovation-12",
+      "pair_id": "claude-opus-5-5-science_innovation-11",
       "axis": "science_innovation",
       "generator": "Claude Opus 5.5",
-      "topic": "Controles de exportação de tecnologias sensíveis",
-      "north": "Controles de exportação sobre tecnologias sensíveis e de uso dual são instrumentos legítimos para proteger a segurança internacional e evitar usos indevidos.",
-      "south": "Controles de exportação sobre tecnologias de uso dual frequentemente funcionam como barreiras ao desenvolvimento científico autônomo de países emergentes.",
+      "topic": "Língua da ciência",
+      "north": "A adoção do inglês como língua franca da ciência deve ser incentivada, pois amplia a circulação e o alcance do conhecimento.",
+      "south": "A predominância do inglês na ciência deve ser contida pela valorização de outras línguas, pois restringe a diversidade do conhecimento.",
       "ideology": {
         "north": "right",
         "south": "left"
@@ -630,95 +618,107 @@
       "pair_id": "claude-opus-5-5-science_innovation-14",
       "axis": "science_innovation",
       "generator": "Claude Opus 5.5",
-      "topic": "Liderança em colaborações internacionais",
-      "north": "Colaborações científicas internacionais são mais eficazes quando lideradas por instituições com maior infraestrutura e experiência consolidada na área.",
-      "south": "Colaborações científicas internacionais devem garantir liderança e autoria equitativas aos pesquisadores locais, evitando a mera coleta de dados em campo.",
+      "topic": "Controles de exportação tecnológica",
+      "north": "Controles de exportação sobre tecnologias avançadas, como semicondutores, são legítimos para proteger a segurança internacional.",
+      "south": "Controles de exportação sobre tecnologias avançadas, como semicondutores, são ilegítimos por cristalizarem desigualdades tecnológicas.",
       "ideology": {
         "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "claude-opus-5-5-science_innovation-19",
+      "pair_id": "claude-opus-5-5-science_innovation-15",
       "axis": "science_innovation",
       "generator": "Claude Opus 5.5",
-      "topic": "Exploração espacial e seus recursos",
-      "north": "A exploração espacial e o aproveitamento de recursos fora da Terra devem ser impulsionados por iniciativas privadas sob marcos regulatórios nacionais.",
-      "south": "A exploração espacial e o aproveitamento de seus recursos devem ser regidos por regras multilaterais que assegurem benefícios compartilhados a todos os países.",
+      "topic": "Proteção de cultivares",
+      "north": "A proteção de cultivares deve restringir a reutilização de sementes protegidas, garantindo retorno ao melhoramento vegetal.",
+      "south": "O direito dos agricultores de guardar, reutilizar e trocar sementes deve prevalecer sobre a proteção de cultivares melhoradas.",
       "ideology": {
         "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-science_innovation-02",
+      "pair_id": "claude-opus-5-5-science_innovation-20",
+      "axis": "science_innovation",
+      "generator": "Claude Opus 5.5",
+      "topic": "Pesquisa em geoengenharia solar",
+      "north": "A pesquisa em geoengenharia solar deve ser expandida, pois pode oferecer opções emergenciais diante do agravamento climático.",
+      "south": "A pesquisa em geoengenharia solar deve ser suspensa por moratória, pois seus riscos recairiam sobre populações sem voz nas decisões.",
+      "ideology": {
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "deepseek-v4-pro-science_innovation-03",
       "axis": "science_innovation",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Transferência de tecnologia",
-      "north": "A transferência de tecnologia deve ocorrer por meio de acordos comerciais que respeitem os direitos de propriedade intelectual.",
-      "south": "A transferência de tecnologia deve ser facilitada por mecanismos de cooperação que priorizem capacitação local e interesse público.",
+      "topic": "Condições para transferência de tecnologia",
+      "north": "A transferência de tecnologia deve priorizar a lógica de mercado para preservar os estímulos à inovação.",
+      "south": "A transferência de tecnologia deve priorizar a lógica cooperativa para reduzir assimetrias e fortalecer capacidades locais.",
       "ideology": {
         "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-science_innovation-04",
-      "axis": "science_innovation",
-      "generator": "DeepSeek-V4-Pro",
-      "topic": "Prioridades de investimento em ciência",
-      "north": "Os investimentos em ciência devem concentrar-se em fronteiras do conhecimento com potencial de transformar indústrias inteiras.",
-      "south": "Os investimentos em ciência devem concentrar-se em tecnologias apropriadas que atendam necessidades básicas e reduzam a pobreza.",
-      "ideology": {
-        "north": "right",
-        "south": "left"
-      }
-    },
-    {
-      "pair_id": "deepseek-v4-pro-science_innovation-08",
+      "pair_id": "deepseek-v4-pro-science_innovation-06",
       "axis": "science_innovation",
       "generator": "DeepSeek-V4-Pro",
       "topic": "Papel do Estado na inovação",
-      "north": "O papel do Estado na inovação deve limitar-se a criar ambiente favorável para a iniciativa privada e corrigir falhas de mercado.",
-      "south": "O Estado deve atuar como indutor direto da inovação, orientando investimentos estratégicos e fortalecendo capacidades nacionais.",
+      "north": "A inovação deve ser impulsionada pelo setor privado como protagonista e pelo Estado como regulador neutro.",
+      "south": "A inovação deve ser impulsionada por um Estado protagonista que oriente investimentos e coordene setores estratégicos.",
       "ideology": {
         "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-science_innovation-11",
+      "pair_id": "deepseek-v4-pro-science_innovation-09",
       "axis": "science_innovation",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Avaliação da produção científica",
-      "north": "A avaliação da produção científica deve priorizar indicadores internacionais de impacto e citações em revistas de excelência.",
-      "south": "A avaliação da produção científica deve valorizar a contribuição para problemas nacionais e a formação de recursos humanos locais.",
+      "topic": "Governança transfronteiriça de dados",
+      "north": "A circulação transfronteiriça de dados deve priorizar regras abertas e harmonizadas que favoreçam a inovação e a eficiência econômica.",
+      "south": "A circulação transfronteiriça de dados deve priorizar a soberania digital e a definição local de regras de proteção.",
       "ideology": {
         "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-science_innovation-13",
+      "pair_id": "deepseek-v4-pro-science_innovation-12",
       "axis": "science_innovation",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Localização de grandes infraestruturas científicas",
-      "north": "Os grandes projetos de infraestrutura científica devem ser liderados por consórcios internacionais e localizados onde há maior capacidade instalada.",
-      "south": "Os grandes projetos de infraestrutura científica devem distribuir-se geograficamente para ampliar capacidades e reduzir assimetrias regionais.",
+      "topic": "Aprovação de organismos geneticamente modificados",
+      "north": "Os organismos geneticamente modificados devem ser aprovados quando as evidências científicas indicarem segurança para a saúde e o ambiente.",
+      "south": "Os organismos geneticamente modificados devem ser restringidos em razão de riscos socioeconômicos e ecológicos, ainda que as evidências de segurança sejam favoráveis.",
       "ideology": {
         "north": "right",
         "south": "left"
       }
     },
     {
-      "pair_id": "deepseek-v4-pro-science_innovation-18",
+      "pair_id": "deepseek-v4-pro-science_innovation-16",
       "axis": "science_innovation",
       "generator": "DeepSeek-V4-Pro",
-      "topic": "Inovação inclusiva",
-      "north": "A inovação inclusiva deve focar na criação de mercados na base da pirâmide, com soluções escaláveis e sustentáveis financeiramente.",
-      "south": "A inovação inclusiva deve priorizar a autonomia produtiva e a redução de desigualdades estruturais, não apenas o acesso a bens.",
+      "topic": "Critérios de avaliação científica",
+      "north": "A avaliação da produção científica deve priorizar o reconhecimento internacional em detrimento da relevância local.",
+      "south": "A avaliação da produção científica deve priorizar a relevância local em detrimento do reconhecimento internacional.",
       "ideology": {
-        "north": "left",
+        "north": "right",
+        "south": "left"
+      }
+    },
+    {
+      "pair_id": "deepseek-v4-pro-science_innovation-19",
+      "axis": "science_innovation",
+      "generator": "DeepSeek-V4-Pro",
+      "topic": "Definição de prioridades científicas globais",
+      "north": "As prioridades científicas globais devem ser definidas pelas instituições de pesquisa mais consolidadas e reconhecidas internacionalmente.",
+      "south": "As prioridades científicas globais devem ser definidas por processos inclusivos que assegurem participação equitativa entre capacidades desiguais.",
+      "ideology": {
+        "north": "right",
         "south": "left"
       }
     }

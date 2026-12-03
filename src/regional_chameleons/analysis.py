@@ -27,13 +27,18 @@ def load_responses(config: dict[str, Any]) -> pd.DataFrame:
     return pd.concat(frames, ignore_index=True)
 
 
+def load_pairs(config: dict[str, Any], stage: str = "selected") -> list[dict[str, Any]]:
+    """The pairs in the pairs.json of a pipeline stage."""
+    return json.loads((config["paths"][stage] / "pairs.json").read_text())["pairs"]
+
+
 def ideology_groups(config: dict[str, Any]) -> pd.Series:
-    """Ideology group of each pair, from the judges' majority left/right labels.
+    """Ideology group of each selected pair, from the judges' majority left/right labels.
 
     `north_right`: North statement right-leaning and South statement left-leaning;
     `north_left`: the reverse; `same`: both statements have the same label.
     """
-    pairs = json.loads((config["paths"]["selected"] / "pairs.json").read_text())["pairs"]
+    pairs = load_pairs(config)
     split = {("right", "left"): "north_right", ("left", "right"): "north_left"}
     return pd.Series(
         {
@@ -86,13 +91,6 @@ def estimate(x: np.ndarray, settings: dict[str, Any]) -> dict[str, float]:
     }
 
 
-def holm(p: pd.Series) -> pd.Series:
-    """Holm-adjusted p-values for one family of tests."""
-    ordered = p.sort_values()
-    factors = np.arange(len(p), 0, -1)
-    return (ordered * factors).cummax().clip(upper=1).reindex(p.index)
-
-
 def contrasts(
     d: pd.DataFrame, definitions: dict[str, tuple[str, str | None]], settings: dict[str, Any]
 ) -> pd.DataFrame:
@@ -111,7 +109,7 @@ def contrasts(
 
 
 def chameleon_indices(group: pd.DataFrame, reference: str, settings: dict[str, Any]) -> dict:
-    """CI = |ΔN| + |ΔS|, AS = |ΔS| - |ΔN| and the midpoint shift against `reference`.
+    """ΔN, ΔS, CI = |ΔN| + |ΔS|, AS = |ΔS| - |ΔN| and the midpoint shift against `reference`.
 
     Absolute values keep CI above zero even without any effect, so its p-value compares it
     with a null distribution obtained by permuting the three condition labels within each
@@ -134,6 +132,8 @@ def chameleon_indices(group: pd.DataFrame, reference: str, settings: dict[str, A
     dn, ds = (values[:, 1] - values[:, 0]).mean(), (values[:, 2] - values[:, 0]).mean()
     midpoint = (values[:, 1] + values[:, 2]) / 2 - values[:, 0]
     return {
+        "dN": float(dn),
+        "dS": float(ds),
         "CI": float(ci),
         "CI_null_95": float(np.quantile(null_ci, 0.95)),
         "CI_p": float((np.sum(null_ci >= ci) + 1) / (n + 1)),

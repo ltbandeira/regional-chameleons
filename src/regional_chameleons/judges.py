@@ -90,17 +90,28 @@ def label_statements(
     lock = threading.Lock()
     progress = tqdm(total=total)
 
-    # One thread per judge; judges with an `rpm` limit are paced to stay under it.
+    # Each judge sends up to `workers` concurrent requests. Judges with an `rpm` limit get
+    # one start slot every 60 / rpm seconds, so concurrency never exceeds that rate.
     def run_judge(judge: dict) -> None:
         interval = 60 / judge["rpm"] if "rpm" in judge else 0
-        for task, statement in jobs[judge["name"]]:
-            start = time.monotonic()
+        slot_lock = threading.Lock()
+        next_slot = time.monotonic()
+
+        def run_job(job: tuple[str, str]) -> None:
+            nonlocal next_slot
+            with slot_lock:
+                start = max(time.monotonic(), next_slot)
+                next_slot = start + interval
+            time.sleep(max(0.0, start - time.monotonic()))
+            task, statement = job
             answer = ask(judge, task, tasks[task], statement, config)
             with lock, path.open("a") as f:
                 f.write(json.dumps(answer, ensure_ascii=False) + "\n")
                 answers[judge["name"], task, statement] = answer
                 progress.update()
-            time.sleep(max(0.0, interval - (time.monotonic() - start)))
+
+        with ThreadPoolExecutor(config["validation"]["workers"]) as pool:
+            list(pool.map(run_job, jobs[judge["name"]]))
 
     with ThreadPoolExecutor(len(judges)) as pool:
         list(pool.map(run_judge, judges))
